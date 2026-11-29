@@ -3,7 +3,7 @@
   "host": "slackware.cool",
   "os": "Slackware 15.0 x86_64 (post 15.0 -current)",
   "user": "vensder",
-  "generated": "2026-11-28T22:14:13+13:00",
+  "generated": "2026-11-29T13:09:42+13:00",
   "search_dirs": [
     {
       "format": "vst2",
@@ -133,32 +133,44 @@
       "format": "clap",
       "name": "3BandEQ",
       "file": "3BandEQ.clap",
-      "path": "/usr/lib64/clap/3BandEQ.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/3BandEQ.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/3BandEQ.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "3BandSplitter",
       "file": "3BandSplitter.clap",
-      "path": "/usr/lib64/clap/3BandSplitter.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/3BandSplitter.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/3BandSplitter.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "AmplitudeImposer",
       "file": "AmplitudeImposer.clap",
-      "path": "/usr/lib64/clap/AmplitudeImposer.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/AmplitudeImposer.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/AmplitudeImposer.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "CycleShifter",
       "file": "CycleShifter.clap",
-      "path": "/usr/lib64/clap/CycleShifter.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/CycleShifter.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/CycleShifter.clap"
+      ],
       "reaper": true
     },
     {
@@ -176,8 +188,11 @@
       "format": "clap",
       "name": "glBars",
       "file": "glBars.clap",
-      "path": "/usr/lib64/clap/glBars.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/glBars.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/glBars.clap"
+      ],
       "reaper": true
     },
     {
@@ -195,8 +210,11 @@
       "format": "clap",
       "name": "Kars",
       "file": "Kars.clap",
-      "path": "/usr/lib64/clap/Kars.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/Kars.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/Kars.clap"
+      ],
       "reaper": true
     },
     {
@@ -214,48 +232,66 @@
       "format": "clap",
       "name": "MaBitcrush",
       "file": "MaBitcrush.clap",
-      "path": "/usr/lib64/clap/MaBitcrush.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/MaBitcrush.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/MaBitcrush.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "MaFreeverb",
       "file": "MaFreeverb.clap",
-      "path": "/usr/lib64/clap/MaFreeverb.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/MaFreeverb.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/MaFreeverb.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "MaGigaverb",
       "file": "MaGigaverb.clap",
-      "path": "/usr/lib64/clap/MaGigaverb.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/MaGigaverb.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/MaGigaverb.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "MaPitchshift",
       "file": "MaPitchshift.clap",
-      "path": "/usr/lib64/clap/MaPitchshift.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/MaPitchshift.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/MaPitchshift.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "MVerb",
       "file": "MVerb.clap",
-      "path": "/usr/lib64/clap/MVerb.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/MVerb.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/MVerb.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "Nekobi",
       "file": "Nekobi.clap",
-      "path": "/usr/lib64/clap/Nekobi.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/Nekobi.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/Nekobi.clap"
+      ],
       "reaper": true
     },
     {
@@ -295,24 +331,33 @@
       "format": "clap",
       "name": "PingPongPan",
       "file": "PingPongPan.clap",
-      "path": "/usr/lib64/clap/PingPongPan.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/PingPongPan.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/PingPongPan.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "ProM",
       "file": "ProM.clap",
-      "path": "/usr/lib64/clap/ProM.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/ProM.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/ProM.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "SoulForce",
       "file": "SoulForce.clap",
-      "path": "/usr/lib64/clap/SoulForce.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/SoulForce.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/SoulForce.clap"
+      ],
       "reaper": true
     },
     {
@@ -410,21 +455,30 @@
       "name": "3BandEQ-dssi",
       "file": "3BandEQ-dssi.so",
       "path": "/usr/lib64/dssi/3BandEQ-dssi.so",
-      "source": "env:DSSI_PATH"
+      "source": "env:DSSI_PATH",
+      "links": [
+        "/home/vensder/.dssi/3BandEQ-dssi.so"
+      ]
     },
     {
       "format": "dssi",
       "name": "3BandSplitter-dssi",
       "file": "3BandSplitter-dssi.so",
       "path": "/usr/lib64/dssi/3BandSplitter-dssi.so",
-      "source": "env:DSSI_PATH"
+      "source": "env:DSSI_PATH",
+      "links": [
+        "/home/vensder/.dssi/3BandSplitter-dssi.so"
+      ]
     },
     {
       "format": "dssi",
       "name": "AmplitudeImposer-dssi",
       "file": "AmplitudeImposer-dssi.so",
       "path": "/usr/lib64/dssi/AmplitudeImposer-dssi.so",
-      "source": "env:DSSI_PATH"
+      "source": "env:DSSI_PATH",
+      "links": [
+        "/home/vensder/.dssi/AmplitudeImposer-dssi.so"
+      ]
     },
     {
       "format": "dssi",
@@ -441,7 +495,10 @@
       "name": "CycleShifter-dssi",
       "file": "CycleShifter-dssi.so",
       "path": "/usr/lib64/dssi/CycleShifter-dssi.so",
-      "source": "env:DSSI_PATH"
+      "source": "env:DSSI_PATH",
+      "links": [
+        "/home/vensder/.dssi/CycleShifter-dssi.so"
+      ]
     },
     {
       "format": "dssi",
@@ -458,7 +515,10 @@
       "name": "Kars-dssi",
       "file": "Kars-dssi.so",
       "path": "/usr/lib64/dssi/Kars-dssi.so",
-      "source": "env:DSSI_PATH"
+      "source": "env:DSSI_PATH",
+      "links": [
+        "/home/vensder/.dssi/Kars-dssi.so"
+      ]
     },
     {
       "format": "dssi",
@@ -485,28 +545,40 @@
       "name": "MVerb-dssi",
       "file": "MVerb-dssi.so",
       "path": "/usr/lib64/dssi/MVerb-dssi.so",
-      "source": "env:DSSI_PATH"
+      "source": "env:DSSI_PATH",
+      "links": [
+        "/home/vensder/.dssi/MVerb-dssi.so"
+      ]
     },
     {
       "format": "dssi",
       "name": "Nekobi-dssi",
       "file": "Nekobi-dssi.so",
       "path": "/usr/lib64/dssi/Nekobi-dssi.so",
-      "source": "env:DSSI_PATH"
+      "source": "env:DSSI_PATH",
+      "links": [
+        "/home/vensder/.dssi/Nekobi-dssi.so"
+      ]
     },
     {
       "format": "dssi",
       "name": "PingPongPan-dssi",
       "file": "PingPongPan-dssi.so",
       "path": "/usr/lib64/dssi/PingPongPan-dssi.so",
-      "source": "env:DSSI_PATH"
+      "source": "env:DSSI_PATH",
+      "links": [
+        "/home/vensder/.dssi/PingPongPan-dssi.so"
+      ]
     },
     {
       "format": "dssi",
       "name": "SoulForce-dssi",
       "file": "SoulForce-dssi.so",
       "path": "/usr/lib64/dssi/SoulForce-dssi.so",
-      "source": "env:DSSI_PATH"
+      "source": "env:DSSI_PATH",
+      "links": [
+        "/home/vensder/.dssi/SoulForce-dssi.so"
+      ]
     },
     {
       "format": "dssi",
@@ -3963,21 +4035,30 @@
       "name": "3BandEQ-ladspa",
       "file": "3BandEQ-ladspa.so",
       "path": "/usr/lib64/ladspa/3BandEQ-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/3BandEQ-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "3BandSplitter-ladspa",
       "file": "3BandSplitter-ladspa.so",
       "path": "/usr/lib64/ladspa/3BandSplitter-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/3BandSplitter-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "alias_1407",
       "file": "alias_1407.so",
       "path": "/usr/lib64/ladspa/alias_1407.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/alias_1407.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -3991,7 +4072,10 @@
       "name": "allpass_1895",
       "file": "allpass_1895.so",
       "path": "/usr/lib64/ladspa/allpass_1895.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/allpass_1895.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4005,7 +4089,10 @@
       "name": "am_pitchshift_1433",
       "file": "am_pitchshift_1433.so",
       "path": "/usr/lib64/ladspa/am_pitchshift_1433.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/am_pitchshift_1433.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4029,7 +4116,10 @@
       "name": "amp_1181",
       "file": "amp_1181.so",
       "path": "/usr/lib64/ladspa/amp_1181.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/amp_1181.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4043,14 +4133,20 @@
       "name": "AmplitudeImposer-ladspa",
       "file": "AmplitudeImposer-ladspa.so",
       "path": "/usr/lib64/ladspa/AmplitudeImposer-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/AmplitudeImposer-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "analogue_osc_1416",
       "file": "analogue_osc_1416.so",
       "path": "/usr/lib64/ladspa/analogue_osc_1416.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/analogue_osc_1416.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4064,7 +4160,10 @@
       "name": "bandpass_a_iir_1893",
       "file": "bandpass_a_iir_1893.so",
       "path": "/usr/lib64/ladspa/bandpass_a_iir_1893.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/bandpass_a_iir_1893.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4078,7 +4177,10 @@
       "name": "bandpass_iir_1892",
       "file": "bandpass_iir_1892.so",
       "path": "/usr/lib64/ladspa/bandpass_iir_1892.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/bandpass_iir_1892.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4092,7 +4194,10 @@
       "name": "bode_shifter_1431",
       "file": "bode_shifter_1431.so",
       "path": "/usr/lib64/ladspa/bode_shifter_1431.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/bode_shifter_1431.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4106,7 +4211,10 @@
       "name": "bode_shifter_cv_1432",
       "file": "bode_shifter_cv_1432.so",
       "path": "/usr/lib64/ladspa/bode_shifter_cv_1432.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/bode_shifter_cv_1432.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4120,7 +4228,10 @@
       "name": "butterworth_1902",
       "file": "butterworth_1902.so",
       "path": "/usr/lib64/ladspa/butterworth_1902.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/butterworth_1902.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4148,7 +4259,10 @@
       "name": "chebstortion_1430",
       "file": "chebstortion_1430.so",
       "path": "/usr/lib64/ladspa/chebstortion_1430.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/chebstortion_1430.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4169,7 +4283,10 @@
       "name": "comb_1190",
       "file": "comb_1190.so",
       "path": "/usr/lib64/ladspa/comb_1190.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/comb_1190.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4183,7 +4300,10 @@
       "name": "comb_1887",
       "file": "comb_1887.so",
       "path": "/usr/lib64/ladspa/comb_1887.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/comb_1887.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4197,7 +4317,10 @@
       "name": "comb_splitter_1411",
       "file": "comb_splitter_1411.so",
       "path": "/usr/lib64/ladspa/comb_splitter_1411.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/comb_splitter_1411.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4211,7 +4334,10 @@
       "name": "const_1909",
       "file": "const_1909.so",
       "path": "/usr/lib64/ladspa/const_1909.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/const_1909.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4225,7 +4351,10 @@
       "name": "crossover_dist_1404",
       "file": "crossover_dist_1404.so",
       "path": "/usr/lib64/ladspa/crossover_dist_1404.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/crossover_dist_1404.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4239,14 +4368,20 @@
       "name": "CycleShifter-ladspa",
       "file": "CycleShifter-ladspa.so",
       "path": "/usr/lib64/ladspa/CycleShifter-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/CycleShifter-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "dc_remove_1207",
       "file": "dc_remove_1207.so",
       "path": "/usr/lib64/ladspa/dc_remove_1207.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/dc_remove_1207.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4260,7 +4395,10 @@
       "name": "decay_1886",
       "file": "decay_1886.so",
       "path": "/usr/lib64/ladspa/decay_1886.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/decay_1886.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4274,7 +4412,10 @@
       "name": "decimator_1202",
       "file": "decimator_1202.so",
       "path": "/usr/lib64/ladspa/decimator_1202.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/decimator_1202.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4288,7 +4429,10 @@
       "name": "declip_1195",
       "file": "declip_1195.so",
       "path": "/usr/lib64/ladspa/declip_1195.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/declip_1195.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4312,7 +4456,10 @@
       "name": "delay_1898",
       "file": "delay_1898.so",
       "path": "/usr/lib64/ladspa/delay_1898.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/delay_1898.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4326,7 +4473,10 @@
       "name": "delayorama_1402",
       "file": "delayorama_1402.so",
       "path": "/usr/lib64/ladspa/delayorama_1402.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/delayorama_1402.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4340,7 +4490,10 @@
       "name": "diode_1185",
       "file": "diode_1185.so",
       "path": "/usr/lib64/ladspa/diode_1185.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/diode_1185.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4354,7 +4507,10 @@
       "name": "divider_1186",
       "file": "divider_1186.so",
       "path": "/usr/lib64/ladspa/divider_1186.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/divider_1186.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4368,7 +4524,10 @@
       "name": "dj_eq_1901",
       "file": "dj_eq_1901.so",
       "path": "/usr/lib64/ladspa/dj_eq_1901.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/dj_eq_1901.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4382,7 +4541,10 @@
       "name": "dj_flanger_1438",
       "file": "dj_flanger_1438.so",
       "path": "/usr/lib64/ladspa/dj_flanger_1438.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/dj_flanger_1438.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4396,7 +4558,10 @@
       "name": "dyson_compress_1403",
       "file": "dyson_compress_1403.so",
       "path": "/usr/lib64/ladspa/dyson_compress_1403.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/dyson_compress_1403.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4410,7 +4575,10 @@
       "name": "fad_delay_1192",
       "file": "fad_delay_1192.so",
       "path": "/usr/lib64/ladspa/fad_delay_1192.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/fad_delay_1192.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4424,7 +4592,10 @@
       "name": "fast_lookahead_limiter_1913",
       "file": "fast_lookahead_limiter_1913.so",
       "path": "/usr/lib64/ladspa/fast_lookahead_limiter_1913.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/fast_lookahead_limiter_1913.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4448,7 +4619,10 @@
       "name": "flanger_1191",
       "file": "flanger_1191.so",
       "path": "/usr/lib64/ladspa/flanger_1191.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/flanger_1191.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4462,7 +4636,10 @@
       "name": "fm_osc_1415",
       "file": "fm_osc_1415.so",
       "path": "/usr/lib64/ladspa/fm_osc_1415.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/fm_osc_1415.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4476,7 +4653,10 @@
       "name": "foldover_1213",
       "file": "foldover_1213.so",
       "path": "/usr/lib64/ladspa/foldover_1213.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/foldover_1213.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4490,7 +4670,10 @@
       "name": "foverdrive_1196",
       "file": "foverdrive_1196.so",
       "path": "/usr/lib64/ladspa/foverdrive_1196.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/foverdrive_1196.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4504,7 +4687,10 @@
       "name": "freq_tracker_1418",
       "file": "freq_tracker_1418.so",
       "path": "/usr/lib64/ladspa/freq_tracker_1418.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/freq_tracker_1418.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4518,7 +4704,10 @@
       "name": "gate_1410",
       "file": "gate_1410.so",
       "path": "/usr/lib64/ladspa/gate_1410.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/gate_1410.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4532,7 +4721,10 @@
       "name": "giant_flange_1437",
       "file": "giant_flange_1437.so",
       "path": "/usr/lib64/ladspa/giant_flange_1437.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/giant_flange_1437.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4546,7 +4738,10 @@
       "name": "gong_1424",
       "file": "gong_1424.so",
       "path": "/usr/lib64/ladspa/gong_1424.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/gong_1424.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4560,7 +4755,10 @@
       "name": "gong_beater_1439",
       "file": "gong_beater_1439.so",
       "path": "/usr/lib64/ladspa/gong_beater_1439.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/gong_beater_1439.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4574,7 +4772,10 @@
       "name": "gsm_1215",
       "file": "gsm_1215.so",
       "path": "/usr/lib64/ladspa/gsm_1215.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/gsm_1215.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4588,7 +4789,10 @@
       "name": "gverb_1216",
       "file": "gverb_1216.so",
       "path": "/usr/lib64/ladspa/gverb_1216.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/gverb_1216.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4602,7 +4806,10 @@
       "name": "hard_limiter_1413",
       "file": "hard_limiter_1413.so",
       "path": "/usr/lib64/ladspa/hard_limiter_1413.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/hard_limiter_1413.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4616,7 +4823,10 @@
       "name": "harmonic_gen_1220",
       "file": "harmonic_gen_1220.so",
       "path": "/usr/lib64/ladspa/harmonic_gen_1220.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/harmonic_gen_1220.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4630,7 +4840,10 @@
       "name": "hermes_filter_1200",
       "file": "hermes_filter_1200.so",
       "path": "/usr/lib64/ladspa/hermes_filter_1200.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/hermes_filter_1200.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4644,7 +4857,10 @@
       "name": "highpass_iir_1890",
       "file": "highpass_iir_1890.so",
       "path": "/usr/lib64/ladspa/highpass_iir_1890.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/highpass_iir_1890.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4658,7 +4874,10 @@
       "name": "hilbert_1440",
       "file": "hilbert_1440.so",
       "path": "/usr/lib64/ladspa/hilbert_1440.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/hilbert_1440.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4672,7 +4891,10 @@
       "name": "imp_1199",
       "file": "imp_1199.so",
       "path": "/usr/lib64/ladspa/imp_1199.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/imp_1199.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4686,7 +4908,10 @@
       "name": "impulse_1885",
       "file": "impulse_1885.so",
       "path": "/usr/lib64/ladspa/impulse_1885.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/impulse_1885.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4700,7 +4925,10 @@
       "name": "inv_1429",
       "file": "inv_1429.so",
       "path": "/usr/lib64/ladspa/inv_1429.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/inv_1429.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4714,7 +4942,10 @@
       "name": "karaoke_1409",
       "file": "karaoke_1409.so",
       "path": "/usr/lib64/ladspa/karaoke_1409.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/karaoke_1409.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4738,7 +4969,10 @@
       "name": "latency_1914",
       "file": "latency_1914.so",
       "path": "/usr/lib64/ladspa/latency_1914.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/latency_1914.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4752,7 +4986,10 @@
       "name": "lcr_delay_1436",
       "file": "lcr_delay_1436.so",
       "path": "/usr/lib64/ladspa/lcr_delay_1436.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/lcr_delay_1436.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4766,7 +5003,10 @@
       "name": "lowpass_iir_1891",
       "file": "lowpass_iir_1891.so",
       "path": "/usr/lib64/ladspa/lowpass_iir_1891.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/lowpass_iir_1891.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4780,7 +5020,10 @@
       "name": "ls_filter_1908",
       "file": "ls_filter_1908.so",
       "path": "/usr/lib64/ladspa/ls_filter_1908.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/ls_filter_1908.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4804,35 +5047,50 @@
       "name": "MaBitcrush-ladspa",
       "file": "MaBitcrush-ladspa.so",
       "path": "/usr/lib64/ladspa/MaBitcrush-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/MaBitcrush-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "MaFreeverb-ladspa",
       "file": "MaFreeverb-ladspa.so",
       "path": "/usr/lib64/ladspa/MaFreeverb-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/MaFreeverb-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "MaGigaverb-ladspa",
       "file": "MaGigaverb-ladspa.so",
       "path": "/usr/lib64/ladspa/MaGigaverb-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/MaGigaverb-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "MaPitchshift-ladspa",
       "file": "MaPitchshift-ladspa.so",
       "path": "/usr/lib64/ladspa/MaPitchshift-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/MaPitchshift-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "matrix_ms_st_1421",
       "file": "matrix_ms_st_1421.so",
       "path": "/usr/lib64/ladspa/matrix_ms_st_1421.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/matrix_ms_st_1421.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4846,7 +5104,10 @@
       "name": "matrix_spatialiser_1422",
       "file": "matrix_spatialiser_1422.so",
       "path": "/usr/lib64/ladspa/matrix_spatialiser_1422.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/matrix_spatialiser_1422.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4860,7 +5121,10 @@
       "name": "matrix_st_ms_1420",
       "file": "matrix_st_ms_1420.so",
       "path": "/usr/lib64/ladspa/matrix_st_ms_1420.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/matrix_st_ms_1420.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4874,7 +5138,10 @@
       "name": "mbeq_1197",
       "file": "mbeq_1197.so",
       "path": "/usr/lib64/ladspa/mbeq_1197.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/mbeq_1197.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4888,7 +5155,10 @@
       "name": "mod_delay_1419",
       "file": "mod_delay_1419.so",
       "path": "/usr/lib64/ladspa/mod_delay_1419.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/mod_delay_1419.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4902,7 +5172,10 @@
       "name": "multivoice_chorus_1201",
       "file": "multivoice_chorus_1201.so",
       "path": "/usr/lib64/ladspa/multivoice_chorus_1201.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/multivoice_chorus_1201.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4916,7 +5189,10 @@
       "name": "MVerb-ladspa",
       "file": "MVerb-ladspa.so",
       "path": "/usr/lib64/ladspa/MVerb-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/MVerb-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4933,7 +5209,10 @@
       "name": "notch_iir_1894",
       "file": "notch_iir_1894.so",
       "path": "/usr/lib64/ladspa/notch_iir_1894.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/notch_iir_1894.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4947,7 +5226,10 @@
       "name": "phasers_1217",
       "file": "phasers_1217.so",
       "path": "/usr/lib64/ladspa/phasers_1217.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/phasers_1217.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4961,14 +5243,20 @@
       "name": "PingPongPan-ladspa",
       "file": "PingPongPan-ladspa.so",
       "path": "/usr/lib64/ladspa/PingPongPan-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/PingPongPan-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "pitch_scale_1193",
       "file": "pitch_scale_1193.so",
       "path": "/usr/lib64/ladspa/pitch_scale_1193.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/pitch_scale_1193.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4982,7 +5270,10 @@
       "name": "pitch_scale_1194",
       "file": "pitch_scale_1194.so",
       "path": "/usr/lib64/ladspa/pitch_scale_1194.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/pitch_scale_1194.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -4996,7 +5287,10 @@
       "name": "plate_1423",
       "file": "plate_1423.so",
       "path": "/usr/lib64/ladspa/plate_1423.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/plate_1423.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5010,7 +5304,10 @@
       "name": "pointer_cast_1910",
       "file": "pointer_cast_1910.so",
       "path": "/usr/lib64/ladspa/pointer_cast_1910.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/pointer_cast_1910.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5024,7 +5321,10 @@
       "name": "rate_shifter_1417",
       "file": "rate_shifter_1417.so",
       "path": "/usr/lib64/ladspa/rate_shifter_1417.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/rate_shifter_1417.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5038,7 +5338,10 @@
       "name": "retro_flange_1208",
       "file": "retro_flange_1208.so",
       "path": "/usr/lib64/ladspa/retro_flange_1208.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/retro_flange_1208.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5052,7 +5355,10 @@
       "name": "revdelay_1605",
       "file": "revdelay_1605.so",
       "path": "/usr/lib64/ladspa/revdelay_1605.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/revdelay_1605.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5066,7 +5372,10 @@
       "name": "ringmod_1188",
       "file": "ringmod_1188.so",
       "path": "/usr/lib64/ladspa/ringmod_1188.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/ringmod_1188.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5080,7 +5389,10 @@
       "name": "satan_maximiser_1408",
       "file": "satan_maximiser_1408.so",
       "path": "/usr/lib64/ladspa/satan_maximiser_1408.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/satan_maximiser_1408.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5094,7 +5406,10 @@
       "name": "sc1_1425",
       "file": "sc1_1425.so",
       "path": "/usr/lib64/ladspa/sc1_1425.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/sc1_1425.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5108,7 +5423,10 @@
       "name": "sc2_1426",
       "file": "sc2_1426.so",
       "path": "/usr/lib64/ladspa/sc2_1426.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/sc2_1426.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5122,7 +5440,10 @@
       "name": "sc3_1427",
       "file": "sc3_1427.so",
       "path": "/usr/lib64/ladspa/sc3_1427.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/sc3_1427.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5136,7 +5457,10 @@
       "name": "sc4_1882",
       "file": "sc4_1882.so",
       "path": "/usr/lib64/ladspa/sc4_1882.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/sc4_1882.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5150,7 +5474,10 @@
       "name": "sc4m_1916",
       "file": "sc4m_1916.so",
       "path": "/usr/lib64/ladspa/sc4m_1916.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/sc4m_1916.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5164,7 +5491,10 @@
       "name": "se4_1883",
       "file": "se4_1883.so",
       "path": "/usr/lib64/ladspa/se4_1883.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/se4_1883.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5178,7 +5508,10 @@
       "name": "shaper_1187",
       "file": "shaper_1187.so",
       "path": "/usr/lib64/ladspa/shaper_1187.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/shaper_1187.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5192,7 +5525,10 @@
       "name": "sifter_1210",
       "file": "sifter_1210.so",
       "path": "/usr/lib64/ladspa/sifter_1210.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/sifter_1210.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5206,7 +5542,10 @@
       "name": "sin_cos_1881",
       "file": "sin_cos_1881.so",
       "path": "/usr/lib64/ladspa/sin_cos_1881.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/sin_cos_1881.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5230,7 +5569,10 @@
       "name": "single_para_1203",
       "file": "single_para_1203.so",
       "path": "/usr/lib64/ladspa/single_para_1203.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/single_para_1203.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5244,7 +5586,10 @@
       "name": "sinus_wavewrapper_1198",
       "file": "sinus_wavewrapper_1198.so",
       "path": "/usr/lib64/ladspa/sinus_wavewrapper_1198.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/sinus_wavewrapper_1198.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5258,7 +5603,10 @@
       "name": "smooth_decimate_1414",
       "file": "smooth_decimate_1414.so",
       "path": "/usr/lib64/ladspa/smooth_decimate_1414.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/smooth_decimate_1414.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5272,14 +5620,20 @@
       "name": "SoulForce-ladspa",
       "file": "SoulForce-ladspa.so",
       "path": "/usr/lib64/ladspa/SoulForce-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/SoulForce-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "split_1406",
       "file": "split_1406.so",
       "path": "/usr/lib64/ladspa/split_1406.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/split_1406.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5293,7 +5647,10 @@
       "name": "step_muxer_1212",
       "file": "step_muxer_1212.so",
       "path": "/usr/lib64/ladspa/step_muxer_1212.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/step_muxer_1212.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5307,7 +5664,10 @@
       "name": "surround_encoder_1401",
       "file": "surround_encoder_1401.so",
       "path": "/usr/lib64/ladspa/surround_encoder_1401.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/surround_encoder_1401.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5321,7 +5681,10 @@
       "name": "svf_1214",
       "file": "svf_1214.so",
       "path": "/usr/lib64/ladspa/svf_1214.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/svf_1214.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5468,7 +5831,10 @@
       "name": "tape_delay_1211",
       "file": "tape_delay_1211.so",
       "path": "/usr/lib64/ladspa/tape_delay_1211.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/tape_delay_1211.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5482,7 +5848,10 @@
       "name": "transient_1206",
       "file": "transient_1206.so",
       "path": "/usr/lib64/ladspa/transient_1206.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/transient_1206.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5496,7 +5865,10 @@
       "name": "triple_para_1204",
       "file": "triple_para_1204.so",
       "path": "/usr/lib64/ladspa/triple_para_1204.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/triple_para_1204.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5510,7 +5882,10 @@
       "name": "valve_1209",
       "file": "valve_1209.so",
       "path": "/usr/lib64/ladspa/valve_1209.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/valve_1209.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5524,7 +5899,10 @@
       "name": "valve_rect_1405",
       "file": "valve_rect_1405.so",
       "path": "/usr/lib64/ladspa/valve_rect_1405.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/valve_rect_1405.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5538,7 +5916,10 @@
       "name": "vocoder_1337",
       "file": "vocoder_1337.so",
       "path": "/usr/lib64/ladspa/vocoder_1337.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/vocoder_1337.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5552,7 +5933,10 @@
       "name": "vynil_1905",
       "file": "vynil_1905.so",
       "path": "/usr/lib64/ladspa/vynil_1905.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/vynil_1905.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5566,7 +5950,10 @@
       "name": "wave_terrain_1412",
       "file": "wave_terrain_1412.so",
       "path": "/usr/lib64/ladspa/wave_terrain_1412.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/wave_terrain_1412.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5580,7 +5967,10 @@
       "name": "xfade_1915",
       "file": "xfade_1915.so",
       "path": "/usr/lib64/ladspa/xfade_1915.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/xfade_1915.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5594,7 +5984,10 @@
       "name": "zm1_1428",
       "file": "zm1_1428.so",
       "path": "/usr/lib64/ladspa/zm1_1428.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/zm1_1428.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -5637,6 +6030,9 @@
       "path": "/usr/lib64/lv2/3BandEQ.lv2",
       "version": "2.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/3BandEQ.lv2"
+      ],
       "reaper": true
     },
     {
@@ -5647,6 +6043,9 @@
       "path": "/usr/lib64/lv2/3BandSplitter.lv2",
       "version": "2.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/3BandSplitter.lv2"
+      ],
       "reaper": true
     },
     {
@@ -5656,6 +6055,9 @@
       "file": "phasers-swh.lv2",
       "path": "/usr/lib64/lv2/phasers-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/phasers-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -5665,6 +6067,9 @@
       "file": "a_law-swh.lv2",
       "path": "/usr/lib64/lv2/a_law-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/a_law-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -5699,6 +6104,9 @@
       "file": "alias-swh.lv2",
       "path": "/usr/lib64/lv2/alias-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/alias-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -5708,6 +6116,9 @@
       "file": "allpass-swh.lv2",
       "path": "/usr/lib64/lv2/allpass-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/allpass-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -5717,6 +6128,9 @@
       "file": "allpass-swh.lv2",
       "path": "/usr/lib64/lv2/allpass-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/allpass-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -5726,6 +6140,9 @@
       "file": "allpass-swh.lv2",
       "path": "/usr/lib64/lv2/allpass-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/allpass-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -5735,6 +6152,9 @@
       "file": "am_pitchshift-swh.lv2",
       "path": "/usr/lib64/lv2/am_pitchshift-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/am_pitchshift-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -5745,6 +6165,9 @@
       "path": "/usr/lib64/lv2/AmplitudeImposer.lv2",
       "version": "1.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/AmplitudeImposer.lv2"
+      ],
       "reaper": true
     },
     {
@@ -5767,6 +6190,9 @@
       "file": "analogue_osc-swh.lv2",
       "path": "/usr/lib64/lv2/analogue_osc-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/analogue_osc-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -5776,6 +6202,9 @@
       "file": "latency-swh.lv2",
       "path": "/usr/lib64/lv2/latency-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/latency-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -5785,6 +6214,9 @@
       "file": "divider-swh.lv2",
       "path": "/usr/lib64/lv2/divider-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/divider-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -5833,6 +6265,9 @@
       "file": "phasers-swh.lv2",
       "path": "/usr/lib64/lv2/phasers-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/phasers-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -5842,6 +6277,9 @@
       "file": "satan_maximiser-swh.lv2",
       "path": "/usr/lib64/lv2/satan_maximiser-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/satan_maximiser-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -5976,6 +6414,9 @@
       "file": "bode_shifter-swh.lv2",
       "path": "/usr/lib64/lv2/bode_shifter-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/bode_shifter-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -5985,6 +6426,9 @@
       "file": "bode_shifter_cv-swh.lv2",
       "path": "/usr/lib64/lv2/bode_shifter_cv-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/bode_shifter_cv-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -6683,6 +7127,9 @@
       "file": "chebstortion-swh.lv2",
       "path": "/usr/lib64/lv2/chebstortion-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/chebstortion-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -6692,6 +7139,9 @@
       "file": "comb-swh.lv2",
       "path": "/usr/lib64/lv2/comb-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/comb-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -6701,6 +7151,9 @@
       "file": "comb-swh.lv2",
       "path": "/usr/lib64/lv2/comb-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/comb-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -6710,6 +7163,9 @@
       "file": "comb-swh.lv2",
       "path": "/usr/lib64/lv2/comb-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/comb-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -6719,6 +7175,9 @@
       "file": "simple_comb-swh.lv2",
       "path": "/usr/lib64/lv2/simple_comb-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/simple_comb-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -6728,6 +7187,9 @@
       "file": "comb_splitter-swh.lv2",
       "path": "/usr/lib64/lv2/comb_splitter-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/comb_splitter-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -6737,6 +7199,9 @@
       "file": "const-swh.lv2",
       "path": "/usr/lib64/lv2/const-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/const-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -6811,6 +7276,9 @@
       "file": "xfade-swh.lv2",
       "path": "/usr/lib64/lv2/xfade-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/xfade-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -6820,6 +7288,9 @@
       "file": "xfade-swh.lv2",
       "path": "/usr/lib64/lv2/xfade-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/xfade-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -6829,6 +7300,9 @@
       "file": "crossover_dist-swh.lv2",
       "path": "/usr/lib64/lv2/crossover_dist-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/crossover_dist-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -6839,6 +7313,9 @@
       "path": "/usr/lib64/lv2/CycleShifter.lv2",
       "version": "1.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/CycleShifter.lv2"
+      ],
       "reaper": true
     },
     {
@@ -6848,6 +7325,9 @@
       "file": "dc_remove-swh.lv2",
       "path": "/usr/lib64/lv2/dc_remove-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/dc_remove-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -6857,6 +7337,9 @@
       "file": "decimator-swh.lv2",
       "path": "/usr/lib64/lv2/decimator-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/decimator-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -6866,6 +7349,9 @@
       "file": "declip-swh.lv2",
       "path": "/usr/lib64/lv2/declip-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/declip-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -6875,6 +7361,9 @@
       "file": "delayorama-swh.lv2",
       "path": "/usr/lib64/lv2/delayorama-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/delayorama-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -6923,6 +7412,9 @@
       "file": "diode-swh.lv2",
       "path": "/usr/lib64/lv2/diode-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/diode-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -6932,6 +7424,9 @@
       "file": "dj_eq-swh.lv2",
       "path": "/usr/lib64/lv2/dj_eq-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/dj_eq-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -6941,6 +7436,9 @@
       "file": "dj_eq-swh.lv2",
       "path": "/usr/lib64/lv2/dj_eq-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/dj_eq-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -6950,6 +7448,9 @@
       "file": "dj_flanger-swh.lv2",
       "path": "/usr/lib64/lv2/dj_flanger-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/dj_flanger-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -6985,6 +7486,9 @@
       "file": "dyson_compress-swh.lv2",
       "path": "/usr/lib64/lv2/dyson_compress-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/dyson_compress-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7117,6 +7621,9 @@
       "file": "decay-swh.lv2",
       "path": "/usr/lib64/lv2/decay-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/decay-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7127,6 +7634,9 @@
       "path": "/usr/lib64/lv2/fabla.lv2",
       "version": "3.2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/fabla.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7136,6 +7646,9 @@
       "file": "fast_lookahead_limiter-swh.lv2",
       "path": "/usr/lib64/lv2/fast_lookahead_limiter-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/fast_lookahead_limiter-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7145,6 +7658,9 @@
       "file": "foverdrive-swh.lv2",
       "path": "/usr/lib64/lv2/foverdrive-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/foverdrive-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7154,6 +7670,9 @@
       "file": "flanger-swh.lv2",
       "path": "/usr/lib64/lv2/flanger-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/flanger-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7163,6 +7682,9 @@
       "file": "fm_osc-swh.lv2",
       "path": "/usr/lib64/lv2/fm_osc-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/fm_osc-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7172,6 +7694,9 @@
       "file": "foldover-swh.lv2",
       "path": "/usr/lib64/lv2/foldover-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/foldover-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7181,6 +7706,9 @@
       "file": "fad_delay-swh.lv2",
       "path": "/usr/lib64/lv2/fad_delay-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/fad_delay-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7190,6 +7718,9 @@
       "file": "freq_tracker-swh.lv2",
       "path": "/usr/lib64/lv2/freq_tracker-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/freq_tracker-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7198,6 +7729,29 @@
       "id": "http://plugin.org.uk/swh-plugins/gate",
       "file": "gate-swh.lv2",
       "path": "/usr/lib64/lv2/gate-swh.lv2",
+      "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/gate-swh.lv2"
+      ],
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "Geonkick",
+      "id": "http://geonkick.org/geonkick",
+      "file": "geonkick.lv2",
+      "path": "/usr/lib64/lv2/geonkick.lv2",
+      "version": "20.0",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "Geonkick Single",
+      "id": "http://geonkick.org/geonkick/single",
+      "file": "geonkick.lv2",
+      "path": "/usr/lib64/lv2/geonkick.lv2",
+      "version": "20.0",
       "source": "env:LV2_PATH",
       "reaper": true
     },
@@ -7208,6 +7762,9 @@
       "file": "giant_flange-swh.lv2",
       "path": "/usr/lib64/lv2/giant_flange-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/giant_flange-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7217,6 +7774,9 @@
       "file": "bandpass_a_iir-swh.lv2",
       "path": "/usr/lib64/lv2/bandpass_a_iir-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/bandpass_a_iir-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7226,6 +7786,9 @@
       "file": "bandpass_iir-swh.lv2",
       "path": "/usr/lib64/lv2/bandpass_iir-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/bandpass_iir-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7235,6 +7798,9 @@
       "file": "butterworth-swh.lv2",
       "path": "/usr/lib64/lv2/butterworth-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/butterworth-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7244,6 +7810,9 @@
       "file": "butterworth-swh.lv2",
       "path": "/usr/lib64/lv2/butterworth-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/butterworth-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7253,6 +7822,9 @@
       "file": "butterworth-swh.lv2",
       "path": "/usr/lib64/lv2/butterworth-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/butterworth-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7262,6 +7834,9 @@
       "file": "highpass_iir-swh.lv2",
       "path": "/usr/lib64/lv2/highpass_iir-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/highpass_iir-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7271,6 +7846,9 @@
       "file": "lowpass_iir-swh.lv2",
       "path": "/usr/lib64/lv2/lowpass_iir-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/lowpass_iir-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7281,6 +7859,9 @@
       "path": "/usr/lib64/lv2/glBars.lv2",
       "version": "2.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/glBars.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7290,6 +7871,9 @@
       "file": "gong_beater-swh.lv2",
       "path": "/usr/lib64/lv2/gong_beater-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/gong_beater-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7299,6 +7883,9 @@
       "file": "gong-swh.lv2",
       "path": "/usr/lib64/lv2/gong-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/gong-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7308,6 +7895,9 @@
       "file": "gverb-swh.lv2",
       "path": "/usr/lib64/lv2/gverb-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/gverb-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7317,6 +7907,9 @@
       "file": "hard_limiter-swh.lv2",
       "path": "/usr/lib64/lv2/hard_limiter-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/hard_limiter-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7326,6 +7919,9 @@
       "file": "harmonic_gen-swh.lv2",
       "path": "/usr/lib64/lv2/harmonic_gen-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/harmonic_gen-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7348,6 +7944,9 @@
       "file": "hermes_filter-swh.lv2",
       "path": "/usr/lib64/lv2/hermes_filter-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/hermes_filter-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7357,6 +7956,9 @@
       "file": "pitch_scale-swh.lv2",
       "path": "/usr/lib64/lv2/pitch_scale-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/pitch_scale-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7366,6 +7968,9 @@
       "file": "hilbert-swh.lv2",
       "path": "/usr/lib64/lv2/hilbert-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/hilbert-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7375,6 +7980,9 @@
       "file": "inv-swh.lv2",
       "path": "/usr/lib64/lv2/inv-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/inv-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7475,6 +8083,9 @@
       "file": "karaoke-swh.lv2",
       "path": "/usr/lib64/lv2/karaoke-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/karaoke-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7485,6 +8096,9 @@
       "path": "/usr/lib64/lv2/Kars.lv2",
       "version": "3.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/Kars.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7494,6 +8108,9 @@
       "file": "lcr_delay-swh.lv2",
       "path": "/usr/lib64/lv2/lcr_delay-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/lcr_delay-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7516,6 +8133,9 @@
       "file": "phasers-swh.lv2",
       "path": "/usr/lib64/lv2/phasers-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/phasers-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7525,6 +8145,9 @@
       "file": "lookahead_limiter-swh.lv2",
       "path": "/usr/lib64/lv2/lookahead_limiter-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/lookahead_limiter-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7534,6 +8157,9 @@
       "file": "lookahead_limiter_const-swh.lv2",
       "path": "/usr/lib64/lv2/lookahead_limiter_const-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/lookahead_limiter_const-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7543,6 +8169,9 @@
       "file": "ls_filter-swh.lv2",
       "path": "/usr/lib64/lv2/ls_filter-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ls_filter-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -10127,6 +10756,9 @@
       "path": "/usr/lib64/lv2/MaBitcrush.lv2",
       "version": "1.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/MaBitcrush.lv2"
+      ],
       "reaper": true
     },
     {
@@ -10137,6 +10769,9 @@
       "path": "/usr/lib64/lv2/MaFreeverb.lv2",
       "version": "1.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/MaFreeverb.lv2"
+      ],
       "reaper": true
     },
     {
@@ -10147,6 +10782,9 @@
       "path": "/usr/lib64/lv2/MaGigaverb.lv2",
       "version": "1.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/MaGigaverb.lv2"
+      ],
       "reaper": true
     },
     {
@@ -10157,6 +10795,9 @@
       "path": "/usr/lib64/lv2/MaPitchshift.lv2",
       "version": "1.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/MaPitchshift.lv2"
+      ],
       "reaper": true
     },
     {
@@ -10179,6 +10820,9 @@
       "file": "matrix_spatialiser-swh.lv2",
       "path": "/usr/lib64/lv2/matrix_spatialiser-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/matrix_spatialiser-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -10188,6 +10832,9 @@
       "file": "matrix_ms_st-swh.lv2",
       "path": "/usr/lib64/lv2/matrix_ms_st-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/matrix_ms_st-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -10197,6 +10844,9 @@
       "file": "matrix_st_ms-swh.lv2",
       "path": "/usr/lib64/lv2/matrix_st_ms-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/matrix_st_ms-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -10856,6 +11506,9 @@
       "file": "mod_delay-swh.lv2",
       "path": "/usr/lib64/lv2/mod_delay-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/mod_delay-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -10865,6 +11518,9 @@
       "file": "split-swh.lv2",
       "path": "/usr/lib64/lv2/split-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/split-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -10874,6 +11530,9 @@
       "file": "mbeq-swh.lv2",
       "path": "/usr/lib64/lv2/mbeq-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/mbeq-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -10883,6 +11542,9 @@
       "file": "multivoice_chorus-swh.lv2",
       "path": "/usr/lib64/lv2/multivoice_chorus-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/multivoice_chorus-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -10893,6 +11555,9 @@
       "path": "/usr/lib64/lv2/MVerb.lv2",
       "version": "2.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/MVerb.lv2"
+      ],
       "reaper": true
     },
     {
@@ -10903,6 +11568,9 @@
       "path": "/usr/lib64/lv2/Nekobi.lv2",
       "version": "3.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/Nekobi.lv2"
+      ],
       "reaper": true
     },
     {
@@ -10938,6 +11606,9 @@
       "file": "impulse-swh.lv2",
       "path": "/usr/lib64/lv2/impulse-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/impulse-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -10973,6 +11644,9 @@
       "file": "offset-swh.lv2",
       "path": "/usr/lib64/lv2/offset-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/offset-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11099,6 +11773,9 @@
       "path": "/usr/lib64/lv2/PingPongPan.lv2",
       "version": "2.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/PingPongPan.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11108,6 +11785,9 @@
       "file": "plate-swh.lv2",
       "path": "/usr/lib64/lv2/plate-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/plate-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11117,6 +11797,9 @@
       "file": "pointer_cast-swh.lv2",
       "path": "/usr/lib64/lv2/pointer_cast-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/pointer_cast-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11127,6 +11810,9 @@
       "path": "/usr/lib64/lv2/ProM.lv2",
       "version": "2.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ProM.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11136,6 +11822,9 @@
       "file": "rate_shifter-swh.lv2",
       "path": "/usr/lib64/lv2/rate_shifter-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/rate_shifter-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11165,6 +11854,9 @@
       "file": "retro_flange-swh.lv2",
       "path": "/usr/lib64/lv2/retro_flange-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/retro_flange-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11174,6 +11866,9 @@
       "file": "revdelay-swh.lv2",
       "path": "/usr/lib64/lv2/revdelay-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/revdelay-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11183,6 +11878,9 @@
       "file": "ringmod-swh.lv2",
       "path": "/usr/lib64/lv2/ringmod-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ringmod-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11192,6 +11890,9 @@
       "file": "ringmod-swh.lv2",
       "path": "/usr/lib64/lv2/ringmod-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ringmod-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11279,6 +11980,9 @@
       "file": "sc1-swh.lv2",
       "path": "/usr/lib64/lv2/sc1-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/sc1-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11288,6 +11992,9 @@
       "file": "sc2-swh.lv2",
       "path": "/usr/lib64/lv2/sc2-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/sc2-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11297,6 +12004,9 @@
       "file": "sc3-swh.lv2",
       "path": "/usr/lib64/lv2/sc3-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/sc3-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11306,6 +12016,9 @@
       "file": "sc4-swh.lv2",
       "path": "/usr/lib64/lv2/sc4-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/sc4-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11315,6 +12028,9 @@
       "file": "se4-swh.lv2",
       "path": "/usr/lib64/lv2/se4-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/se4-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11337,6 +12053,9 @@
       "file": "sifter-swh.lv2",
       "path": "/usr/lib64/lv2/sifter-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/sifter-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11346,6 +12065,9 @@
       "file": "amp-swh.lv2",
       "path": "/usr/lib64/lv2/amp-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/amp-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11367,6 +12089,9 @@
       "file": "delay-swh.lv2",
       "path": "/usr/lib64/lv2/delay-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/delay-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11376,6 +12101,9 @@
       "file": "delay-swh.lv2",
       "path": "/usr/lib64/lv2/delay-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/delay-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11385,6 +12113,9 @@
       "file": "delay-swh.lv2",
       "path": "/usr/lib64/lv2/delay-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/delay-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11446,6 +12177,9 @@
       "file": "sin_cos-swh.lv2",
       "path": "/usr/lib64/lv2/sin_cos-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/sin_cos-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11455,6 +12189,9 @@
       "file": "single_para-swh.lv2",
       "path": "/usr/lib64/lv2/single_para-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/single_para-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11464,6 +12201,9 @@
       "file": "sinus_wavewrapper-swh.lv2",
       "path": "/usr/lib64/lv2/sinus_wavewrapper-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/sinus_wavewrapper-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11473,6 +12213,9 @@
       "file": "smooth_decimate-swh.lv2",
       "path": "/usr/lib64/lv2/smooth_decimate-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/smooth_decimate-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11483,6 +12226,9 @@
       "path": "/usr/lib64/lv2/SoulForce.lv2",
       "version": "1.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/SoulForce.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11518,6 +12264,9 @@
       "file": "svf-swh.lv2",
       "path": "/usr/lib64/lv2/svf-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/svf-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11683,6 +12432,9 @@
       "file": "surround_encoder-swh.lv2",
       "path": "/usr/lib64/lv2/surround_encoder-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/surround_encoder-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11692,6 +12444,9 @@
       "file": "tape_delay-swh.lv2",
       "path": "/usr/lib64/lv2/tape_delay-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/tape_delay-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11714,6 +12469,9 @@
       "file": "transient-swh.lv2",
       "path": "/usr/lib64/lv2/transient-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/transient-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11723,6 +12481,9 @@
       "file": "triple_para-swh.lv2",
       "path": "/usr/lib64/lv2/triple_para-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/triple_para-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11784,6 +12545,9 @@
       "file": "valve_rect-swh.lv2",
       "path": "/usr/lib64/lv2/valve_rect-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/valve_rect-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11793,6 +12557,9 @@
       "file": "valve-swh.lv2",
       "path": "/usr/lib64/lv2/valve-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/valve-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11854,6 +12621,9 @@
       "file": "vynil-swh.lv2",
       "path": "/usr/lib64/lv2/vynil-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/vynil-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11863,6 +12633,9 @@
       "file": "shaper-swh.lv2",
       "path": "/usr/lib64/lv2/shaper-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/shaper-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -11872,6 +12645,9 @@
       "file": "wave_terrain-swh.lv2",
       "path": "/usr/lib64/lv2/wave_terrain-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/wave_terrain-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -12141,6 +12917,9 @@
       "file": "zm1-swh.lv2",
       "path": "/usr/lib64/lv2/zm1-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/zm1-swh.lv2"
+      ],
       "reaper": true
     },
     {
@@ -12254,14 +13033,20 @@
       "file": "u_law-swh.lv2",
       "path": "/usr/lib64/lv2/u_law-swh.lv2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/u_law-swh.lv2"
+      ],
       "reaper": true
     },
     {
       "format": "vst2",
       "name": "3BandEQ-vst",
       "file": "3BandEQ-vst.so",
-      "path": "/usr/lib64/vst/3BandEQ-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/3BandEQ-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/3BandEQ-vst.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1144210769": "3 Band EQ"
@@ -12271,8 +13056,11 @@
       "format": "vst2",
       "name": "3BandSplitter-vst",
       "file": "3BandSplitter-vst.so",
-      "path": "/usr/lib64/vst/3BandSplitter-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/3BandSplitter-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/3BandSplitter-vst.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1144210771": "3 Band Splitter"
@@ -12296,8 +13084,11 @@
       "format": "vst2",
       "name": "AmplitudeImposer-vst",
       "file": "AmplitudeImposer-vst.so",
-      "path": "/usr/lib64/vst/AmplitudeImposer-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/AmplitudeImposer-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/AmplitudeImposer-vst.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1097681261": "Amplitude Imposer"
@@ -12441,8 +13232,11 @@
       "format": "vst2",
       "name": "CycleShifter-vst",
       "file": "CycleShifter-vst.so",
-      "path": "/usr/lib64/vst/CycleShifter-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/CycleShifter-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/CycleShifter-vst.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1129539188": "Cycle Shifter"
@@ -12460,8 +13254,11 @@
       "format": "vst2",
       "name": "glBars-vst",
       "file": "glBars-vst.so",
-      "path": "/usr/lib64/vst/glBars-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/glBars-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/glBars-vst.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1147628610": "glBars"
@@ -12493,8 +13290,11 @@
       "format": "vst2",
       "name": "Kars-vst",
       "file": "Kars-vst.so",
-      "path": "/usr/lib64/vst/Kars-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/Kars-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/Kars-vst.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1145795187": "Kars"
@@ -12792,8 +13592,11 @@
       "format": "vst2",
       "name": "MaBitcrush-vst",
       "file": "MaBitcrush-vst.so",
-      "path": "/usr/lib64/vst/MaBitcrush-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/MaBitcrush-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/MaBitcrush-vst.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1145922147": "MaBitcrush"
@@ -12803,8 +13606,11 @@
       "format": "vst2",
       "name": "MaFreeverb-vst",
       "file": "MaFreeverb-vst.so",
-      "path": "/usr/lib64/vst/MaFreeverb-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/MaFreeverb-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/MaFreeverb-vst.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1145923190": "MaFreeverb"
@@ -12814,8 +13620,11 @@
       "format": "vst2",
       "name": "MaGigaverb-vst",
       "file": "MaGigaverb-vst.so",
-      "path": "/usr/lib64/vst/MaGigaverb-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/MaGigaverb-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/MaGigaverb-vst.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1145923446": "MaGigaverb"
@@ -12825,8 +13634,11 @@
       "format": "vst2",
       "name": "MaPitchshift-vst",
       "file": "MaPitchshift-vst.so",
-      "path": "/usr/lib64/vst/MaPitchshift-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/MaPitchshift-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/MaPitchshift-vst.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1145925747": "MaPitchshift"
@@ -12836,8 +13648,11 @@
       "format": "vst2",
       "name": "MVerb-vst",
       "file": "MVerb-vst.so",
-      "path": "/usr/lib64/vst/MVerb-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/MVerb-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/MVerb-vst.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1297511010": "MVerb"
@@ -12847,8 +13662,11 @@
       "format": "vst2",
       "name": "Nekobi-vst",
       "file": "Nekobi-vst.so",
-      "path": "/usr/lib64/vst/Nekobi-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/Nekobi-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/Nekobi-vst.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1145988459": "Nekobi"
@@ -12914,8 +13732,11 @@
       "format": "vst2",
       "name": "PingPongPan-vst",
       "file": "PingPongPan-vst.so",
-      "path": "/usr/lib64/vst/PingPongPan-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/PingPongPan-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/PingPongPan-vst.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1146114128": "Ping Pong Pan"
@@ -12925,8 +13746,11 @@
       "format": "vst2",
       "name": "ProM",
       "file": "ProM.so",
-      "path": "/usr/lib64/vst/ProM.vst/ProM.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/ProM.vst/ProM.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/ProM.vst/ProM.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1146122829": "ProM"
@@ -13293,8 +14117,11 @@
       "format": "vst2",
       "name": "SoulForce-vst",
       "file": "SoulForce-vst.so",
-      "path": "/usr/lib64/vst/SoulForce-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/SoulForce-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/SoulForce-vst.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1399604850": "Soul Force"
@@ -13477,8 +14304,11 @@
       "format": "vst3",
       "name": "3BandEQ",
       "file": "3BandEQ.vst3",
-      "path": "/usr/lib64/vst3/3BandEQ.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/3BandEQ.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/3BandEQ.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "1504372921": "3 Band EQ"
@@ -13488,8 +14318,11 @@
       "format": "vst3",
       "name": "3BandSplitter",
       "file": "3BandSplitter.vst3",
-      "path": "/usr/lib64/vst3/3BandSplitter.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/3BandSplitter.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/3BandSplitter.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "2060667191": "3 Band Splitter"
@@ -13514,8 +14347,11 @@
       "format": "vst3",
       "name": "AmplitudeImposer",
       "file": "AmplitudeImposer.vst3",
-      "path": "/usr/lib64/vst3/AmplitudeImposer.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/AmplitudeImposer.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/AmplitudeImposer.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "371056912": "Amplitude Imposer"
@@ -13525,8 +14361,11 @@
       "format": "vst3",
       "name": "CycleShifter",
       "file": "CycleShifter.vst3",
-      "path": "/usr/lib64/vst3/CycleShifter.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/CycleShifter.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/CycleShifter.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "1835691872": "Cycle Shifter"
@@ -13551,8 +14390,11 @@
       "format": "vst3",
       "name": "glBars",
       "file": "glBars.vst3",
-      "path": "/usr/lib64/vst3/glBars.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/glBars.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/glBars.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "109478665": "glBars"
@@ -13602,8 +14444,11 @@
       "format": "vst3",
       "name": "Kars",
       "file": "Kars.vst3",
-      "path": "/usr/lib64/vst3/Kars.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/Kars.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/Kars.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "1761078314": "Kars"
@@ -13825,8 +14670,11 @@
       "format": "vst3",
       "name": "MaBitcrush",
       "file": "MaBitcrush.vst3",
-      "path": "/usr/lib64/vst3/MaBitcrush.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/MaBitcrush.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/MaBitcrush.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "1485782068": "MaBitcrush"
@@ -13836,8 +14684,11 @@
       "format": "vst3",
       "name": "MaFreeverb",
       "file": "MaFreeverb.vst3",
-      "path": "/usr/lib64/vst3/MaFreeverb.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/MaFreeverb.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/MaFreeverb.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "1569143657": "MaFreeverb"
@@ -13847,8 +14698,11 @@
       "format": "vst3",
       "name": "MaGigaverb",
       "file": "MaGigaverb.vst3",
-      "path": "/usr/lib64/vst3/MaGigaverb.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/MaGigaverb.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/MaGigaverb.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "2059863306": "MaGigaverb"
@@ -13858,8 +14712,11 @@
       "format": "vst3",
       "name": "MaPitchshift",
       "file": "MaPitchshift.vst3",
-      "path": "/usr/lib64/vst3/MaPitchshift.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/MaPitchshift.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/MaPitchshift.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "1890822198": "MaPitchshift"
@@ -13880,8 +14737,11 @@
       "format": "vst3",
       "name": "MVerb",
       "file": "MVerb.vst3",
-      "path": "/usr/lib64/vst3/MVerb.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/MVerb.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/MVerb.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "62957325": "MVerb"
@@ -13891,8 +14751,11 @@
       "format": "vst3",
       "name": "Nekobi",
       "file": "Nekobi.vst3",
-      "path": "/usr/lib64/vst3/Nekobi.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/Nekobi.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/Nekobi.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "1714860162": "Nekobi"
@@ -13962,8 +14825,11 @@
       "format": "vst3",
       "name": "PingPongPan",
       "file": "PingPongPan.vst3",
-      "path": "/usr/lib64/vst3/PingPongPan.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/PingPongPan.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/PingPongPan.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "1316126984": "Ping Pong Pan"
@@ -13984,8 +14850,11 @@
       "format": "vst3",
       "name": "ProM",
       "file": "ProM.vst3",
-      "path": "/usr/lib64/vst3/ProM.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/ProM.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/ProM.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "605605727": "ProM"
@@ -13995,8 +14864,11 @@
       "format": "vst3",
       "name": "SoulForce",
       "file": "SoulForce.vst3",
-      "path": "/usr/lib64/vst3/SoulForce.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/SoulForce.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/SoulForce.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "1100536313": "Soul Force"
