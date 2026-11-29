@@ -3,7 +3,7 @@
   "host": "slackware.cool",
   "os": "Slackware 15.0 x86_64 (post 15.0 -current)",
   "user": "vensder",
-  "generated": "2026-11-29T13:09:42+13:00",
+  "generated": "2026-11-29T13:46:53+13:00",
   "search_dirs": [
     {
       "format": "vst2",
@@ -7743,6 +7743,9 @@
       "path": "/usr/lib64/lv2/geonkick.lv2",
       "version": "20.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/geonkick.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7753,6 +7756,9 @@
       "path": "/usr/lib64/lv2/geonkick.lv2",
       "version": "20.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/geonkick.lv2"
+      ],
       "reaper": true
     },
     {
@@ -14385,6 +14391,17 @@
       "vst_ids": {
         "475117838": "Dexed"
       }
+    },
+    {
+      "format": "vst3",
+      "name": "Geonkick",
+      "file": "Geonkick.vst3",
+      "path": "/home/vensder/.vst3/Geonkick.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/Geonkick.vst3"
+      ],
+      "reaper": true
     },
     {
       "format": "vst3",
