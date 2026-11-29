@@ -147,6 +147,9 @@ version where possible.
     bin/plugin-helper find ~/Projects/Reaper --install
     bin/plugin-helper find TyrellN6 Diva --install   # by plugin name
     bin/plugin-helper list                        # the built-in catalog
+    bin/plugin-helper list TAL                    # one vendor's plugins
+    bin/plugin-helper list TAL --free             # only the free ones
+    bin/plugin-helper list u-he -f                # u-he, from u-he.com
 
 Sources, in the order they are tried for a plugin:
 - u-he (any product, e.g. TyrellN6, Diva, Hive): the Linux build linked on
@@ -165,10 +168,24 @@ Sources, in the order they are tried for a plugin:
   NodalRed2x, JE8086 and their FX versions): the zip of the latest GitHub
   release for the missing plugin and format (a bare name gets VST3),
   copied to the home plugin dirs like other archives.
+- TAL (tal-software.com): the Linux zip of each plugin (VST2 .so and .vst3;
+  the paid ones also .clap), copied to ~/.vst, ~/.vst3 and ~/.clap. Paid
+  ones still need your license. Deprecated TAL plugins (Elek7ro, BassLine,
+  Dub's, Effects, U-NO-62) have no Linux build; their page is printed.
 - Distro packages (LSP, x42, Calf, ZynAddSubFX, ...): dnf or apt, with sudo,
   only if the package exists in your repositories, and after asking.
-- Plugins that need a login or a form (Vital, TAL, Speedrum Lite,
+- Plugins that need a login or a form (Vital, Speedrum Lite,
   MT-PowerDrumKit, ...): the download page is printed.
+
+For a plugin given by name, the format column shows the formats the vendor
+ships on Linux where the catalog knows them, and the source ends with
+(free), (paid) or (free, deprecated).
+
+`list VENDOR` shows one vendor's plugins (the start of the vendor or
+plugin name is enough: TAL, surge, lsp) with formats, price (free, paid,
+free tier, free, deprecated) and source; --free / -f keeps the free ones.
+`list u-he` reads u-he.com/products; Podolski, TyrellN6, Zebralette,
+Protoverb and Triple Cheese are marked free.
 
 LSP plugins are found by name ("LSP ...") or by the vendor in the project
 ("(LSP VST)"). Without dnf / apt, the LSP GitHub release (one .7z with

@@ -2,7 +2,7 @@
 
 Usage:
     plugin-helper find ITEM [...] [--install] [--yes] [--refresh]
-    plugin-helper list
+    plugin-helper list [VENDOR] [--free]
 
 ITEM is a .RPP / .mmp / .mmpz project, a directory with projects, or a
 plugin name such as "TyrellN6". Projects are checked against this machine
@@ -15,8 +15,12 @@ looked up in a small built-in catalog of install sources:
            dnf / apt (sudo, asked first); a .tar / .zip / .deb archive is
            unpacked and its plugin bundles copied to ~/.vst3, ~/.clap,
            ~/.lv2 and ~/.vst
+  zip      a vendor's Linux zip (TAL), its bundles copied like an archive
   pkg      a distro package, installed with dnf or apt (sudo, asked first)
   page     no automatic download; the download page is printed
+
+"list VENDOR [--free]" shows one vendor's plugins (e.g. TAL, u-he) with
+formats and price (free / paid / free, deprecated).
 
 Without --install it only prints what it would do. After installing, the
 plugins are scanned again and the result is shown.
@@ -141,13 +145,99 @@ CATALOG = [
                   "apt": "zam-plugins"}]},
     {"title": "Vital", "match": r"^Vital",
      "methods": [{"type": "page", "url": "https://vital.audio/"}]},
-    {"title": "TAL", "match": r"^TAL-",
-     "methods": [{"type": "page",
-                  "url": "https://tal-software.com/products"}]},
     {"title": "Airwindows", "match": r"^Airwin",
      "methods": [{"type": "page",
                   "url": "https://www.airwindows.com/"}]},
 ]
+
+# Maker and price of the entries above (shown by "list", used by
+# "list VENDOR" and --free).
+MAKER = {
+    "Surge XT": "Surge Synth Team", "Monique": "Surge Synth Team",
+    "Dexed": "Digital Suburban", "Cardinal": "DISTRHO",
+    "DPF-Plugins": "DISTRHO", "Dragonfly Reverb": "Michael Willis",
+    "OB-Xd": "discoDSP", "Wolf Shaper": "Wolf Plugins",
+    "JS80P": "Attila M. Magyar", "Geonkick": "Iurie Nistor",
+    "LSP Plugins": "LSP", "Speedrum Lite": "Apisonic Labs",
+    "MT-PowerDrumKit": "MANDA AUDIO", "Calf": "Calf Studio Gear",
+    "ZAM Plugins": "ZAMAudio", "Vital": "Vital Audio",
+}
+STATUS = {"Vital": "free tier"}  # everything else above is free
+
+# TAL (tal-software.com/products). Linux builds are one zip per plugin
+# (VST2 .so, .vst3 and, for the paid ones, .clap), copied to the home
+# plugin dirs. Deprecated plugins have no Linux build.
+TAL_DL = "https://tal-software.com/downloads/plugins/%s_64_linux.zip"
+TAL_PAGE = "https://tal-software.com/products/%s"
+TAL = [
+    # title, extra name regex, slug, zip name, formats, status
+    ("TAL-Filter-2", "", "tal-filter", "TAL-Filter-2", "vst2,vst3", "free"),
+    ("TAL-Reverb-4", "", "tal-reverb-4", "TAL-Reverb-4", "vst2,vst3",
+     "free"),
+    ("TAL-Chorus-LX", "", "tal-chorus-lx", "TAL-Chorus-LX", "vst2,vst3",
+     "free"),
+    ("TAL-NoiseMaker", "", "tal-noisemaker", "TAL-NoiseMaker", "vst2,vst3",
+     "free"),
+    ("TAL-Vocoder", "(-2)?", "tal-vocoder", "TAL-Vocoder-2", "vst2,vst3",
+     "free"),
+    ("TAL-Bitcrusher", "", "tal-bitcrusher", "TAL-Bitcrusher", "vst2,vst3",
+     "free"),
+    ("TAL-J-8X", "", "tal-j-8x", "TAL-J8X", "vst2,vst3,clap", "paid"),
+    ("TAL-Pha", "", "tal-pha", "TAL-Pha", "vst2,vst3,clap", "paid"),
+    ("TAL-J-8", "", "tal-j-8", "TAL-J-8", "vst2,vst3,clap", "paid"),
+    ("TAL-U-NO-LX", "(-V2)?", "tal-u-no-lx", "TAL-U-NO-LX-V2",
+     "vst2,vst3,clap", "paid"),
+    ("TAL-BassLine-101", "", "tal-bassline-101", "TAL-BassLine-101",
+     "vst2,vst3,clap", "paid"),
+    ("TAL-Drum", "", "tal-drum", "TAL-Drum", "vst2,vst3,clap", "paid"),
+    ("TAL-Sampler", "", "tal-sampler", "TAL-Sampler", "vst2,vst3,clap",
+     "paid"),
+    ("TAL-Mod", "", "tal-mod", "TAL-Mod", "vst2,vst3,clap", "paid"),
+    ("TAL-EQ", "", "tal-eq", "TAL-EQ", "vst2,vst3,clap", "paid"),
+    ("TAL-G-Verb", "", "tal-g-verb", "TAL-G-Verb", "vst2,vst3,clap", "paid"),
+    ("TAL-Dub-X", "", "tal-dub-x", "TAL-Dub-X", "vst2,vst3,clap", "paid"),
+    ("TAL-DAC", "", "tal-dac", "TAL-DAC", "vst2,vst3", "paid"),
+    ("TAL-Elek7ro", "(-II)?", "tal-elek7ro", "", "", "free, deprecated"),
+    ("TAL-BassLine", "", "tal-bassline", "", "", "free, deprecated"),
+    ("TAL-Dub", "(-?[23])?", "tal-dub", "", "", "free, deprecated"),
+    ("TAL-Effects", "|^TAL[- ]?(Flanger|USE|Tube)$", "tal-effects", "", "",
+     "free, deprecated"),
+    ("TAL-U-NO-62", "", "tal-u-no-62", "", "", "free, deprecated"),
+]
+
+
+def _tal_entries():
+    out = []
+    for title, extra, slug, zipname, fmts, status in TAL:
+        rx = "^" + re.escape(title).replace(r"\-", "[- ]?")
+        if extra.startswith("|"):
+            rx += "$" + extra
+        else:
+            rx += extra + "$"
+        methods = []
+        if zipname:
+            methods.append({"type": "zip", "url": TAL_DL % zipname})
+        methods.append({"type": "page", "url": TAL_PAGE % slug})
+        out.append({"title": title, "match": rx, "maker": "TAL",
+                    "formats": fmts or "no Linux build", "status": status,
+                    "methods": methods})
+    # Any other TAL plugin, also found by the vendor in the project
+    # ("TAL-Togu Audio Line").
+    out.append({"title": "TAL", "match": r"^TAL[- ]", "vendor": r"^TAL\b",
+                "maker": "TAL", "methods": [{"type": "page",
+                "url": "https://tal-software.com/products"}],
+                "hidden": True})
+    return out
+
+
+for _e in CATALOG:
+    _e.setdefault("maker", MAKER.get(_e["title"], _e["title"]))
+    _e.setdefault("status", STATUS.get(_e["title"], "free"))
+CATALOG += _tal_entries()
+
+# Free u-he plugins (everything else from u-he is paid).
+UHE_FREE = {"podolski", "tyrelln6", "zebralette", "zebralette3",
+            "protoverb", "triplecheese"}
 
 
 # ------------------------------------------------------------- download --
@@ -366,44 +456,57 @@ def resolve(want, refresh=False):
                 or (vendor and entry.get("vendor")
                     and re.search(entry["vendor"], vendor, re.I))):
             continue
-        notes = []
-        for m in entry["methods"]:
-            t = m["type"]
-            if t == "page":
-                return {"title": entry["title"], "how": "page",
-                        "version": "", "url": m["url"]}
-            if t == "pkg":
-                pkg = m.get(pm) if pm else None
-                if pkg and pkg_available(pm, pkg):
-                    return {"title": entry["title"], "how": pm,
-                            "version": "", "package": pkg}
-                if pkg:
-                    notes.append("%s has no package %s" % (pm, pkg))
-            if t == "github":
-                try:
-                    rel = gh_release(m["repo"], refresh)
-                except Exception as exc:
-                    notes.append("%s: %s" % (m["repo"], exc))
-                    continue
-                tag = rel.get("tag_name", "")
-                for kind in ("rpm", "deb", "archive"):
-                    if kind == "rpm" and pm != "dnf":
-                        continue
-                    if kind == "deb" and pm != "apt":
-                        continue
-                    a = gh_asset(rel, m.get(kind), want)
-                    if a:
-                        title = entry["title"]
-                        if "{name}" in (m.get(kind) or ""):
-                            title = "%s %s" % (title, name)
-                        return {"title": title,
-                                "how": kind if kind != "archive" else "copy",
-                                "version": tag,
-                                "url": a["browser_download_url"]}
-                notes.append("%s %s: no Linux file" % (m["repo"], tag))
-        return {"title": entry["title"], "how": "-", "version": "",
-                "note": "; ".join(notes)}
+        plan = resolve_entry(entry, want, pm, refresh)
+        plan.setdefault("formats", entry.get("formats", ""))
+        plan.setdefault("status", entry.get("status", ""))
+        return plan
     return None
+
+
+def resolve_entry(entry, want, pm, refresh=False):
+    """Plan for one catalog entry: the first method usable here."""
+    name = want["name"]
+    notes = []
+    for m in entry["methods"]:
+        t = m["type"]
+        if t == "page":
+            return {"title": entry["title"], "how": "page",
+                    "version": "", "url": m["url"]}
+        if t == "zip":
+            # A plain download link; loose .so files are VST2.
+            return {"title": entry["title"], "how": "copy",
+                    "version": "", "url": m["url"], "loose_so": True}
+        if t == "pkg":
+            pkg = m.get(pm) if pm else None
+            if pkg and pkg_available(pm, pkg):
+                return {"title": entry["title"], "how": pm,
+                        "version": "", "package": pkg}
+            if pkg:
+                notes.append("%s has no package %s" % (pm, pkg))
+        if t == "github":
+            try:
+                rel = gh_release(m["repo"], refresh)
+            except Exception as exc:
+                notes.append("%s: %s" % (m["repo"], exc))
+                continue
+            tag = rel.get("tag_name", "")
+            for kind in ("rpm", "deb", "archive"):
+                if kind == "rpm" and pm != "dnf":
+                    continue
+                if kind == "deb" and pm != "apt":
+                    continue
+                a = gh_asset(rel, m.get(kind), want)
+                if a:
+                    title = entry["title"]
+                    if "{name}" in (m.get(kind) or ""):
+                        title = "%s %s" % (title, name)
+                    return {"title": title,
+                            "how": kind if kind != "archive" else "copy",
+                            "version": tag,
+                            "url": a["browser_download_url"]}
+            notes.append("%s %s: no Linux file" % (m["repo"], tag))
+    return {"title": entry["title"], "how": "-", "version": "",
+            "note": "; ".join(notes)}
 
 
 # -------------------------------------------------------------- install --
@@ -485,8 +588,11 @@ def deb_data(path):
     raise ValueError("no data.tar in " + path)
 
 
-def find_bundles(top):
-    """Yield (path, kind) for plugin bundles; does not descend into them."""
+def find_bundles(top, loose_so=False):
+    """Yield (path, kind) for plugin bundles; does not descend into them.
+
+    With loose_so, every .so outside a bundle counts as VST2 (TAL zips).
+    """
     for root, dirs, files in os.walk(top):
         keep = []
         for d in sorted(dirs):
@@ -501,14 +607,15 @@ def find_bundles(top):
             ext = os.path.splitext(f)[1].lower()
             if ext == ".clap":
                 yield os.path.join(root, f), ".clap"
-            elif ext == ".so" and any(
-                    p in ("vst", "vst2", "lxvst", "linux_vst") for p in parts):
+            elif ext == ".so" and (loose_so or any(
+                    p in ("vst", "vst2", "lxvst", "linux_vst")
+                    for p in parts)):
                 yield os.path.join(root, f), ".vst"
 
 
-def copy_bundles(top):
+def copy_bundles(top, loose_so=False):
     n = 0
-    for src, kind in find_bundles(top):
+    for src, kind in find_bundles(top, loose_so):
         dest_dir = os.path.expanduser(DEST[kind])
         os.makedirs(dest_dir, exist_ok=True)
         dest = os.path.join(dest_dir, os.path.basename(src))
@@ -561,7 +668,7 @@ def install(plan, yes):
     work = cache_path(os.path.basename(f) + ".d")
     safe_extract(f, work)
     if how == "copy":
-        return copy_bundles(work)
+        return copy_bundles(work, plan.get("loose_so", False))
     if how == "u-he":
         scripts = []
         for root, dirs, files in os.walk(work):
@@ -639,9 +746,16 @@ def cmd_find(args):
                 == (plan.get("url"), plan.get("package")) for p in plans):
             plans.append(plan)
 
+    def fmt_of(w, p):
+        # A bare name has no format; show what the vendor ships instead.
+        if w["format"] == "?" and p and p.get("formats"):
+            return p["formats"]
+        return w["format"]
+
     wd = max(len(w["display"]) for w, _ in rows)
-    print("%-6s  %-*s  %s" % ("format", wd, "plugin", "source"))
-    print("-" * (wd + 50))
+    wf = max([6] + [len(fmt_of(w, p)) for w, p in rows])
+    print("%-*s  %-*s  %s" % (wf, "format", wd, "plugin", "source"))
+    print("-" * (wf + wd + 46))
     for w, p in rows:
         if not p:
             src = "-  not in catalog"
@@ -657,10 +771,13 @@ def cmd_find(args):
         else:
             src = "%s %s [%s] %s" % (p["title"], p["version"], p["how"],
                                      p["url"])
-        print("%-6s  %-*s  %s" % (w["format"], wd, w["display"], src))
+            src = re.sub(r"  +", " ", src)
+        if p and p.get("status"):
+            src += "  (%s)" % p["status"]
+        print("%-*s  %-*s  %s" % (wf, fmt_of(w, p), wd, w["display"], src))
         if w.get("have"):
-            print("%-6s  %-*s  (installed here only as %s)"
-                  % ("", wd, "", ", ".join(w["have"])))
+            print("%-*s  %-*s  (installed here only as %s)"
+                  % (wf, "", wd, "", ", ".join(w["have"])))
     if installed:
         print("(%d plugin(s) from the projects are already installed)"
               % installed)
@@ -692,13 +809,52 @@ def cmd_find(args):
     return 1 if still else 0
 
 
+def entry_source(e):
+    ms = e["methods"]
+    if any(m["type"] == "zip" for m in ms):  # the page is only a fallback
+        ms = [m for m in ms if m["type"] != "page"]
+    return ", ".join(m.get("repo") or m.get("url") or
+                     "dnf:%s apt:%s" % (m.get("dnf"), m.get("apt"))
+                     for m in ms)
+
+
 def cmd_list(args):
-    print("u-he: every product with a Linux build on %s" % UHE_INDEX)
+    want = norm(args.vendor or "")
+    rows = []
     for e in CATALOG:
-        how = ", ".join(m.get("repo") or m.get("url") or
-                        "dnf:%s apt:%s" % (m.get("dnf"), m.get("apt"))
-                        for m in e["methods"])
-        print("%-18s %s" % (e["title"], how))
+        if e.get("hidden"):
+            continue
+        if want and not (norm(e["maker"]).startswith(want)
+                         or norm(e["title"]).startswith(want)):
+            continue
+        rows.append((e["title"], e["maker"], e.get("formats", ""),
+                     e["status"], entry_source(e)))
+    if not want or want in ("uhe", "u", "uh"):
+        if want:
+            for prod, (ver, url) in sorted(uhe_products(args.refresh)
+                                           .items()):
+                rows.append((prod, "u-he", "vst2,vst3,clap",
+                             "free" if prod in UHE_FREE else "paid", url))
+        else:
+            rows.insert(0, ("(any)", "u-he", "vst2,vst3,clap",
+                            "free / paid", "every product with a Linux "
+                            "build on %s (list u-he)" % UHE_INDEX))
+    if args.free:
+        rows = [r for r in rows if r[3].startswith("free")]
+    if not rows:
+        print("No plugins for %r in the catalog." % args.vendor)
+        return 1
+    head = ("plugin", "vendor", "formats", "price", "source")
+    if want:
+        rows = [(r[0], r[2], r[3], r[4]) for r in rows]
+        head = ("plugin", "formats", "price", "source")
+    w = [max(len(h), *(len(r[i]) for r in rows))
+         for i, h in enumerate(head[:-1])]
+    line = "  ".join("%%-%ds" % n for n in w) + "  %s"
+    print(line % head)
+    print("-" * (sum(w) + 2 * len(w) + 40))
+    for r in rows:
+        print(line % tuple(c or "?" for c in r))
     return 0
 
 
@@ -720,7 +876,14 @@ def main(argv=None):
                     help="reload u-he / GitHub release info (cache: 1 day)")
     sp.set_defaults(func=cmd_find)
 
-    sp = sub.add_parser("list", help="show the built-in catalog")
+    sp = sub.add_parser("list", help="show the built-in catalog, or the "
+                                     "plugins of one vendor")
+    sp.add_argument("vendor", nargs="?", metavar="VENDOR",
+                    help="e.g. TAL or u-he (part of the name is enough)")
+    sp.add_argument("-f", "--free", action="store_true",
+                    help="only free plugins")
+    sp.add_argument("--refresh", action="store_true",
+                    help="reload the u-he products page (cache: 1 day)")
     sp.set_defaults(func=cmd_list)
 
     args = ap.parse_args(argv)
