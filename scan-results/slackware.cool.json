@@ -3,7 +3,7 @@
   "host": "slackware.cool",
   "os": "Slackware 15.0 x86_64 (post 15.0 -current)",
   "user": "vensder",
-  "generated": "2026-11-29T17:43:42+13:00",
+  "generated": "2026-11-29T18:17:15+13:00",
   "search_dirs": [
     {
       "format": "vst2",
@@ -391,6 +391,22 @@
       "links": [
         "/usr/lib64/clap/Surge XT Effects.clap"
       ],
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "TAL-Bitcrusher",
+      "file": "TAL-Bitcrusher.clap",
+      "path": "/home/vensder/.clap/TAL-Bitcrusher.clap",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "TAL-Chorus-LX",
+      "file": "TAL-Chorus-LX.clap",
+      "path": "/home/vensder/.clap/TAL-Chorus-LX.clap",
+      "source": "home",
       "reaper": true
     },
     {
@@ -13382,6 +13398,22 @@
     },
     {
       "format": "vst2",
+      "name": "libTAL-Bitcrusher",
+      "file": "libTAL-Bitcrusher.so",
+      "path": "/home/vensder/.vst/libTAL-Bitcrusher.so",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
+      "name": "libTAL-Chorus-LX",
+      "file": "libTAL-Chorus-LX.so",
+      "path": "/home/vensder/.vst/libTAL-Chorus-LX.so",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
       "name": "libTAL-NoiseMaker",
       "file": "libTAL-NoiseMaker.so",
       "path": "/home/vensder/.vst/libTAL-NoiseMaker.so",
@@ -13397,7 +13429,10 @@
       "file": "libTAL-Reverb-4.so",
       "path": "/home/vensder/.vst/libTAL-Reverb-4.so",
       "source": "home",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "1919243828": "TAL Reverb 4 Plugin"
+      }
     },
     {
       "format": "vst2",
@@ -14966,6 +15001,23 @@
     },
     {
       "format": "vst3",
+      "name": "TAL-Bitcrusher",
+      "file": "TAL-Bitcrusher.vst3",
+      "path": "/home/vensder/.vst3/TAL-Bitcrusher.vst3",
+      "version": "0.9.9",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "TAL-Chorus-LX",
+      "file": "TAL-Chorus-LX.vst3",
+      "path": "/home/vensder/.vst3/TAL-Chorus-LX.vst3",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
       "name": "TAL-NoiseMaker",
       "file": "TAL-NoiseMaker.vst3",
       "path": "/home/vensder/.vst3/TAL-NoiseMaker.vst3",
@@ -14981,7 +15033,10 @@
       "file": "TAL-Reverb-4.vst3",
       "path": "/home/vensder/.vst3/TAL-Reverb-4.vst3",
       "source": "home",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "344897816": "TAL Reverb 4 Plugin"
+      }
     },
     {
       "format": "vst3",
