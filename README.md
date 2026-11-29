@@ -168,8 +168,8 @@ Sources, in the order they are tried for a plugin:
   NodalRed2x, JE8086 and their FX versions): the zip of the latest GitHub
   release for the missing plugin and format (a bare name gets VST3),
   copied to the home plugin dirs like other archives.
-- TAL (tal-software.com): the Linux zip of each plugin (VST2 .so and .vst3;
-  the paid ones also .clap), copied to ~/.vst, ~/.vst3 and ~/.clap. Paid
+- TAL (tal-software.com): the Linux zip of each plugin (VST2 .so, .vst3
+  and .clap), copied to ~/.vst, ~/.vst3 and ~/.clap. Paid
   ones still need your license. Deprecated TAL plugins (Elek7ro, BassLine,
   Dub's, Effects, U-NO-62) have no Linux build; their page is printed.
 - Distro packages (LSP, x42, Calf, ZynAddSubFX, ...): dnf or apt, with sudo,
@@ -184,6 +184,7 @@ ships on Linux where the catalog knows them, and the source ends with
 `list VENDOR` shows one vendor's plugins (the start of the vendor or
 plugin name is enough: TAL, surge, lsp) with formats, price (free, paid,
 free tier, free, deprecated) and source; --free / -f keeps the free ones.
+A name with (i) is installed on this machine (a live scan).
 `list u-he` reads u-he.com/products; Podolski, TyrellN6, Zebralette,
 Protoverb and Triple Cheese are marked free.
 

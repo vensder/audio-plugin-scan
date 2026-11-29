@@ -3,7 +3,7 @@
   "host": "slackware.cool",
   "os": "Slackware 15.0 x86_64 (post 15.0 -current)",
   "user": "vensder",
-  "generated": "2026-11-29T13:46:53+13:00",
+  "generated": "2026-11-29T17:43:42+13:00",
   "search_dirs": [
     {
       "format": "vst2",
@@ -398,6 +398,14 @@
       "name": "TAL-NoiseMaker",
       "file": "TAL-NoiseMaker.clap",
       "path": "/home/vensder/.clap/TAL-NoiseMaker.clap",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "TAL-Reverb-4",
+      "file": "TAL-Reverb-4.clap",
+      "path": "/home/vensder/.clap/TAL-Reverb-4.clap",
       "source": "home",
       "reaper": true
     },
@@ -13385,6 +13393,14 @@
     },
     {
       "format": "vst2",
+      "name": "libTAL-Reverb-4",
+      "file": "libTAL-Reverb-4.so",
+      "path": "/home/vensder/.vst/libTAL-Reverb-4.so",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
       "name": "lsp-plugins",
       "file": "lsp-plugins.so",
       "path": "/home/vensder/.vst/lsp-plugins.vst/lsp-plugins.so",
@@ -14401,7 +14417,10 @@
       "links": [
         "/usr/lib64/vst3/Geonkick.vst3"
       ],
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "1834941044": "Geonkick"
+      }
     },
     {
       "format": "vst3",
@@ -14955,6 +14974,14 @@
       "vst_ids": {
         "1524481204": "TAL-NoiseMaker"
       }
+    },
+    {
+      "format": "vst3",
+      "name": "TAL-Reverb-4",
+      "file": "TAL-Reverb-4.vst3",
+      "path": "/home/vensder/.vst3/TAL-Reverb-4.vst3",
+      "source": "home",
+      "reaper": true
     },
     {
       "format": "vst3",

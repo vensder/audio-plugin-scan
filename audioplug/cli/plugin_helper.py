@@ -165,38 +165,31 @@ MAKER = {
 STATUS = {"Vital": "free tier"}  # everything else above is free
 
 # TAL (tal-software.com/products). Linux builds are one zip per plugin
-# (VST2 .so, .vst3 and, for the paid ones, .clap), copied to the home
+# (VST2 .so, .vst3, .clap), copied to the home
 # plugin dirs. Deprecated plugins have no Linux build.
 TAL_DL = "https://tal-software.com/downloads/plugins/%s_64_linux.zip"
 TAL_PAGE = "https://tal-software.com/products/%s"
+F = "vst2,vst3,clap"
 TAL = [
     # title, extra name regex, slug, zip name, formats, status
-    ("TAL-Filter-2", "", "tal-filter", "TAL-Filter-2", "vst2,vst3", "free"),
-    ("TAL-Reverb-4", "", "tal-reverb-4", "TAL-Reverb-4", "vst2,vst3",
-     "free"),
-    ("TAL-Chorus-LX", "", "tal-chorus-lx", "TAL-Chorus-LX", "vst2,vst3",
-     "free"),
-    ("TAL-NoiseMaker", "", "tal-noisemaker", "TAL-NoiseMaker", "vst2,vst3",
-     "free"),
-    ("TAL-Vocoder", "(-2)?", "tal-vocoder", "TAL-Vocoder-2", "vst2,vst3",
-     "free"),
-    ("TAL-Bitcrusher", "", "tal-bitcrusher", "TAL-Bitcrusher", "vst2,vst3",
-     "free"),
-    ("TAL-J-8X", "", "tal-j-8x", "TAL-J8X", "vst2,vst3,clap", "paid"),
-    ("TAL-Pha", "", "tal-pha", "TAL-Pha", "vst2,vst3,clap", "paid"),
-    ("TAL-J-8", "", "tal-j-8", "TAL-J-8", "vst2,vst3,clap", "paid"),
-    ("TAL-U-NO-LX", "(-V2)?", "tal-u-no-lx", "TAL-U-NO-LX-V2",
-     "vst2,vst3,clap", "paid"),
-    ("TAL-BassLine-101", "", "tal-bassline-101", "TAL-BassLine-101",
-     "vst2,vst3,clap", "paid"),
-    ("TAL-Drum", "", "tal-drum", "TAL-Drum", "vst2,vst3,clap", "paid"),
-    ("TAL-Sampler", "", "tal-sampler", "TAL-Sampler", "vst2,vst3,clap",
-     "paid"),
-    ("TAL-Mod", "", "tal-mod", "TAL-Mod", "vst2,vst3,clap", "paid"),
-    ("TAL-EQ", "", "tal-eq", "TAL-EQ", "vst2,vst3,clap", "paid"),
-    ("TAL-G-Verb", "", "tal-g-verb", "TAL-G-Verb", "vst2,vst3,clap", "paid"),
-    ("TAL-Dub-X", "", "tal-dub-x", "TAL-Dub-X", "vst2,vst3,clap", "paid"),
-    ("TAL-DAC", "", "tal-dac", "TAL-DAC", "vst2,vst3", "paid"),
+    ("TAL-Filter-2", "", "tal-filter", "TAL-Filter-2", F, "free"),
+    ("TAL-Reverb-4", "", "tal-reverb-4", "TAL-Reverb-4", F, "free"),
+    ("TAL-Chorus-LX", "", "tal-chorus-lx", "TAL-Chorus-LX", F, "free"),
+    ("TAL-NoiseMaker", "", "tal-noisemaker", "TAL-NoiseMaker", F, "free"),
+    ("TAL-Vocoder", "(-2)?", "tal-vocoder", "TAL-Vocoder-2", F, "free"),
+    ("TAL-Bitcrusher", "", "tal-bitcrusher", "TAL-Bitcrusher", F, "free"),
+    ("TAL-J-8X", "", "tal-j-8x", "TAL-J8X", F, "paid"),
+    ("TAL-Pha", "", "tal-pha", "TAL-Pha", F, "paid"),
+    ("TAL-J-8", "", "tal-j-8", "TAL-J-8", F, "paid"),
+    ("TAL-U-NO-LX", "(-V2)?", "tal-u-no-lx", "TAL-U-NO-LX-V2", F, "paid"),
+    ("TAL-BassLine-101", "", "tal-bassline-101", "TAL-BassLine-101", F, "paid"),
+    ("TAL-Drum", "", "tal-drum", "TAL-Drum", F, "paid"),
+    ("TAL-Sampler", "", "tal-sampler", "TAL-Sampler", F, "paid"),
+    ("TAL-Mod", "", "tal-mod", "TAL-Mod", F, "paid"),
+    ("TAL-EQ", "", "tal-eq", "TAL-EQ", F, "paid"),
+    ("TAL-G-Verb", "", "tal-g-verb", "TAL-G-Verb", F, "paid"),
+    ("TAL-Dub-X", "", "tal-dub-x", "TAL-Dub-X", F, "paid"),
+    ("TAL-DAC", "", "tal-dac", "TAL-DAC", F, "paid"),
     ("TAL-Elek7ro", "(-II)?", "tal-elek7ro", "", "", "free, deprecated"),
     ("TAL-BassLine", "", "tal-bassline", "", "", "free, deprecated"),
     ("TAL-Dub", "(-?[23])?", "tal-dub", "", "", "free, deprecated"),
@@ -818,8 +811,29 @@ def entry_source(e):
                      for m in ms)
 
 
+def installed_names():
+    """Plugin names on this machine (live scan), 'lib' prefix dropped."""
+    names = set()
+    for rec in live_host("live").data["plugins"]:
+        for n in [rec.get("name", "")] + list(
+                (rec.get("vst_ids") or {}).values()):
+            if n:
+                names.add(n[3:] if n.startswith("lib") else n)
+    return names
+
+
 def cmd_list(args):
     want = norm(args.vendor or "")
+    have = installed_names()
+    have_n = {norm(n) for n in have}
+
+    def mark(title, rx=None):
+        if rx:
+            hit = any(re.search(rx, n, re.I) for n in have)
+        else:
+            hit = norm(title) in have_n
+        return title + "(i)" if hit else title
+
     rows = []
     for e in CATALOG:
         if e.get("hidden"):
@@ -827,13 +841,13 @@ def cmd_list(args):
         if want and not (norm(e["maker"]).startswith(want)
                          or norm(e["title"]).startswith(want)):
             continue
-        rows.append((e["title"], e["maker"], e.get("formats", ""),
-                     e["status"], entry_source(e)))
+        rows.append((mark(e["title"], e["match"]), e["maker"],
+                     e.get("formats", ""), e["status"], entry_source(e)))
     if not want or want in ("uhe", "u", "uh"):
         if want:
             for prod, (ver, url) in sorted(uhe_products(args.refresh)
                                            .items()):
-                rows.append((prod, "u-he", "vst2,vst3,clap",
+                rows.append((mark(prod), "u-he", "vst2,vst3,clap",
                              "free" if prod in UHE_FREE else "paid", url))
         else:
             rows.insert(0, ("(any)", "u-he", "vst2,vst3,clap",
@@ -855,6 +869,7 @@ def cmd_list(args):
     print("-" * (sum(w) + 2 * len(w) + 40))
     for r in rows:
         print(line % tuple(c or "?" for c in r))
+    print("(i) = installed on this machine")
     return 0
 
 
