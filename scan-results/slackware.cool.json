@@ -3,7 +3,7 @@
   "host": "slackware.cool",
   "os": "Slackware 15.0 x86_64 (post 15.0 -current)",
   "user": "vensder",
-  "generated": "2026-11-29T18:17:15+13:00",
+  "generated": "2026-11-30T21:03:00+13:00",
   "search_dirs": [
     {
       "format": "vst2",
@@ -406,6 +406,14 @@
       "name": "TAL-Chorus-LX",
       "file": "TAL-Chorus-LX.clap",
       "path": "/home/vensder/.clap/TAL-Chorus-LX.clap",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "TAL-Filter-2",
+      "file": "TAL-Filter-2.clap",
+      "path": "/home/vensder/.clap/TAL-Filter-2.clap",
       "source": "home",
       "reaper": true
     },
@@ -7396,7 +7404,7 @@
       "id": "https://github.com/asb2m10/dexed",
       "file": "Dexed.lv2",
       "path": "/usr/lib64/lv2/Dexed.lv2",
-      "version": "1.0",
+      "version": "1.1",
       "source": "env:LV2_PATH",
       "links": [
         "/home/vensder/.lv2/Dexed.lv2"
@@ -13402,13 +13410,27 @@
       "file": "libTAL-Bitcrusher.so",
       "path": "/home/vensder/.vst/libTAL-Bitcrusher.so",
       "source": "home",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "1111716401": "TAL-Bitcrusher"
+      }
     },
     {
       "format": "vst2",
       "name": "libTAL-Chorus-LX",
       "file": "libTAL-Chorus-LX.so",
       "path": "/home/vensder/.vst/libTAL-Chorus-LX.so",
+      "source": "home",
+      "reaper": true,
+      "vst_ids": {
+        "1665682481": "TAL-Chorus-LX"
+      }
+    },
+    {
+      "format": "vst2",
+      "name": "libTAL-Filter-2",
+      "file": "libTAL-Filter-2.so",
+      "path": "/home/vensder/.vst/libTAL-Filter-2.so",
       "source": "home",
       "reaper": true
     },
@@ -14433,7 +14455,7 @@
       "name": "Dexed",
       "file": "Dexed.vst3",
       "path": "/home/vensder/.vst3/Dexed.vst3",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "source": "home",
       "links": [
         "/usr/lib64/vst3/Dexed.vst3"
@@ -15006,13 +15028,27 @@
       "path": "/home/vensder/.vst3/TAL-Bitcrusher.vst3",
       "version": "0.9.9",
       "source": "home",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "1765394396": "TAL-Bitcrusher"
+      }
     },
     {
       "format": "vst3",
       "name": "TAL-Chorus-LX",
       "file": "TAL-Chorus-LX.vst3",
       "path": "/home/vensder/.vst3/TAL-Chorus-LX.vst3",
+      "source": "home",
+      "reaper": true,
+      "vst_ids": {
+        "1681724913": "TAL-Chorus-LX"
+      }
+    },
+    {
+      "format": "vst3",
+      "name": "TAL-Filter-2",
+      "file": "TAL-Filter-2.vst3",
+      "path": "/home/vensder/.vst3/TAL-Filter-2.vst3",
       "source": "home",
       "reaper": true
     },
