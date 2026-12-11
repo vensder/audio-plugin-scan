@@ -2,23 +2,57 @@
 
 - OS: Slackware 15.0 x86_64 (post 15.0 -current)
 - User: vensder
-- Scanned: 2026-11-26T20:08:55+13:00
-- Plugin files/entries: 1167 (clap 15, dssi 6, jsfx 490, ladspa 125, lv2 432, vst2 75, vst3 24)
+- Scanned: 2026-12-11T20:00:28+13:00
+- Plugin files/entries: 1468 (clap 34, dssi 15, jsfx 490, ladspa 233, lv2 558, vst2 94, vst3 44)
 
-## System plugins (72)
+## System plugins (196)
 
+- 3BandEQ: ladspa, lv2
+- 3BandEQ-dssi: dssi
+- 3BandSplitter: ladspa, lv2
+- 3BandSplitter-dssi: dssi
+- a_law-swh: lv2
 - ADLplug: lv2
 - ADLplug-Next: lv2
-- amp: ladspa
+- alias-swh: ladspa, lv2
+- allpass-swh: ladspa, lv2 (3 plugins)
+- am_pitchshift-swh: ladspa, lv2
+- amp: ladspa, lv2
+- AmplitudeImposer: ladspa, lv2
+- AmplitudeImposer-dssi: dssi
 - amsynth: lv2
 - amsynth_dssi: dssi
+- analogue_osc-swh: ladspa, lv2
 - balance: lv2
-- calf: lv2 (49 plugins)
+- bandpass_a_iir-swh: ladspa, lv2
+- bandpass_iir-swh: ladspa, lv2
+- bode_shifter-swh: ladspa, lv2
+- bode_shifter_cv-swh: ladspa, lv2
+- butterworth-swh: ladspa, lv2 (3 plugins)
+- calf: ladspa, lv2 (49 plugins)
+- chebstortion-swh: ladspa, lv2
+- comb-swh: ladspa, lv2 (3 plugins)
+- comb_splitter-swh: ladspa, lv2
+- const-swh: ladspa, lv2
 - controlfilter: lv2 (5 plugins)
+- crossover_dist-swh: ladspa, lv2
+- CycleShifter: ladspa, lv2
+- CycleShifter-dssi: dssi
 - darc: lv2 (2 plugins)
-- delay: ladspa
+- dc_remove-swh: ladspa, lv2
+- decay-swh: ladspa, lv2
+- decimator-swh: ladspa, lv2
+- declip-swh: ladspa, lv2
+- delay: ladspa, lv2 (3 plugins)
+- delayorama-swh: ladspa, lv2
 - Dexed: lv2
+- diode-swh: ladspa, lv2
+- divider-swh: ladspa, lv2
+- dj_eq-swh: ladspa, lv2 (2 plugins)
+- dj_flanger-swh: ladspa, lv2
 - dpl: lv2 (2 plugins)
+- drumkv1: lv2
+- dyson_compress-swh: ladspa, lv2
 - eg-amp: lv2
 - eg-fifths: lv2
 - eg-metro: lv2
@@ -26,51 +60,141 @@
 - eg-params: lv2
 - eg-sampler: lv2
 - eg-scope: lv2 (2 plugins)
+- fabla: lv2
+- fad_delay-swh: ladspa, lv2
+- fast_lookahead_limiter-swh: ladspa, lv2
 - fat1: lv2 (3 plugins)
 - fil4: lv2 (2 plugins)
 - filter: ladspa
+- flanger-swh: ladspa, lv2
+- fm_osc-swh: ladspa, lv2
+- foldover-swh: ladspa, lv2
+- foverdrive-swh: ladspa, lv2
+- freq_tracker-swh: ladspa, lv2
+- gate-swh: ladspa, lv2
+- geonkick: lv2 (2 plugins)
+- giant_flange-swh: ladspa, lv2
+- glBars: lv2
+- gong-swh: ladspa, lv2
+- gong_beater-swh: ladspa, lv2
+- gsm_1215: ladspa
+- gverb-swh: ladspa, lv2
+- hard_limiter-swh: ladspa, lv2
+- harmonic_gen-swh: ladspa, lv2
 - helm: lv2
+- hermes_filter-swh: ladspa, lv2
+- highpass_iir-swh: ladspa, lv2
+- hilbert-swh: ladspa, lv2
+- imp_1199: ladspa
+- impulse-swh: ladspa, lv2
+- inv-swh: ladspa, lv2
 - JE8086: lv2
+- karaoke-swh: ladspa, lv2
 - karplong: dssi
+- Kars: lv2
+- Kars-dssi: dssi
 - ladspa-rubberband: ladspa
+- latency-swh: ladspa, lv2
+- lcr_delay-swh: ladspa, lv2
 - less_trivial_synth: dssi
 - libzynaddsubfx_dssi: dssi
+- lookahead_limiter-swh: lv2
+- lookahead_limiter_const-swh: lv2
+- lowpass_iir-swh: ladspa, lv2
+- ls_filter-swh: ladspa, lv2
 - lsp-plugins: ladspa, lv2 (198 plugins)
+- MaBitcrush: ladspa, lv2
+- MaFreeverb: ladspa, lv2
+- MaGigaverb: ladspa, lv2
+- MaPitchshift: ladspa, lv2
+- matrix_ms_st-swh: ladspa, lv2
+- matrix_spatialiser-swh: ladspa, lv2
+- matrix_st_ms-swh: ladspa, lv2
 - matrixmixer: lv2
+- mbeq-swh: ladspa, lv2
 - meters: lv2 (36 plugins)
 - mididebug: lv2
 - midifilter: lv2 (34 plugins)
 - midigen: lv2
 - midimap: lv2
 - mixtri: lv2
+- mod_delay-swh: ladspa, lv2
+- multivoice_chorus-swh: ladspa, lv2
+- MVerb: ladspa, lv2
+- MVerb-dssi: dssi
+- Nekobi: lv2
+- Nekobi-dssi: dssi
 - NodalRed2x: lv2
 - nodelay: lv2 (3 plugins)
 - noise: ladspa
+- notch_iir_1894: ladspa
+- offset-swh: lv2
 - onsettrigger: lv2 (2 plugins)
 - OPNplug: lv2
 - OPNplug-Next: lv2
 - Osirus: lv2
 - OsTIrus: lv2
 - phaserotate: lv2 (2 plugins)
+- phasers-swh: ladspa, lv2 (3 plugins)
+- PingPongPan: ladspa, lv2
+- PingPongPan-dssi: dssi
+- pitch_scale-swh: ladspa, lv2
+- plate-swh: ladspa, lv2
+- pointer_cast-swh: ladspa, lv2
+- ProM: lv2
+- rate_shifter-swh: ladspa, lv2
+- retro_flange-swh: ladspa, lv2
+- revdelay-swh: ladspa, lv2
+- ringmod-swh: ladspa, lv2 (2 plugins)
 - rubberband: lv2 (6 plugins)
+- satan_maximiser-swh: ladspa, lv2
+- sc1-swh: ladspa, lv2
+- sc2-swh: ladspa, lv2
+- sc3-swh: ladspa, lv2
+- sc4-swh: ladspa, lv2
+- sc4m_1916: ladspa
+- se4-swh: ladspa, lv2
+- shaper-swh: ladspa, lv2
+- sifter-swh: ladspa, lv2
+- simple_comb-swh: lv2
+- sin_cos-swh: ladspa, lv2
 - sine: ladspa
+- single_para-swh: ladspa, lv2
+- sinus_wavewrapper-swh: ladspa, lv2
 - sisco: lv2 (4 plugins)
+- smooth_decimate-swh: ladspa, lv2
+- SoulForce: ladspa, lv2
+- SoulForce-dssi: dssi
 - spectra: lv2
+- split-swh: ladspa, lv2
 - SQ8L: lv2
+- step_muxer_1212: ladspa
 - stepseq_s8n8: lv2
 - stereoroute: lv2
 - Surge XT: lv2
 - Surge XT Effects: lv2
+- surround_encoder-swh: ladspa, lv2
+- svf-swh: ladspa, lv2
+- tape_delay-swh: ladspa, lv2
 - testsignal: lv2
+- transient-swh: ladspa, lv2
+- triple_para-swh: ladspa, lv2
 - trivial_sampler: dssi
 - trivial_synth: dssi
 - tuna: lv2 (2 plugins)
+- u_law-swh: lv2
+- valve-swh: ladspa, lv2
+- valve_rect-swh: ladspa, lv2
 - VASTvaporizer2: lv2
 - Vavra: lv2
+- vocoder_1337: ladspa
+- vynil-swh: ladspa, lv2
+- wave_terrain-swh: ladspa, lv2
 - Xenia: lv2
-- xfade: lv2
+- xfade: ladspa, lv2 (3 plugins)
 - yoshimi: lv2 (2 plugins)
 - zeroconvo: lv2 (6 plugins)
+- zm1-swh: ladspa, lv2
 - ZynAddSubFX: lv2
 - ZynAlienWah: lv2
 - ZynChorus: lv2
@@ -80,29 +204,49 @@
 - ZynPhaser: lv2
 - ZynReverb: lv2
 
-## Home plugins in `/home/vensder` (36)
+## Home plugins in `/home/vensder` (56)
 
+- 3BandEQ: clap, vst2, vst3
+- 3BandSplitter: clap, vst2, vst3
 - ADLplug: vst2
 - ADLplug-Next: vst3
+- AmplitudeImposer: clap, vst2, vst3
 - amsynth_vst: vst2
 - avldrums: lv2 (9 plugins)
+- CycleShifter: clap, vst2, vst3
 - Dexed: clap, vst3
+- Geonkick: vst3
+- glBars: clap, vst2, vst3
 - helm: vst3
 - JE8086: clap, vst2, vst3
 - js80p: vst3
+- Kars: clap, vst2, vst3
 - lsp-plugins: clap, vst2, vst3
+- MaBitcrush: clap, vst2, vst3
+- MaFreeverb: clap, vst2, vst3
+- MaGigaverb: clap, vst2, vst3
+- MaPitchshift: clap, vst2, vst3
 - MT-PowerDrumKit: vst3
+- MVerb: clap, vst2, vst3
+- Nekobi: clap, vst2, vst3
 - NodalRed2x: clap, vst2, vst3
 - OPNplug: vst2
 - OPNplug-Next: vst3
 - Osirus: clap, vst2, vst3
 - OsTIrus: clap, vst2, vst3
+- PingPongPan: clap, vst2, vst3
 - Podolski: vst3
+- ProM: clap, vst2, vst3
+- SoulForce: clap, vst2, vst3
 - SpeedrumLite: vst2, vst3
 - SQ8L: clap, vst2, vst3
 - Surge XT: clap, vst3
 - Surge XT Effects: clap, vst3
+- TAL-Bitcrusher: clap, vst2, vst3
+- TAL-Chorus-LX: clap, vst2, vst3
+- TAL-Filter-2: clap, vst2, vst3
 - TAL-NoiseMaker: clap, vst2, vst3
+- TAL-Reverb-4: clap, vst2, vst3
 - TripleCheese: vst3
 - TyrellN6: clap, vst3
 - VASTvaporizer2: clap, vst3
