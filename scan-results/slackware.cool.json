@@ -3,7 +3,7 @@
   "host": "slackware.cool",
   "os": "Slackware 15.0 x86_64 (post 15.0 -current)",
   "user": "vensder",
-  "generated": "2026-11-30T21:03:00+13:00",
+  "generated": "2026-12-11T20:00:28+13:00",
   "search_dirs": [
     {
       "format": "vst2",
@@ -4276,6 +4276,13 @@
       "format": "ladspa",
       "name": "calf",
       "file": "calf.so",
+      "path": "/usr/lib64/ladspa/calf.so",
+      "source": "env:LADSPA_PATH"
+    },
+    {
+      "format": "ladspa",
+      "name": "calf",
+      "file": "calf.so",
       "path": "/usr/lib64/lmms/ladspa/calf.so",
       "source": "lmms"
     },
@@ -7509,6 +7516,16 @@
       "links": [
         "/home/vensder/.lv2/meters.lv2"
       ],
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "drumkv1",
+      "id": "http://drumkv1.sourceforge.net/lv2",
+      "file": "drumkv1.lv2",
+      "path": "/usr/lib64/lv2/drumkv1.lv2",
+      "version": "0.2",
+      "source": "env:LV2_PATH",
       "reaper": true
     },
     {
@@ -13432,7 +13449,10 @@
       "file": "libTAL-Filter-2.so",
       "path": "/home/vensder/.vst/libTAL-Filter-2.so",
       "source": "home",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "808596837": "TAL-Filter-2"
+      }
     },
     {
       "format": "vst2",
@@ -15050,7 +15070,10 @@
       "file": "TAL-Filter-2.vst3",
       "path": "/home/vensder/.vst3/TAL-Filter-2.vst3",
       "source": "home",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "1481198376": "TAL-Filter-2"
+      }
     },
     {
       "format": "vst3",
