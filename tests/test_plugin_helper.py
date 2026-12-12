@@ -154,6 +154,15 @@ class SwtdTest(unittest.TestCase):
         self.assertNotIn("TAL", text)
 
 
+class NameInstalledTest(unittest.TestCase):
+    def test_catalog_title(self):
+        host = mock.Mock(any_names={"dragonflyhallreverb": {"lv2"}},
+                         data={"plugins": [{"name": "DragonflyHallReverb"}]})
+        self.assertTrue(h.name_installed("Dragonfly Reverb", host))
+        self.assertTrue(h.name_installed("DragonflyHallReverb", host))
+        self.assertFalse(h.name_installed("Dexed", host))
+
+
 class RemoveTest(unittest.TestCase):
     def test_remove(self):
         tmp = os.path.realpath(tempfile.mkdtemp())

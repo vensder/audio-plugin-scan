@@ -94,7 +94,7 @@ CATALOG = [
     {"title": "Cardinal", "match": r"^Cardinal",
      "methods": [{"type": "github", "repo": "DISTRHO/Cardinal",
                   "archive": r"^Cardinal-linux-x86_64-.*\.tar\.gz$"}]},
-    {"title": "Dragonfly Reverb", "match": r"^Dragonfly ",
+    {"title": "Dragonfly Reverb", "match": r"^Dragonfly ?",
      "methods": [
          {"type": "pkg", "dnf": "dragonfly-reverb",
           "apt": "dragonfly-reverb"},
@@ -822,6 +822,19 @@ def vendor_of(display):
     return ""
 
 
+def name_installed(name, host):
+    """A plugin name given on the command line is installed: the name
+    itself, or, for a catalog title such as "Dragonfly Reverb" (plugins
+    DragonflyHallReverb, ...), any plugin the catalog entry matches."""
+    if norm_name(name) in host.any_names:
+        return True
+    for e in CATALOG:
+        if not e.get("hidden") and norm(e["title"]) == norm(name):
+            return any(re.search(e["match"], r.get("name", ""), re.I)
+                       for r in host.data["plugins"])
+    return False
+
+
 def wanted(items, host, apps=False):
     """Missing plugins of the items. With apps, plugin names given on the
     command line are kept even when installed (marked "installed"), to
@@ -850,10 +863,9 @@ def wanted(items, host, apps=False):
                         norm_name(w["name"]), ()))
                     out.append(w)
         else:
-            n = norm_name(item)
             w = {"format": "?", "key": item, "name": item,
                  "display": item, "vendor": ""}
-            if n in host.any_names:
+            if name_installed(item, host):
                 if not apps:
                     installed += 1
                     continue
@@ -943,9 +955,8 @@ def cmd_find(args):
     print("Scanning again...")
     host = live_host("live")
     still = [w for w in missing
-             if (host.match(w) if w["format"] != "?"
-                 else ("yes" if norm_name(w["name"])
-                       in host.any_names else "-")) != "yes"]
+             if not (host.match(w) == "yes" if w["format"] != "?"
+                     else name_installed(w["name"], host))]
     for w in missing:
         print("  %-3s %s" % ("-" if w in still else "ok", w["display"]))
     if still:
