@@ -146,10 +146,13 @@ version where possible.
     bin/plugin-helper find Song.RPP --install     # download and install it
     bin/plugin-helper find ~/Projects/Reaper --install
     bin/plugin-helper find TyrellN6 Diva --install   # by plugin name
+    bin/plugin-helper find DURST HERZRASEN --install -s   # + standalone apps to ~/bin
+    bin/plugin-helper find "PROBLEM 6" --install -s ~/apps  # ... or to another dir
     bin/plugin-helper list                        # the built-in catalog
     bin/plugin-helper list TAL                    # one vendor's plugins
     bin/plugin-helper list TAL --free             # only the free ones
     bin/plugin-helper list u-he -f                # u-he, from u-he.com
+    bin/plugin-helper list swtd                   # swtdr34mz synths and drums
 
 Sources, in the order they are tried for a plugin:
 - u-he (any product, e.g. TyrellN6, Diva, Hive): the Linux build linked on
@@ -168,6 +171,11 @@ Sources, in the order they are tried for a plugin:
   NodalRed2x, JE8086 and their FX versions): the zip of the latest GitHub
   release for the missing plugin and format (a bare name gets VST3),
   copied to the home plugin dirs like other archives.
+- swtdr34mz (github.com/swtdr34mz-afk, 38 synths and drum machines such as
+  DURST, PROBLEM 6, UNFASSBAR-M, HERZRASEN, DRUMFRUIT, T000R!): the
+  NAME-VERSION-Linux.tar.gz of the latest release of the plugin's own repo,
+  copied like other archives (.vst3, .clap, .lv2). Plugins whose release
+  has no Linux build yet get the swtdr34mz site printed instead.
 - TAL (tal-software.com): the Linux zip of each plugin (VST2 .so, .vst3
   and .clap), copied to ~/.vst, ~/.vst3 and ~/.clap. Paid
   ones still need your license. Deprecated TAL plugins (Elek7ro, BassLine,
@@ -192,6 +200,12 @@ LSP plugins are found by name ("LSP ...") or by the vendor in the project
 ("(LSP VST)"). Without dnf / apt, the LSP GitHub release (one .7z with
 every format) is used; unpacking it needs `7z` (p7zip) or `bsdtar`
 (libarchive).
+
+--standalone / -s (with --install) also copies the standalone programs
+found in an archive (executables next to the plugin bundles, e.g. the
+swtdr34mz apps) to ~/bin, or to the DIR given after -s; spaces in the name
+become dashes ("PROBLEM 6" -> ~/bin/PROBLEM-6). Put -s after the plugin
+names, or give the DIR, so it does not take a name as DIR.
 
 After --install the machine is scanned again and each plugin is shown as ok
 or -. -y skips the sudo questions. Downloads and release info are cached in

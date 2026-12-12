@@ -1,7 +1,8 @@
 """plugin-helper - find and install missing VST2 / VST3 / CLAP / LV2 plugins.
 
 Usage:
-    plugin-helper find ITEM [...] [--install] [--yes] [--refresh]
+    plugin-helper find ITEM [...] [--install] [--standalone [DIR]] [--yes]
+                       [--refresh]
     plugin-helper list [VENDOR] [--free]
 
 ITEM is a .RPP / .mmp / .mmpz project, a directory with projects, or a
@@ -16,6 +17,9 @@ looked up in a small built-in catalog of install sources:
            unpacked and its plugin bundles copied to ~/.vst3, ~/.clap,
            ~/.lv2 and ~/.vst
   zip      a vendor's Linux zip (TAL), its bundles copied like an archive
+
+With --standalone (-s) the standalone programs in an archive (e.g. the
+swtdr34mz synths) are copied to ~/bin, or to the DIR given.
   pkg      a distro package, installed with dnf or apt (sudo, asked first)
   page     no automatic download; the download page is printed
 
@@ -223,10 +227,90 @@ def _tal_entries():
     return out
 
 
+# swtdr34mz (github.com/swtdr34mz-afk, swtdr34mz-afk.github.io): one repo
+# per plugin, each release has NAME-VERSION-Linux.tar.gz with the
+# standalone app, .vst3, .lv2 and (mostly) .clap. Synths and drums only.
+# Plugins marked "?" had no Linux build listed on the site (2026-12);
+# the release is still checked, newer ones may have one.
+SWTD_SITE = "https://swtdr34mz-afk.github.io/"
+SWTD = [
+    # title, repo, kind, Linux build
+    ("DOPPELKOPF", "DOPPELKOPF", "synth", True),
+    ("FR4NKY", "FR4NKY", "synth", True),
+    ("MATRATZE", "Matratze", "synth", True),
+    ("PROBLEM 6", "PROBLEM-6-VST", "synth", True),
+    ("CRUISE", "CRUISE", "synth", False),
+    ("SOLARIUM-23A", "SOLARIUM-23A", "synth", False),
+    ("DROHNE", "DROHNE", "synth", False),
+    ("SUEDPOL 1A", "SUEDPOL-1A", "synth", False),
+    ("REEVES", "REEVES", "synth", False),
+    ("F1VE", "F1VE", "synth", False),
+    ("PIPAPO", "PIPAPO", "synth", False),
+    ("SCH1T", "GALA_SH-1T", "synth", False),
+    ("HOLYMOLY", "HOLYMOLY", "synth", True),
+    ("TREEGONE", "TREEGONE", "synth", False),
+    ("DURST", "HYDRATE", "synth", True),
+    ("HARTERMIST", "HARTERMIST", "synth", False),
+    ("KONSEQUENT 73", "Konsequent-37", "synth", True),
+    ("HERRIN", "ULIS-DMNA", "synth", True),
+    ("FIKH-ST", "FIKH-ST", "synth", True),
+    ("JEIN", "JD-NEIN", "synth", True),
+    ("DR34MLESS", "DR34MLESS", "synth", True),
+    ("SCHULTZ", "SCHULTZ", "synth", True),
+    ("PROBLEM 12", "PROBLEM-12", "synth", True),
+    ("UNFASSBAR-M", "UNFASSBAR-M", "synth", True),
+    ("SUPER GEMEIN", "SUPER-GEMEIN", "synth", True),
+    ("SUPERLOVA", "SUPERLOVA", "synth", True),
+    ("KIRRE", "KIRRE", "synth", True),
+    ("YR-1998", "YR-1998", "synth", True),
+    ("OASE", "OASE", "synth", True),
+    ("MF FRANZBAER", "MF-FRANZB-R", "drums", True),
+    ("COLLAPSE", "COLLAPSE-VST", "drums", False),
+    ("DRUMFRUIT INSECT", "DRUMFRUIT", "drums", True),
+    ("HEXENKESSEL", "HEXENKESSEL", "drums", True),
+    ("HD-0815", "HD-0815", "drums", True),
+    ("DAMPF", "DAMPF", "drums", True),
+    ("PILSNER-23", "PILSNER-23", "drums", True),
+    ("T000R", "T000R", "drums", True),
+    ("HERZRASEN", "HERZRASEN", "drums", True),
+]
+
+
+def _swtd_rx(title):
+    """'MF FRANZBAER' -> also 'MF FRANZBÄR', 'MF-FRANZBAR', 'MFFRANZBAER'."""
+    rx = ""
+    for word in re.split(r"[^A-Za-z0-9]+", title):
+        word = re.escape(word)
+        for a, u in (("AE", "\u00c4"), ("UE", "\u00dc"), ("OE", "\u00d6")):
+            word = word.replace(a, "(%s|%s|%s)" % (a, u, a[0]))
+        rx += ("[^A-Za-z0-9]*" if rx else "") + word
+    return "^" + rx + "[^A-Za-z0-9]*$"
+
+
+def _swtd_entries():
+    out = []
+    for title, repo, kind, linux in SWTD:
+        out.append({"title": title, "match": _swtd_rx(title),
+                    "maker": "swtdr34mz", "status": "free",
+                    "formats": "app,vst3,clap,lv2 (%s)" % kind if linux
+                    else "? (%s, no Linux build listed)" % kind,
+                    "methods": [{"type": "github",
+                                 "repo": "swtdr34mz-afk/" + repo,
+                                 "archive": r"-Linux\.(tar\.gz|tar\.xz|zip)$"},
+                                {"type": "page", "url": SWTD_SITE}]})
+    out[[t for t, _, _, _ in SWTD].index("DRUMFRUIT INSECT")]["match"] = (
+        r"^DRUMFRUIT([^A-Za-z0-9]*INSECT)?[^A-Za-z0-9]*$")
+    # Any other swtdr34mz plugin, found by the vendor in the project.
+    out.append({"title": "swtdr34mz", "match": r"^$", "vendor": r"^swtd",
+                "maker": "swtdr34mz", "status": "free", "hidden": True,
+                "methods": [{"type": "page", "url": SWTD_SITE}]})
+    return out
+
+
 for _e in CATALOG:
     _e.setdefault("maker", MAKER.get(_e["title"], _e["title"]))
     _e.setdefault("status", STATUS.get(_e["title"], "free"))
-CATALOG += _tal_entries()
+CATALOG += _tal_entries() + _swtd_entries()
 
 # Free u-he plugins (everything else from u-he is paid).
 UHE_FREE = {"podolski", "tyrelln6", "zebralette", "zebralette3",
@@ -627,12 +711,47 @@ def copy_bundles(top, loose_so=False):
     return n > 0
 
 
+def find_apps(top):
+    """Yield standalone programs in an unpacked archive: executable ELF
+    files outside the plugin bundles (e.g. 'DURST' next to DURST.vst3)."""
+    for root, dirs, files in os.walk(top):
+        dirs[:] = [d for d in dirs
+                   if os.path.splitext(d)[1].lower() not in DEST]
+        for f in sorted(files):
+            path = os.path.join(root, f)
+            if (f.lower().endswith((".so", ".clap")) or os.path.islink(path)
+                    or not os.access(path, os.X_OK)):
+                continue
+            with open(path, "rb") as fh:
+                if fh.read(4) == b"\x7fELF":
+                    yield path
+
+
+def copy_apps(top, bin_dir):
+    """Copy standalone programs to bin_dir ('PROBLEM 6' -> PROBLEM-6)."""
+    bin_dir = os.path.expanduser(bin_dir)
+    n = 0
+    for src in find_apps(top):
+        os.makedirs(bin_dir, exist_ok=True)
+        dest = os.path.join(bin_dir, os.path.basename(src).replace(" ", "-"))
+        if os.path.lexists(dest):
+            os.remove(dest)
+        shutil.copy2(src, dest)
+        print("  installed %s" % dest)
+        n += 1
+    if not n:
+        print("  no standalone program in the archive")
+    elif bin_dir not in os.environ.get("PATH", "").split(os.pathsep):
+        print("  note: %s is not in PATH" % bin_dir)
+    return n > 0
+
+
 def run(cmd, cwd=None):
     print("  $ " + " ".join(cmd))
     return subprocess.run(cmd, cwd=cwd).returncode == 0
 
 
-def install(plan, yes):
+def install(plan, yes, bin_dir=None):
     how = plan["how"]
     if how == "page":
         print("  download it from %s" % plan["url"])
@@ -661,7 +780,10 @@ def install(plan, yes):
     work = cache_path(os.path.basename(f) + ".d")
     safe_extract(f, work)
     if how == "copy":
-        return copy_bundles(work, plan.get("loose_so", False))
+        ok = copy_bundles(work, plan.get("loose_so", False))
+        if bin_dir:
+            copy_apps(work, bin_dir)
+        return ok
     if how == "u-he":
         scripts = []
         for root, dirs, files in os.walk(work):
@@ -784,7 +906,7 @@ def cmd_find(args):
         print()
         print("== %s %s" % (p["title"], p["version"]))
         try:
-            install(p, args.yes)
+            install(p, args.yes, args.standalone)
         except Exception as exc:
             print("  failed: %s" % exc)
 
@@ -887,6 +1009,10 @@ def main(argv=None):
                     help="download and install what was found")
     sp.add_argument("-y", "--yes", action="store_true",
                     help="do not ask before sudo package installs")
+    sp.add_argument("-s", "--standalone", nargs="?", const="~/bin",
+                    metavar="DIR",
+                    help="with --install, also copy standalone programs "
+                         "from the archive to DIR (default ~/bin)")
     sp.add_argument("--refresh", action="store_true",
                     help="reload u-he / GitHub release info (cache: 1 day)")
     sp.set_defaults(func=cmd_find)
