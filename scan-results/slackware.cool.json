@@ -3,7 +3,7 @@
   "host": "slackware.cool",
   "os": "Slackware 15.0 x86_64 (post 15.0 -current)",
   "user": "vensder",
-  "generated": "2026-12-11T20:00:28+13:00",
+  "generated": "2026-12-12T18:21:28+13:00",
   "search_dirs": [
     {
       "format": "vst2",
@@ -12275,6 +12275,16 @@
     },
     {
       "format": "lv2",
+      "name": "SOLARIUM-23A",
+      "id": "https://github.com/swtdr34mz-afk/SOLARIUM-23A",
+      "file": "SOLARIUM-23A.lv2",
+      "path": "/home/vensder/.lv2/SOLARIUM-23A.lv2",
+      "version": "11.13",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
       "name": "Soul Force",
       "id": "http://www.niallmoody.com/ndcplugs/soulforce.htm",
       "file": "SoulForce.lv2",
@@ -14972,6 +14982,15 @@
       "vst_ids": {
         "605605727": "ProM"
       }
+    },
+    {
+      "format": "vst3",
+      "name": "SOLARIUM-23A",
+      "file": "SOLARIUM-23A.vst3",
+      "path": "/home/vensder/.vst3/SOLARIUM-23A.vst3",
+      "version": "1.11.13",
+      "source": "home",
+      "reaper": true
     },
     {
       "format": "vst3",
