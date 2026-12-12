@@ -1,0 +1,3 @@
+plugin  formats  version  price      source
+-----------------------------------------------------------------------------
+Vital   ?        -        free tier  https://vital.audio/
