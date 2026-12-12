@@ -8,7 +8,7 @@ Usage:
 
 ITEM is a .RPP / .mmp / .mmpz project, a directory with projects, or a
 plugin name such as "TyrellN6". Projects are checked against this machine
-(a live scan, like "plugscan check"); every plugin that is missing is
+(a live scan, like "plugin-scan check"); every plugin that is missing is
 looked up in a small built-in catalog of install sources:
 
   u-he     the latest Linux build listed on u-he.com/products, unpacked and

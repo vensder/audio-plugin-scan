@@ -14,7 +14,7 @@ The pattern (Beat/Bassline) editor's tracks and the mixer channels with
 effects (or used by a track) follow.
 
 -c checks every plugin against this machine (scanned now), --host / -a
-against saved host files, like "plugscan check". Plugins that are not
+against saved host files, like "plugin-scan check". Plugins that are not
 installed are marked, e.g. "VST Dexed (v, missing)". The exit code is
 then 1 when anything is missing. LMMS built-in instruments and effects
 are not checked.

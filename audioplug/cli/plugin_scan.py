@@ -1,12 +1,12 @@
-"""plugscan - inventory of installed Linux audio plugins.
+"""plugin-scan - inventory of installed Linux audio plugins.
 
 Usage:
-    plugscan scan    [-o FILE] [--extra-path FORMAT:DIR ...] [-q]
-    plugscan compare [HOST ...] [--all] [-f FORMATS] [-x FORMATS]
-    plugscan check   PROJECT|DIR [...] [--host HOST ... | -a] [--missing]
-                     [-f FORMATS] [-x FORMATS]
-    plugscan links   [--missing] [--link] [--relink [-y] [--force]] [-n]
-                     [-f FORMATS] [-x FORMATS]
+    plugin-scan scan    [-o FILE] [--extra-path FORMAT:DIR ...] [-q]
+    plugin-scan compare [HOST ...] [--all] [-f FORMATS] [-x FORMATS]
+    plugin-scan check   PROJECT|DIR [...] [--host HOST ... | -a] [--missing]
+                        [-f FORMATS] [-x FORMATS]
+    plugin-scan links   [--missing] [--link] [--relink [-y] [--force]] [-n]
+                        [-f FORMATS] [-x FORMATS]
 
 Writes a JSON file (default: scan-results/<hostname>.json in the
 checkout) listing every VST2, VST3, LV2, CLAP, LADSPA, DSSI and JSFX
@@ -374,7 +374,7 @@ def cmd_links(args):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(
-        prog="plugscan", description="Inventory of Linux audio plugins.")
+        prog="plugin-scan", description="Inventory of Linux audio plugins.")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     sp = sub.add_parser("scan", help="scan this host and write a JSON file")

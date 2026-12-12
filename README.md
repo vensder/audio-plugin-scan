@@ -7,7 +7,7 @@ to install.
 ## Layout
 
     bin/              the commands (run them from the checkout)
-      plugscan          scan / compare / check / links    (section 1-3, 11)
+      plugin-scan       scan / compare / check / links    (section 1-3, 11)
       reapack-helper    missing JSFX via ReaPack          (section 4)
       plugin-helper     missing VST / CLAP / LV2          (section 5)
       plugin-summary    Markdown summary, compare 2 hosts (section 6)
@@ -40,20 +40,22 @@ To run the commands from anywhere, link them into a folder on your PATH
 
     ln -s "$PWD"/bin/* ~/.local/bin/
 
-Moved from the old flat layout: `./plugscan.py` is now `bin/plugscan`,
+Moved from the old flat layout: `./plugscan.py` is now `bin/plugin-scan`,
 `./plugin-helper.py` is `bin/plugin-helper`, and so on (same names
-without `.py`). Arguments and output are unchanged.
+without `.py`). Arguments and output are unchanged. `bin/plugscan` was
+later renamed to `bin/plugin-scan`; if you linked it into ~/.local/bin,
+remove the old link: `rm ~/.local/bin/plugscan`.
 
 ## 1. Scan each host
 
-    bin/plugscan scan                 # writes scan-results/<hostname>.json
-    bin/plugscan scan -o laptop.json  # or any other path
+    bin/plugin-scan scan                 # writes scan-results/<hostname>.json
+    bin/plugin-scan scan -o laptop.json  # or any other path
 
 scan-results/ is in the checkout, so you can scan,
 then commit and push the new host file:
 
-    bin/plugscan scan && git add scan-results && git commit -m "scan: $(hostname)"
-    bin/plugscan scan --extra-path vst3:/mnt/data/plugins
+    bin/plugin-scan scan && git add scan-results && git commit -m "scan: $(hostname)"
+    bin/plugin-scan scan --extra-path vst3:/mnt/data/plugins
 
 Formats: VST2, VST3, LV2, CLAP, LADSPA, DSSI, Reaper JSFX.
 
@@ -70,21 +72,21 @@ Symlinked duplicates (e.g. lib -> lib64) are counted once.
 
 ## 2. Compare hosts
 
-    bin/plugscan compare                          # every host in scan-results/
-    bin/plugscan compare fedora-shift ubuntu      # host names or JSON paths
-    bin/plugscan compare --all                    # every plugin, not only differences
-    bin/plugscan compare -f lv2                   # only LV2
-    bin/plugscan compare -f vst,clap              # vst = vst2 + vst3
-    bin/plugscan compare -x jsfx,ladspa           # everything except these
+    bin/plugin-scan compare                          # every host in scan-results/
+    bin/plugin-scan compare fedora-shift ubuntu      # host names or JSON paths
+    bin/plugin-scan compare --all                    # every plugin, not only differences
+    bin/plugin-scan compare -f lv2                   # only LV2
+    bin/plugin-scan compare -f vst,clap              # vst = vst2 + vst3
+    bin/plugin-scan compare -x jsfx,ladspa           # everything except these
 
 -f/--only and -x/--exclude also work with check.
 
 ## 3. Check projects
 
-    bin/plugscan check Song.RPP                       # against this machine, scanned now
-    bin/plugscan check ~/Projects/Reaper --missing    # every .RPP/.mmp/.mmpz under a dir
-    bin/plugscan check Song.RPP --host ubuntu --host slackbox   # saved hosts
-    bin/plugscan check Song.RPP -a                # every host in scan-results/
+    bin/plugin-scan check Song.RPP                       # against this machine, scanned now
+    bin/plugin-scan check ~/Projects/Reaper --missing    # every .RPP/.mmp/.mmpz under a dir
+    bin/plugin-scan check Song.RPP --host ubuntu --host slackbox   # saved hosts
+    bin/plugin-scan check Song.RPP -a                # every host in scan-results/
 
 Exit code is 1 when anything is missing, so it can be used in scripts.
 "Backups" folders are skipped when a directory is given.
@@ -131,7 +133,7 @@ updated. --download needs no ReaPack, but the files are not tracked by it.
 
 install-sws downloads the latest SWS/S&M release from GitHub
 (reaper-oss/sws): reaper_sws-<arch>.so into UserPlugins and
-sws_python64.py into Scripts. plugscan check shows "Extension SWS: ..."
+sws_python64.py into Scripts. plugin-scan check shows "Extension SWS: ..."
 when a project holds SWS data (e.g. SWSAUTOCOLOR) and whether each host
 has it (host files from an older scan show "?"); rpp-info prints
 "Extension data: SWS".
@@ -280,10 +282,10 @@ For each direction there are up to three sections:
 The first section is plugins the other host does not have under any
 format; the second is plugins it has, but not in these formats (or, for
 an LV2 bundle, without the plugins listed in [ ]). Plugins are matched
-the same way as in "plugscan compare" (file, LV2 URI or JSFX path, then
+the same way as in "plugin-scan compare" (file, LV2 URI or JSFX path, then
 name), and a plugin also counts as there when it is inside a VST shell
 library on the other host (REAPER's cache at scan time, e.g. LSP's
-single lsp-plugins.vst3). "plugscan compare" gives the same answer as a
+single lsp-plugins.vst3). "plugin-scan compare" gives the same answer as a
 table by format, for any number of hosts.
 
 ## 7. Update REAPER
@@ -311,7 +313,7 @@ entries of whatsnew.txt (everything newer than the old version) are printed.
 ## 8. REAPER project: tracks and FX chains
 
 rpp-info lists every track of an .RPP with its FX in chain order and the
-state of each FX (plugscan check stays the place for the per-plugin
+state of each FX (plugin-scan check stays the place for the per-plugin
 summary across hosts):
 
     bin/rpp-info Song.RPP
@@ -339,7 +341,7 @@ Example:
 - A container lists its FX in [ ], a Carla rack the plugins inside it.
 - Input FX (record FX), take FX and the master chain have their own lines.
 - With -c / --host / -a: "missing", "name", "alt" or "path" after the
-  state, as in plugscan check (with several hosts: "ubuntu: missing").
+  state, as in plugin-scan check (with several hosts: "ubuntu: missing").
   Exit code 1 when anything is missing.
 
 With -r every track also gets its mix and routing: volume, pan, channel
@@ -418,7 +420,7 @@ Example:
   are listed once.
 - Mixer: the master, channels with effects and channels a track uses.
 - With -c / --host / -a: "missing", "name", "alt" or "path" after the
-  state, as in plugscan check. Exit code 1 when anything is missing.
+  state, as in plugin-scan check. Exit code 1 when anything is missing.
 
 ## 10. Convert an LMMS project to REAPER
 
@@ -469,10 +471,10 @@ Some hosts only look in the home folders: LMMS's Carla (LV2 only in
 rack saved on Ubuntu and opened on Fedora (`/usr/lib64/lv2` not in its
 paths). A link in the home folder makes a system plugin visible there.
 
-    bin/plugscan links                  # every system plugin, linked or not
-    bin/plugscan links --missing        # only the ones without a home link
-    bin/plugscan links -f lv2 --link -n # show the links it would create
-    bin/plugscan links -f lv2 --link    # create them, e.g. ~/.lv2/x42.lv2
+    bin/plugin-scan links                  # every system plugin, linked or not
+    bin/plugin-scan links --missing        # only the ones without a home link
+    bin/plugin-scan links -f lv2 --link -n # show the links it would create
+    bin/plugin-scan links -f lv2 --link    # create them, e.g. ~/.lv2/x42.lv2
 
 For VST2, VST3, LV2, CLAP, LADSPA and DSSI, each top-level entry of the
 system folders (`/usr/lib*/<fmt>`, `/usr/local/lib*/<fmt>`, `/opt/lib*`,
@@ -509,9 +511,9 @@ Replace home copies with links to the system copy (the home copy is moved,
 not deleted, to `~/.local/share/audio-plugin-scan/backup/<date-time>/`,
 e.g. `.../.vst3/Dexed.vst3`):
 
-    bin/plugscan links --relink -n      # show what it would do
-    bin/plugscan links --relink         # asks for each copy
-    bin/plugscan links --relink -y      # no questions
+    bin/plugin-scan links --relink -n      # show what it would do
+    bin/plugin-scan links --relink         # asks for each copy
+    bin/plugin-scan links --relink -y      # no questions
 
 A copy whose home version is higher than the system one is kept unless
 --force is given. To undo: remove the link and move the backup back.

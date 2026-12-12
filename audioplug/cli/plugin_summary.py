@@ -1,10 +1,10 @@
-"""plugin-summary - human-readable Markdown summary of plugscan results.
+"""plugin-summary - human-readable Markdown summary of plugin-scan results.
 
 Usage:
     plugin-summary [SCAN.json ...] [-o DIR | -o -]
     plugin-summary -c HOST_A [HOST_B] [-o DIR]
 
-Reads host files written by "plugscan scan" (default: every
+Reads host files written by "plugin-scan scan" (default: every
 scan-results/*.json in the checkout) and writes one Markdown file per
 host (default: scan-results/<host>.md, next to its .json). "-o -" prints
 to stdout instead.
@@ -22,7 +22,7 @@ counting a plugin once whatever formats it has.
 and lists, both ways, the plugins one host has and the other lacks: names
 missing completely, names the other host has only in other formats (or,
 for an LV2 bundle, with other plugins inside), and JSFX by folder.
-Plugins are matched like "plugscan compare": file / LV2 URI / JSFX path,
+Plugins are matched like "plugin-scan compare": file / LV2 URI / JSFX path,
 then name, plus VST ids inside shell libraries. With only HOST_A, it is
 compared with this machine, scanned now (nothing is written to
 scan-results/). -p NAME (with -c) keeps only plugins whose name contains
@@ -316,7 +316,7 @@ def compare(a, b, names=None):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(
-        description="Write a Markdown summary of plugscan host files.")
+        description="Write a Markdown summary of plugin-scan host files.")
     ap.add_argument("files", nargs="*", metavar="SCAN.json",
                     help="host files (default: %s/*.json)" % RESULTS_DIR)
     ap.add_argument("-o", "--out", metavar="DIR",
@@ -360,7 +360,7 @@ def main(argv=None):
 
     files = args.files or all_result_files()
     if not files:
-        sys.exit("no scan files found (run plugscan scan first)")
+        sys.exit("no scan files found (run plugin-scan scan first)")
     for f in files:
         try:
             with open(f, encoding="utf-8") as fh:
