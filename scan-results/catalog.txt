@@ -1,0 +1,84 @@
+plugin              vendor              formats                version  price             source
+----------------------------------------------------------------------------------------------------------------------------------
+(any)               u-he                vst2,vst3,clap         -        free / paid       every product with a Linux build on https://u-he.com/products/ (list u-he)
+Surge XT            Surge Synth Team    ?                      1.3.4    free              surge-synthesizer/releases-xt, dnf:surge-xt apt:surge-xt
+Dexed               Digital Suburban    ?                      1.1.1    free              asb2m10/dexed
+Cardinal            DISTRHO             ?                      26.02    free              DISTRHO/Cardinal
+Dragonfly Reverb    Michael Willis      ?                      3.2.10   free              dnf:dragonfly-reverb apt:dragonfly-reverb, michaelwillis/dragonfly-reverb
+OB-Xd               discoDSP            ?                      2.20     free              reales/OB-Xd
+DPF-Plugins         DISTRHO             ?                      1.7      free              dnf:dpf-plugins apt:dpf-plugins, DISTRHO/DPF-Plugins
+Wolf Shaper         Wolf Plugins        ?                      1.0.2    free              dnf:wolf-shaper apt:wolf-shaper, wolf-plugins/wolf-shaper
+Monique             Surge Synth Team    ?                      Nightly  free              surge-synthesizer/monique-monosynth
+JS80P               Attila M. Magyar    ?                      4.1.1    free              attilammagyar/js80p
+The Usual Suspects  The Usual Suspects  ?                      2.2.30   free              dsp56300/gearmulator
+Geonkick            Iurie Nistor        ?                      -        free              dnf:geonkick apt:geonkick
+LSP Plugins         LSP                 ?                      1.2.37   free              dnf:lsp-plugins apt:lsp-plugins, lsp-plugins/lsp-plugins
+Speedrum Lite       Apisonic Labs       ?                      -        free              https://www.apisonic-audio.com/freeware.html
+MT-PowerDrumKit     MANDA AUDIO         ?                      -        free              https://www.powerdrumkit.com/download76187.php
+x42 Plugins         x42 Plugins         ?                      -        free              dnf:x42-plugins apt:x42-plugins
+Calf                Calf Studio Gear    ?                      -        free              dnf:calf apt:calf-plugins
+ZynAddSubFX         ZynAddSubFX         ?                      -        free              dnf:zynaddsubfx apt:zynaddsubfx
+ZAM Plugins         ZAMAudio            ?                      -        free              dnf:zam-plugins apt:zam-plugins
+Vital               Vital Audio         ?                      -        free tier         https://vital.audio/
+Airwindows          Airwindows          ?                      -        free              https://www.airwindows.com/
+TAL-Filter-2        TAL                 vst2,vst3,clap         -        free              https://tal-software.com/downloads/plugins/TAL-Filter-2_64_linux.zip
+TAL-Reverb-4        TAL                 vst2,vst3,clap         -        free              https://tal-software.com/downloads/plugins/TAL-Reverb-4_64_linux.zip
+TAL-Chorus-LX       TAL                 vst2,vst3,clap         -        free              https://tal-software.com/downloads/plugins/TAL-Chorus-LX_64_linux.zip
+TAL-NoiseMaker      TAL                 vst2,vst3,clap         -        free              https://tal-software.com/downloads/plugins/TAL-NoiseMaker_64_linux.zip
+TAL-Vocoder         TAL                 vst2,vst3,clap         -        free              https://tal-software.com/downloads/plugins/TAL-Vocoder-2_64_linux.zip
+TAL-Bitcrusher      TAL                 vst2,vst3,clap         -        free              https://tal-software.com/downloads/plugins/TAL-Bitcrusher_64_linux.zip
+TAL-J-8X            TAL                 vst2,vst3,clap         -        paid              https://tal-software.com/downloads/plugins/TAL-J8X_64_linux.zip
+TAL-Pha             TAL                 vst2,vst3,clap         -        paid              https://tal-software.com/downloads/plugins/TAL-Pha_64_linux.zip
+TAL-J-8             TAL                 vst2,vst3,clap         -        paid              https://tal-software.com/downloads/plugins/TAL-J-8_64_linux.zip
+TAL-U-NO-LX         TAL                 vst2,vst3,clap         -        paid              https://tal-software.com/downloads/plugins/TAL-U-NO-LX-V2_64_linux.zip
+TAL-BassLine-101    TAL                 vst2,vst3,clap         -        paid              https://tal-software.com/downloads/plugins/TAL-BassLine-101_64_linux.zip
+TAL-Drum            TAL                 vst2,vst3,clap         -        paid              https://tal-software.com/downloads/plugins/TAL-Drum_64_linux.zip
+TAL-Sampler         TAL                 vst2,vst3,clap         -        paid              https://tal-software.com/downloads/plugins/TAL-Sampler_64_linux.zip
+TAL-Mod             TAL                 vst2,vst3,clap         -        paid              https://tal-software.com/downloads/plugins/TAL-Mod_64_linux.zip
+TAL-EQ              TAL                 vst2,vst3,clap         -        paid              https://tal-software.com/downloads/plugins/TAL-EQ_64_linux.zip
+TAL-G-Verb          TAL                 vst2,vst3,clap         -        paid              https://tal-software.com/downloads/plugins/TAL-G-Verb_64_linux.zip
+TAL-Dub-X           TAL                 vst2,vst3,clap         -        paid              https://tal-software.com/downloads/plugins/TAL-Dub-X_64_linux.zip
+TAL-DAC             TAL                 vst2,vst3,clap         -        paid              https://tal-software.com/downloads/plugins/TAL-DAC_64_linux.zip
+TAL-Elek7ro         TAL                 no Linux build         -        free, deprecated  https://tal-software.com/products/tal-elek7ro
+TAL-BassLine        TAL                 no Linux build         -        free, deprecated  https://tal-software.com/products/tal-bassline
+TAL-Dub             TAL                 no Linux build         -        free, deprecated  https://tal-software.com/products/tal-dub
+TAL-Effects         TAL                 no Linux build         -        free, deprecated  https://tal-software.com/products/tal-effects
+TAL-U-NO-62         TAL                 no Linux build         -        free, deprecated  https://tal-software.com/products/tal-u-no-62
+DOPPELKOPF          swtdr34mz           vst3,lv2,clap (synth)  1.0.0    free              swtdr34mz-afk/DOPPELKOPF, https://swtdr34mz-afk.github.io/
+FR4NKY              swtdr34mz           vst3,lv2,clap (synth)  0.1.0    free              swtdr34mz-afk/FR4NKY, https://swtdr34mz-afk.github.io/
+MATRATZE            swtdr34mz           vst3,lv2,clap (synth)  1.1.5    free              swtdr34mz-afk/Matratze, https://swtdr34mz-afk.github.io/
+PROBLEM 6           swtdr34mz           vst3,lv2,clap (synth)  1.9.5    free              swtdr34mz-afk/PROBLEM-6-VST, https://swtdr34mz-afk.github.io/
+CRUISE              swtdr34mz           vst3,lv2,clap (synth)  2.1.5    free              swtdr34mz-afk/CRUISE, https://swtdr34mz-afk.github.io/
+SOLARIUM-23A        swtdr34mz           vst3,lv2,clap (synth)  1.11.13  free              swtdr34mz-afk/SOLARIUM-23A, https://swtdr34mz-afk.github.io/
+DROHNE              swtdr34mz           vst3,lv2,clap (synth)  0.1.8    free              swtdr34mz-afk/DROHNE, https://swtdr34mz-afk.github.io/
+SUEDPOL 1A          swtdr34mz           vst3,lv2,clap (synth)  1.9.5    free              swtdr34mz-afk/SUEDPOL-1A, https://swtdr34mz-afk.github.io/
+REEVES              swtdr34mz           vst3,lv2,clap (synth)  1.10.5   free              swtdr34mz-afk/REEVES, https://swtdr34mz-afk.github.io/
+F1VE                swtdr34mz           vst3,lv2,clap (synth)  1.10.6   free              swtdr34mz-afk/F1VE, https://swtdr34mz-afk.github.io/
+PIPAPO              swtdr34mz           vst3,lv2,clap (synth)  1.8.1    free              swtdr34mz-afk/PIPAPO, https://swtdr34mz-afk.github.io/
+SCH1T               swtdr34mz           vst3,lv2,clap (synth)  1.7.6    free              swtdr34mz-afk/GALA_SH-1T, https://swtdr34mz-afk.github.io/
+HOLYMOLY            swtdr34mz           vst3,lv2,clap (synth)  1.1.1    free              swtdr34mz-afk/HOLYMOLY, https://swtdr34mz-afk.github.io/
+TREEGONE            swtdr34mz           vst3,lv2,clap (synth)  1.10.5   free              swtdr34mz-afk/TREEGONE, https://swtdr34mz-afk.github.io/
+DURST               swtdr34mz           vst3,lv2,clap (synth)  2.5.12   free              swtdr34mz-afk/HYDRATE, https://swtdr34mz-afk.github.io/
+HARTERMIST          swtdr34mz           vst3,lv2,clap (synth)  1.8.5    free              swtdr34mz-afk/HARTERMIST, https://swtdr34mz-afk.github.io/
+KONSEQUENT 73       swtdr34mz           vst3,lv2,clap (synth)  0.10.4   free              swtdr34mz-afk/Konsequent-37, https://swtdr34mz-afk.github.io/
+HERRIN              swtdr34mz           vst3,lv2,clap (synth)  0.6.6    free              swtdr34mz-afk/ULIS-DMNA, https://swtdr34mz-afk.github.io/
+FIKH-ST             swtdr34mz           vst3,lv2,clap (synth)  0.7.9    free              swtdr34mz-afk/FIKH-ST, https://swtdr34mz-afk.github.io/
+JEIN                swtdr34mz           vst3,lv2,clap (synth)  0.9.5    free              swtdr34mz-afk/JD-NEIN, https://swtdr34mz-afk.github.io/
+DR34MLESS           swtdr34mz           vst3,lv2,clap (synth)  2.2.6    free              swtdr34mz-afk/DR34MLESS, https://swtdr34mz-afk.github.io/
+SCHULTZ             swtdr34mz           vst3,lv2,clap (synth)  0.7.5    free              swtdr34mz-afk/SCHULTZ, https://swtdr34mz-afk.github.io/
+PROBLEM 12          swtdr34mz           vst3,lv2,clap (synth)  1.8.6    free              swtdr34mz-afk/PROBLEM-12, https://swtdr34mz-afk.github.io/
+UNFASSBAR-M         swtdr34mz           vst3,lv2,clap (synth)  0.6.5    free              swtdr34mz-afk/UNFASSBAR-M, https://swtdr34mz-afk.github.io/
+SUPER GEMEIN        swtdr34mz           vst3,lv2,clap (synth)  0.5.5    free              swtdr34mz-afk/SUPER-GEMEIN, https://swtdr34mz-afk.github.io/
+SUPERLOVA           swtdr34mz           vst3,lv2,clap (synth)  0.6.6    free              swtdr34mz-afk/SUPERLOVA, https://swtdr34mz-afk.github.io/
+KIRRE               swtdr34mz           vst3,lv2,clap (synth)  0.5.4    free              swtdr34mz-afk/KIRRE, https://swtdr34mz-afk.github.io/
+YR-1998             swtdr34mz           vst3,lv2,clap (synth)  0.6.4    free              swtdr34mz-afk/YR-1998, https://swtdr34mz-afk.github.io/
+OASE                swtdr34mz           vst3,lv2,clap (synth)  0.4.5    free              swtdr34mz-afk/OASE, https://swtdr34mz-afk.github.io/
+MF FRANZBAER        swtdr34mz           vst3,lv2,clap (drums)  0.5.14   free              swtdr34mz-afk/MF-FRANZB-R, https://swtdr34mz-afk.github.io/
+COLLAPSE            swtdr34mz           vst3,lv2,clap (drums)  1.0.6    free              swtdr34mz-afk/COLLAPSE-VST, https://swtdr34mz-afk.github.io/
+DRUMFRUIT INSECT    swtdr34mz           vst3,lv2,clap (drums)  1.7.12   free              swtdr34mz-afk/DRUMFRUIT, https://swtdr34mz-afk.github.io/
+HEXENKESSEL         swtdr34mz           vst3,lv2,clap (drums)  0.6.6    free              swtdr34mz-afk/HEXENKESSEL, https://swtdr34mz-afk.github.io/
+HD-0815             swtdr34mz           vst3,lv2,clap (drums)  0.5.4    free              swtdr34mz-afk/HD-0815, https://swtdr34mz-afk.github.io/
+DAMPF               swtdr34mz           vst3,lv2,clap (drums)  0.5.3    free              swtdr34mz-afk/DAMPF, https://swtdr34mz-afk.github.io/
+PILSNER-23          swtdr34mz           vst3,lv2,clap (drums)  0.3.3    free              swtdr34mz-afk/PILSNER-23, https://swtdr34mz-afk.github.io/
+T000R               swtdr34mz           vst3,lv2,clap (drums)  0.6.3    free              swtdr34mz-afk/T000R, https://swtdr34mz-afk.github.io/
+HERZRASEN           swtdr34mz           vst3,lv2,clap (drums)  1.0.2    free              swtdr34mz-afk/HERZRASEN, https://swtdr34mz-afk.github.io/
