@@ -170,10 +170,14 @@ Sources, in the order they are tried for a plugin:
   sudo after asking; a .tar/.zip/.deb archive is unpacked and its .vst3,
   .clap, .lv2 and VST2 .so files are copied to ~/.vst3, ~/.clap, ~/.lv2,
   ~/.vst.
-- The Usual Suspects (gearmulator: Osirus, OsTIrus, Vavra, Xenia,
-  NodalRed2x, JE8086 and their FX versions): the zip of the latest GitHub
-  release for the missing plugin and format (a bare name gets VST3),
-  copied to the home plugin dirs like other archives.
+- The Usual Suspects (gearmulator, theusualsuspects.io): one catalog line
+  per plugin (Osirus, OsTIrus, Vavra, Xenia, Nodal Red 2x, JE-8086, 88emu,
+  Jade, CandyVerb, DigiSpace, OL-3S, Triplex-R/D/X-330; the synths also
+  as FX versions such as OsirusFX), with the emulated device in the
+  formats column (`plugin-helper list 'The Usual Suspects'`). The zip of
+  the latest GitHub release for the missing plugin and format (a bare name
+  gets VST3) is copied to the home plugin dirs like other archives. 88emu
+  has only a player on Linux (headless CLAP plugin).
 - swtdr34mz (github.com/swtdr34mz-afk, 38 synths and drum machines such as
   DURST, PROBLEM 6, UNFASSBAR-M, HERZRASEN, DRUMFRUIT, T000R!): the
   NAME-VERSION-Linux.tar.gz of the latest release of the plugin's own repo,

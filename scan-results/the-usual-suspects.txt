@@ -1,3 +1,16 @@
-plugin              formats             version  price  source
-------------------------------------------------------------------------------------------------
-The Usual Suspects  vst2,vst3,clap,lv2  2.2.30   free   dsp56300/gearmulator
+plugin         formats                                        version  price  source
+----------------------------------------------------------------------------------------------------------------------
+Osirus         vst2,vst3,clap,lv2 (Access Virus A/B/C)        2.2.30   free   dsp56300/gearmulator, https://theusualsuspects.io/
+OsTIrus        vst2,vst3,clap,lv2 (Access Virus TI/TI2/Snow)  2.2.30   free   dsp56300/gearmulator, https://theusualsuspects.io/
+Vavra          vst2,vst3,clap,lv2 (Waldorf microQ)            2.2.30   free   dsp56300/gearmulator, https://theusualsuspects.io/
+Xenia          vst2,vst3,clap,lv2 (Waldorf Microwave II/XT)   2.2.30   free   dsp56300/gearmulator, https://theusualsuspects.io/
+Nodal Red 2x   vst2,vst3,clap,lv2 (Clavia Nord Lead/Rack 2x)  2.2.30   free   dsp56300/gearmulator, https://theusualsuspects.io/
+JE-8086        vst2,vst3,clap,lv2 (Roland JP-8000)            2.2.30   free   dsp56300/gearmulator, https://theusualsuspects.io/
+88emu          clap player (Roland MT-32, Sound Canvas)       2.2.30   free   dsp56300/gearmulator, https://theusualsuspects.io/
+Jade           vst2,vst3,clap,lv2 (Roland JD-990)             2.2.30   free   dsp56300/gearmulator, https://theusualsuspects.io/
+CandyVerb      vst2,vst3,clap,lv2 (Roland DEP-5)              2.2.30   free   dsp56300/gearmulator, https://theusualsuspects.io/
+DigiSpace      vst2,vst3,clap,lv2 (Roland RE-3)               2.2.30   free   dsp56300/gearmulator, https://theusualsuspects.io/
+OL-3S          vst2,vst3,clap,lv2 (Roland SE-70)              2.2.30   free   dsp56300/gearmulator, https://theusualsuspects.io/
+Triplex-R-330  vst2,vst3,clap,lv2 (Roland SRV-330)            2.2.30   free   dsp56300/gearmulator, https://theusualsuspects.io/
+Triplex-D-330  vst2,vst3,clap,lv2 (Roland SDE-330)            2.2.30   free   dsp56300/gearmulator, https://theusualsuspects.io/
+Triplex-X-330  vst2,vst3,clap,lv2 (Roland SDX-330)            2.2.30   free   dsp56300/gearmulator, https://theusualsuspects.io/

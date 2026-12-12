@@ -134,14 +134,6 @@ CATALOG = [
      # on old CPUs use the sse2 zip from the release page instead.
      "methods": [{"type": "github", "repo": "attilammagyar/js80p",
                   "archive": r"^js80p-[\d_]+-avx-vst3_bundle\.zip$"}]},
-    {"title": "The Usual Suspects",
-     "match": r"^(Osirus|OsTIrus|Vavra|Xenia|NodalRed2x|JE8086)(FX)?$",
-     "vendor": r"^The Usual Suspects$",
-     # gearmulator: one zip per plugin and format (usr/local/lib/<fmt>/),
-     # copied to the home plugin dirs.
-     "methods": [{"type": "github", "repo": "dsp56300/gearmulator",
-                  "archive": r"^TheUsualSuspects-{name}-{fmt}-[\d.]+"
-                             r"-Linux_x86_64\.zip$"}]},
     {"title": "Geonkick", "match": r"^Geonkick",
      "methods": [{"type": "pkg", "dnf": "geonkick", "apt": "geonkick"}]},
     {"title": "LSP Plugins", "match": r"^LSP ", "vendor": r"^LSP\b",
@@ -210,7 +202,6 @@ FORMATS = {
     "Dragonfly Reverb": "vst3,clap,lv2",
     "DPF-Plugins": "vst2,vst3,clap,lv2,ladspa,dssi",
     "Wolf Shaper": "vst2,vst3,clap,lv2", "JS80P": "vst2,vst3",
-    "The Usual Suspects": "vst2,vst3,clap,lv2",
     "LSP Plugins": "vst2,vst3,clap,lv2,ladspa", "x42 Plugins": "lv2",
     "Calf": "lv2,ladspa", "ZynAddSubFX": "vst2,lv2,dssi",
     "ZAM Plugins": "vst2,vst3,clap,lv2,ladspa",
@@ -361,6 +352,59 @@ def _swtd_entries():
     return out
 
 
+# The Usual Suspects (gearmulator, github.com/dsp56300/gearmulator): one
+# zip per plugin and format in each release,
+# TheUsualSuspects-<Asset>-<VST2|VST3|CLAP|LV2>-<ver>-Linux_x86_64.zip.
+# Synths also come as an FX version (OsirusFX, ...). 88emu ships only a
+# player (CLAP headless plugin and standalone app).
+TUS_REPO = "dsp56300/gearmulator"
+TUS_SITE = "https://theusualsuspects.io/"
+TUS_ZIP = r"^TheUsualSuspects-{name}-{fmt}-[\d.]+-Linux_x86_64\.zip$"
+TUS = [
+    # title, name regex, emulated device; formats "" = all four
+    ("Osirus", r"Osirus(FX)?", "Access Virus A/B/C"),
+    ("OsTIrus", r"OsTIrus(FX)?", "Access Virus TI/TI2/Snow"),
+    ("Vavra", r"Vavra(FX)?", "Waldorf microQ"),
+    ("Xenia", r"Xenia(FX)?", "Waldorf Microwave II/XT"),
+    ("Nodal Red 2x", r"Nodal ?Red ?2x", "Clavia Nord Lead/Rack 2x"),
+    ("JE-8086", r"JE-?8086(FX)?", "Roland JP-8000"),
+    ("88emu", r"88emu.*", "Roland MT-32, Sound Canvas"),
+    ("Jade", r"Jade(FX)?", "Roland JD-990"),
+    ("CandyVerb", r"Candy ?Verb", "Roland DEP-5"),
+    ("DigiSpace", r"Digi ?Space", "Roland RE-3"),
+    ("OL-3S", r"OL-?3S", "Roland SE-70"),
+    ("Triplex-R-330", r"Triplex[- ]?R[- ]?330", "Roland SRV-330"),
+    ("Triplex-D-330", r"Triplex[- ]?D[- ]?330", "Roland SDE-330"),
+    ("Triplex-X-330", r"Triplex[- ]?X[- ]?330", "Roland SDX-330"),
+]
+
+
+def _tus_entries():
+    out = []
+    for title, rx, device in TUS:
+        zip_rx, fmts = TUS_ZIP, "vst2,vst3,clap,lv2"
+        if title == "88emu":
+            zip_rx = (r"^TheUsualSuspects-88emuPlayer-CLAPHeadless-[\d.]+"
+                      r"-Linux_x86_64\.zip$")
+            fmts = "clap player"
+        out.append({"title": title, "match": "^%s$" % rx,
+                    "maker": "The Usual Suspects", "status": "free",
+                    "formats": "%s (%s)" % (fmts, device),
+                    "methods": [{"type": "github", "repo": TUS_REPO,
+                                 "archive": zip_rx},
+                                {"type": "page", "url": TUS_SITE}]})
+    # Any other plugin of theirs, found by the vendor in the project.
+    out.append({"title": "The Usual Suspects",
+                "match": r"^The ?Usual ?Suspects$",
+                "vendor": r"^The Usual Suspects$",
+                "maker": "The Usual Suspects", "status": "free",
+                "hidden": True,
+                "methods": [{"type": "github", "repo": TUS_REPO,
+                             "archive": TUS_ZIP},
+                            {"type": "page", "url": TUS_SITE}]})
+    return out
+
+
 for _e in CATALOG:
     _e.setdefault("maker", MAKER.get(_e["title"], _e["title"]))
     _e.setdefault("status", STATUS.get(_e["title"], "free"))
@@ -368,7 +412,7 @@ for _e in CATALOG:
         _e.setdefault("formats", FORMATS[_e["title"]])
     if _e["title"] in UPSTREAM:
         _e.setdefault("upstream", UPSTREAM[_e["title"]])
-CATALOG += _tal_entries() + _swtd_entries()
+CATALOG += _tus_entries() + _tal_entries() + _swtd_entries()
 
 # Free u-he plugins (everything else from u-he is paid).
 UHE_FREE = {"podolski", "tyrelln6", "zebralette", "zebralette3",
@@ -557,7 +601,9 @@ def gh_asset(rel, pattern, want=None):
         return None
     flags = 0
     if want and ("{name}" in pattern or "{fmt}" in pattern):
-        pattern = (pattern.replace("{name}", re.escape(want["name"]))
+        # "Nodal Red 2x" / "JE-8086" also find NodalRed2x / JE8086.
+        name = "-?".join(re.escape(c) for c in norm(want["name"]))
+        pattern = (pattern.replace("{name}", name)
                    .replace("{fmt}", GH_FMT.get(want["format"], "VST3")))
         flags = re.I
     for a in rel.get("assets", []):
@@ -634,7 +680,8 @@ def resolve_entry(entry, want, pm, refresh=False):
                 a = gh_asset(rel, m.get(kind), want)
                 if a:
                     title = entry["title"]
-                    if "{name}" in (m.get(kind) or ""):
+                    if ("{name}" in (m.get(kind) or "")
+                            and norm(name) != norm(title)):
                         title = "%s %s" % (title, name)
                     return {"title": title,
                             "how": kind if kind != "archive" else "copy",
@@ -1169,9 +1216,10 @@ def latest_versions(entries, refresh=False):
                 return "?"
         return tag[1:] if re.match(r"^v\d", tag) else tag
 
+    uniq = sorted(set(repos.values()))  # The Usual Suspects share one
     with concurrent.futures.ThreadPoolExecutor(8) as pool:
-        tags = dict(zip(repos, pool.map(one, repos.values())))
-    return tags
+        tags = dict(zip(uniq, pool.map(one, uniq)))
+    return {t: tags[r] for t, r in repos.items()}
 
 
 def cmd_list(args):

@@ -271,3 +271,30 @@ class VitalZipTest(unittest.TestCase):
                     mock.patch("builtins.input", return_value=""), \
                     contextlib.redirect_stdout(io.StringIO()):
                 self.assertFalse(h.install(plan, False))
+
+
+class UsualSuspectsTest(unittest.TestCase):
+    REL = {"tag_name": "2.2.30", "assets": [
+        {"name": n, "browser_download_url": n} for n in (
+            "TheUsualSuspects-NodalRed2x-VST3-2.2.30-Linux_x86_64.zip",
+            "TheUsualSuspects-OsirusFX-LV2-2.2.30-Linux_x86_64.zip",
+            "TheUsualSuspects-Osirus-LV2-2.2.30-Linux_x86_64.zip",
+            "TheUsualSuspects-88emuPlayer-CLAPHeadless-2.2.30"
+            "-Linux_x86_64.zip")]}
+
+    def test_one_entry_per_device(self):
+        self.assertEqual(entry("OsirusFX")["title"], "Osirus")
+        self.assertEqual(entry("NodalRed2x")["title"], "Nodal Red 2x")
+        self.assertEqual(entry("JE8086")["title"], "JE-8086")
+        self.assertEqual(entry("Triplex-X-330")["title"], "Triplex-X-330")
+
+    def test_zip_by_name(self):
+        with mock.patch.object(h, "gh_release", return_value=self.REL):
+            for name, fmt, want in (
+                    ("Nodal Red 2x", "?", "NodalRed2x-VST3"),
+                    ("Osirus", "lv2", "Osirus-LV2"),
+                    ("OsirusFX", "lv2", "OsirusFX-LV2"),
+                    ("88emu", "?", "88emuPlayer")):
+                p = h.resolve_entry(entry(name),
+                                    {"name": name, "format": fmt}, None)
+                self.assertIn(want, p["url"])
