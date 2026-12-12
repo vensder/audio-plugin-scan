@@ -81,6 +81,11 @@ DEST = {".vst3": "~/.vst3", ".clap": "~/.clap", ".lv2": "~/.lv2",
 # (VST2 / VST3 / CLAP / LV2, the missing format; VST3 for a bare name)
 # for releases with one file per plugin and format.
 
+VITALIUM_HINT = (
+    "no package found; Fedora: sudo dnf copr enable ycollet/audinux,\n"
+    "  then run this again. Elsewhere build DISTRHO-Ports with meson\n"
+    "  (see its README) or use your distro's vitalium package.")
+
 CATALOG = [
     {"title": "Surge XT", "match": r"^Surge XT",
      "methods": [
@@ -158,8 +163,18 @@ CATALOG = [
     {"title": "ZAM Plugins", "match": r"^Zam",
      "methods": [{"type": "pkg", "dnf": "zam-plugins",
                   "apt": "zam-plugins"}]},
+    {"title": "Vitalium", "match": r"^Vitalium",
+     # Open-source Vital fork from DISTRHO-Ports. No Linux binaries on
+     # GitHub (source releases only); packaged by some distros.
+     "methods": [{"type": "pkg", "dnf": "vitalium", "apt": "vitalium"},
+                 {"type": "page",
+                  "url": "https://github.com/DISTRHO/DISTRHO-Ports",
+                  "hint": VITALIUM_HINT}]},
     {"title": "Vital", "match": r"^Vital",
-     "methods": [{"type": "page", "url": "https://vital.audio/"}]},
+     "methods": [{"type": "page", "url": "https://vital.audio/",
+                  "hint": "or the free open-source fork Vitalium "
+                          "(a different plugin name, so projects need it swapped in):\n"
+                          "  plugin-helper find Vitalium --install"}]},
     {"title": "Airwindows", "match": r"^Airwin",
      "methods": [{"type": "page",
                   "url": "https://www.airwindows.com/"}]},
@@ -176,6 +191,7 @@ MAKER = {
     "LSP Plugins": "LSP", "Speedrum Lite": "Apisonic Labs",
     "MT-PowerDrumKit": "MANDA AUDIO", "Calf": "Calf Studio Gear",
     "ZAM Plugins": "ZAMAudio", "Vital": "Vital Audio",
+    "Vitalium": "DISTRHO",
 }
 STATUS = {"Vital": "free tier"}  # everything else above is free
 # Linux formats of the entries above, shown by "list".
@@ -188,12 +204,14 @@ FORMATS = {
     "LSP Plugins": "vst2,vst3,clap,lv2,ladspa", "x42 Plugins": "lv2",
     "Calf": "lv2,ladspa", "ZynAddSubFX": "vst2,lv2,dssi",
     "ZAM Plugins": "vst2,vst3,clap,lv2,ladspa",
+    "Vitalium": "vst3,lv2", "Vital": "vst2,vst3,clap",
 }
 # GitHub repo for the "version" column of entries installed from distro
 # packages (the latest release, or the newest tag without releases).
 UPSTREAM = {
     "ZAM Plugins": "zamaudio/zam-plugins", "x42 Plugins": "x42/x42-plugins",
     "Calf": "calf-studio-gear/calf", "ZynAddSubFX": "zynaddsubfx/zynaddsubfx",
+    "Vitalium": "DISTRHO/DISTRHO-Ports",
 }
 
 # TAL (tal-software.com/products). Linux builds are one zip per plugin
@@ -578,7 +596,8 @@ def resolve_entry(entry, want, pm, refresh=False):
         t = m["type"]
         if t == "page":
             return {"title": entry["title"], "how": "page",
-                    "version": "", "url": m["url"]}
+                    "version": "", "url": m["url"],
+                    "hint": m.get("hint", "")}
         if t == "zip":
             # A plain download link; loose .so files are VST2.
             return {"title": entry["title"], "how": "copy",
@@ -785,6 +804,8 @@ def install(plan, yes, bin_dir=None):
     how = plan["how"]
     if how == "page":
         print("  download it from %s" % plan["url"])
+        if plan.get("hint"):
+            print("  " + plan["hint"])
         return False
     if how in ("dnf", "apt"):
         cmd = ["sudo", how, "install", plan["package"]]

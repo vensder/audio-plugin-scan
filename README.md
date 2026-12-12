@@ -188,6 +188,11 @@ Sources, in the order they are tried for a plugin:
   only if the package exists in your repositories, and after asking.
 - Plugins that need a login or a form (Vital, Speedrum Lite,
   MT-PowerDrumKit, ...): the download page is printed.
+- Vitalium (the open-source Vital fork from DISTRHO-Ports): the distro
+  package "vitalium" with dnf or apt if your repositories have it (Fedora:
+  enable the Audinux copr first, `sudo dnf copr enable ycollet/audinux`).
+  DISTRHO-Ports has no Linux binaries on GitHub, so elsewhere build it
+  from source. "find Vital" points to it too.
 
 For a plugin given by name, the format column shows the formats the vendor
 ships on Linux where the catalog knows them, and the source ends with

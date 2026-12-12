@@ -209,3 +209,28 @@ class RemoveTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class VitaliumTest(unittest.TestCase):
+    def plan(self, name, pm, available):
+        with mock.patch.object(h, "pkg_manager", return_value=pm), \
+                mock.patch.object(h, "pkg_provides", return_value=None), \
+                mock.patch.object(h, "uhe_lookup", return_value=None), \
+                mock.patch.object(h, "pkg_available",
+                                  return_value=available):
+            return h.resolve({"name": name, "format": "?", "key": name})
+
+    def test_package(self):
+        p = self.plan("Vitalium", "dnf", True)
+        self.assertEqual((p["how"], p["package"]), ("dnf", "vitalium"))
+
+    def test_no_package_gives_page_with_hint(self):
+        p = self.plan("VitaliumFX", None, False)
+        self.assertEqual(p["title"], "Vitalium")
+        self.assertEqual(p["how"], "page")
+        self.assertIn("ycollet/audinux", p["hint"])
+
+    def test_vital_points_to_vitalium(self):
+        p = self.plan("Vital", "apt", True)
+        self.assertEqual(p["url"], "https://vital.audio/")
+        self.assertIn("find Vitalium", p["hint"])
