@@ -3,7 +3,7 @@
   "host": "slackware.cool",
   "os": "Slackware 15.0 x86_64 (post 15.0 -current)",
   "user": "vensder",
-  "generated": "2026-12-12T19:23:16+13:00",
+  "generated": "2026-12-12T20:28:56+13:00",
   "search_dirs": [
     {
       "format": "vst2",
@@ -504,6 +504,158 @@
       "links": [
         "/usr/lib64/clap/Xenia.clap"
       ],
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "ZamAutoSat",
+      "file": "ZamAutoSat.clap",
+      "path": "/usr/lib64/clap/ZamAutoSat.clap",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "ZaMaximX2",
+      "file": "ZaMaximX2.clap",
+      "path": "/usr/lib64/clap/ZaMaximX2.clap",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "ZamComp",
+      "file": "ZamComp.clap",
+      "path": "/usr/lib64/clap/ZamComp.clap",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "ZamCompX2",
+      "file": "ZamCompX2.clap",
+      "path": "/usr/lib64/clap/ZamCompX2.clap",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "ZamDelay",
+      "file": "ZamDelay.clap",
+      "path": "/usr/lib64/clap/ZamDelay.clap",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "ZamDynamicEQ",
+      "file": "ZamDynamicEQ.clap",
+      "path": "/usr/lib64/clap/ZamDynamicEQ.clap",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "ZamEcho",
+      "file": "ZamEcho.clap",
+      "path": "/usr/lib64/clap/ZamEcho.clap",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "ZamEQ2",
+      "file": "ZamEQ2.clap",
+      "path": "/usr/lib64/clap/ZamEQ2.clap",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "ZamGate",
+      "file": "ZamGate.clap",
+      "path": "/usr/lib64/clap/ZamGate.clap",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "ZamGateX2",
+      "file": "ZamGateX2.clap",
+      "path": "/usr/lib64/clap/ZamGateX2.clap",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "ZamGEQ31",
+      "file": "ZamGEQ31.clap",
+      "path": "/usr/lib64/clap/ZamGEQ31.clap",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "ZamGrains",
+      "file": "ZamGrains.clap",
+      "path": "/usr/lib64/clap/ZamGrains.clap",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "ZamHeadX2",
+      "file": "ZamHeadX2.clap",
+      "path": "/usr/lib64/clap/ZamHeadX2.clap",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "ZamNoise",
+      "file": "ZamNoise.clap",
+      "path": "/usr/lib64/clap/ZamNoise.clap",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "ZamPhono",
+      "file": "ZamPhono.clap",
+      "path": "/usr/lib64/clap/ZamPhono.clap",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "ZamTube",
+      "file": "ZamTube.clap",
+      "path": "/usr/lib64/clap/ZamTube.clap",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "ZaMultiComp",
+      "file": "ZaMultiComp.clap",
+      "path": "/usr/lib64/clap/ZaMultiComp.clap",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "ZaMultiCompX2",
+      "file": "ZaMultiCompX2.clap",
+      "path": "/usr/lib64/clap/ZaMultiCompX2.clap",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "ZamVerb",
+      "file": "ZamVerb.clap",
+      "path": "/usr/lib64/clap/ZamVerb.clap",
+      "source": "system",
       "reaper": true
     },
     {
@@ -6049,6 +6201,111 @@
       "file": "xfade_1915.so",
       "path": "/usr/lib64/lmms/ladspa/xfade_1915.so",
       "source": "lmms"
+    },
+    {
+      "format": "ladspa",
+      "name": "ZamAutoSat-ladspa",
+      "file": "ZamAutoSat-ladspa.so",
+      "path": "/usr/lib64/ladspa/ZamAutoSat-ladspa.so",
+      "source": "env:LADSPA_PATH"
+    },
+    {
+      "format": "ladspa",
+      "name": "ZaMaximX2-ladspa",
+      "file": "ZaMaximX2-ladspa.so",
+      "path": "/usr/lib64/ladspa/ZaMaximX2-ladspa.so",
+      "source": "env:LADSPA_PATH"
+    },
+    {
+      "format": "ladspa",
+      "name": "ZamComp-ladspa",
+      "file": "ZamComp-ladspa.so",
+      "path": "/usr/lib64/ladspa/ZamComp-ladspa.so",
+      "source": "env:LADSPA_PATH"
+    },
+    {
+      "format": "ladspa",
+      "name": "ZamCompX2-ladspa",
+      "file": "ZamCompX2-ladspa.so",
+      "path": "/usr/lib64/ladspa/ZamCompX2-ladspa.so",
+      "source": "env:LADSPA_PATH"
+    },
+    {
+      "format": "ladspa",
+      "name": "ZamDelay-ladspa",
+      "file": "ZamDelay-ladspa.so",
+      "path": "/usr/lib64/ladspa/ZamDelay-ladspa.so",
+      "source": "env:LADSPA_PATH"
+    },
+    {
+      "format": "ladspa",
+      "name": "ZamDynamicEQ-ladspa",
+      "file": "ZamDynamicEQ-ladspa.so",
+      "path": "/usr/lib64/ladspa/ZamDynamicEQ-ladspa.so",
+      "source": "env:LADSPA_PATH"
+    },
+    {
+      "format": "ladspa",
+      "name": "ZamEcho-ladspa",
+      "file": "ZamEcho-ladspa.so",
+      "path": "/usr/lib64/ladspa/ZamEcho-ladspa.so",
+      "source": "env:LADSPA_PATH"
+    },
+    {
+      "format": "ladspa",
+      "name": "ZamEQ2-ladspa",
+      "file": "ZamEQ2-ladspa.so",
+      "path": "/usr/lib64/ladspa/ZamEQ2-ladspa.so",
+      "source": "env:LADSPA_PATH"
+    },
+    {
+      "format": "ladspa",
+      "name": "ZamGate-ladspa",
+      "file": "ZamGate-ladspa.so",
+      "path": "/usr/lib64/ladspa/ZamGate-ladspa.so",
+      "source": "env:LADSPA_PATH"
+    },
+    {
+      "format": "ladspa",
+      "name": "ZamGateX2-ladspa",
+      "file": "ZamGateX2-ladspa.so",
+      "path": "/usr/lib64/ladspa/ZamGateX2-ladspa.so",
+      "source": "env:LADSPA_PATH"
+    },
+    {
+      "format": "ladspa",
+      "name": "ZamGEQ31-ladspa",
+      "file": "ZamGEQ31-ladspa.so",
+      "path": "/usr/lib64/ladspa/ZamGEQ31-ladspa.so",
+      "source": "env:LADSPA_PATH"
+    },
+    {
+      "format": "ladspa",
+      "name": "ZamGrains-ladspa",
+      "file": "ZamGrains-ladspa.so",
+      "path": "/usr/lib64/ladspa/ZamGrains-ladspa.so",
+      "source": "env:LADSPA_PATH"
+    },
+    {
+      "format": "ladspa",
+      "name": "ZamNoise-ladspa",
+      "file": "ZamNoise-ladspa.so",
+      "path": "/usr/lib64/ladspa/ZamNoise-ladspa.so",
+      "source": "env:LADSPA_PATH"
+    },
+    {
+      "format": "ladspa",
+      "name": "ZamTube-ladspa",
+      "file": "ZamTube-ladspa.so",
+      "path": "/usr/lib64/ladspa/ZamTube-ladspa.so",
+      "source": "env:LADSPA_PATH"
+    },
+    {
+      "format": "ladspa",
+      "name": "ZaMultiCompX2-ladspa",
+      "file": "ZaMultiCompX2-ladspa.so",
+      "path": "/usr/lib64/ladspa/ZaMultiCompX2-ladspa.so",
+      "source": "env:LADSPA_PATH"
     },
     {
       "format": "ladspa",
@@ -13071,6 +13328,196 @@
     },
     {
       "format": "lv2",
+      "name": "ZamAutoSat",
+      "id": "urn:zamaudio:ZamAutoSat",
+      "file": "ZamAutoSat.lv2",
+      "path": "/usr/lib64/lv2/ZamAutoSat.lv2",
+      "version": "7.0",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ZaMaximX2",
+      "id": "urn:zamaudio:ZaMaximX2",
+      "file": "ZaMaximX2.lv2",
+      "path": "/usr/lib64/lv2/ZaMaximX2.lv2",
+      "version": "7.0",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ZamComp",
+      "id": "urn:zamaudio:ZamComp",
+      "file": "ZamComp.lv2",
+      "path": "/usr/lib64/lv2/ZamComp.lv2",
+      "version": "7.0",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ZamCompX2",
+      "id": "urn:zamaudio:ZamCompX2",
+      "file": "ZamCompX2.lv2",
+      "path": "/usr/lib64/lv2/ZamCompX2.lv2",
+      "version": "7.0",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ZamDelay",
+      "id": "urn:zamaudio:ZamDelay",
+      "file": "ZamDelay.lv2",
+      "path": "/usr/lib64/lv2/ZamDelay.lv2",
+      "version": "7.0",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ZamDynamicEQ",
+      "id": "urn:zamaudio:ZamDynamicEQ",
+      "file": "ZamDynamicEQ.lv2",
+      "path": "/usr/lib64/lv2/ZamDynamicEQ.lv2",
+      "version": "7.0",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ZamEcho",
+      "id": "urn:zamaudio:ZamEcho",
+      "file": "ZamEcho.lv2",
+      "path": "/usr/lib64/lv2/ZamEcho.lv2",
+      "version": "7.0",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ZamEQ2",
+      "id": "urn:zamaudio:ZamEQ2",
+      "file": "ZamEQ2.lv2",
+      "path": "/usr/lib64/lv2/ZamEQ2.lv2",
+      "version": "7.0",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ZamGate",
+      "id": "urn:zamaudio:ZamGate",
+      "file": "ZamGate.lv2",
+      "path": "/usr/lib64/lv2/ZamGate.lv2",
+      "version": "7.0",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ZamGateX2",
+      "id": "urn:zamaudio:ZamGateX2",
+      "file": "ZamGateX2.lv2",
+      "path": "/usr/lib64/lv2/ZamGateX2.lv2",
+      "version": "7.0",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ZamGEQ31",
+      "id": "urn:zamaudio:ZamGEQ31",
+      "file": "ZamGEQ31.lv2",
+      "path": "/usr/lib64/lv2/ZamGEQ31.lv2",
+      "version": "7.0",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ZamGrains",
+      "id": "urn:zamaudio:ZamGrains",
+      "file": "ZamGrains.lv2",
+      "path": "/usr/lib64/lv2/ZamGrains.lv2",
+      "version": "7.0",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ZamHeadX2",
+      "id": "urn:zamaudio:ZamHeadX2",
+      "file": "ZamHeadX2.lv2",
+      "path": "/usr/lib64/lv2/ZamHeadX2.lv2",
+      "version": "7.0",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ZamNoise",
+      "id": "urn:zamaudio:ZamNoise",
+      "file": "ZamNoise.lv2",
+      "path": "/usr/lib64/lv2/ZamNoise.lv2",
+      "version": "7.0",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ZamPhono",
+      "id": "urn:zamaudio:ZamPhono",
+      "file": "ZamPhono.lv2",
+      "path": "/usr/lib64/lv2/ZamPhono.lv2",
+      "version": "7.0",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ZamTube",
+      "id": "urn:zamaudio:ZamTube",
+      "file": "ZamTube.lv2",
+      "path": "/usr/lib64/lv2/ZamTube.lv2",
+      "version": "7.0",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ZaMultiComp",
+      "id": "urn:zamaudio:ZaMultiComp",
+      "file": "ZaMultiComp.lv2",
+      "path": "/usr/lib64/lv2/ZaMultiComp.lv2",
+      "version": "7.0",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ZaMultiCompX2",
+      "id": "urn:zamaudio:ZaMultiCompX2",
+      "file": "ZaMultiCompX2.lv2",
+      "path": "/usr/lib64/lv2/ZaMultiCompX2.lv2",
+      "version": "7.0",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ZamVerb",
+      "id": "urn:zamaudio:ZamVerb",
+      "file": "ZamVerb.lv2",
+      "path": "/usr/lib64/lv2/ZamVerb.lv2",
+      "version": "7.0",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
       "name": "ZynAddSubFX",
       "id": "http://zynaddsubfx.sourceforge.net",
       "file": "ZynAddSubFX.lv2",
@@ -14381,6 +14828,158 @@
     },
     {
       "format": "vst2",
+      "name": "ZamAutoSat-vst",
+      "file": "ZamAutoSat-vst.so",
+      "path": "/usr/lib64/vst/ZamAutoSat-vst.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
+      "name": "ZaMaximX2-vst",
+      "file": "ZaMaximX2-vst.so",
+      "path": "/usr/lib64/vst/ZaMaximX2-vst.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
+      "name": "ZamComp-vst",
+      "file": "ZamComp-vst.so",
+      "path": "/usr/lib64/vst/ZamComp-vst.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
+      "name": "ZamCompX2-vst",
+      "file": "ZamCompX2-vst.so",
+      "path": "/usr/lib64/vst/ZamCompX2-vst.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
+      "name": "ZamDelay-vst",
+      "file": "ZamDelay-vst.so",
+      "path": "/usr/lib64/vst/ZamDelay-vst.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
+      "name": "ZamDynamicEQ-vst",
+      "file": "ZamDynamicEQ-vst.so",
+      "path": "/usr/lib64/vst/ZamDynamicEQ-vst.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
+      "name": "ZamEcho-vst",
+      "file": "ZamEcho-vst.so",
+      "path": "/usr/lib64/vst/ZamEcho-vst.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
+      "name": "ZamEQ2-vst",
+      "file": "ZamEQ2-vst.so",
+      "path": "/usr/lib64/vst/ZamEQ2-vst.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
+      "name": "ZamGate-vst",
+      "file": "ZamGate-vst.so",
+      "path": "/usr/lib64/vst/ZamGate-vst.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
+      "name": "ZamGateX2-vst",
+      "file": "ZamGateX2-vst.so",
+      "path": "/usr/lib64/vst/ZamGateX2-vst.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
+      "name": "ZamGEQ31-vst",
+      "file": "ZamGEQ31-vst.so",
+      "path": "/usr/lib64/vst/ZamGEQ31-vst.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
+      "name": "ZamGrains-vst",
+      "file": "ZamGrains-vst.so",
+      "path": "/usr/lib64/vst/ZamGrains-vst.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
+      "name": "ZamHeadX2-vst",
+      "file": "ZamHeadX2-vst.so",
+      "path": "/usr/lib64/vst/ZamHeadX2-vst.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
+      "name": "ZamNoise-vst",
+      "file": "ZamNoise-vst.so",
+      "path": "/usr/lib64/vst/ZamNoise-vst.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
+      "name": "ZamPhono-vst",
+      "file": "ZamPhono-vst.so",
+      "path": "/usr/lib64/vst/ZamPhono-vst.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
+      "name": "ZamTube-vst",
+      "file": "ZamTube-vst.so",
+      "path": "/usr/lib64/vst/ZamTube-vst.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
+      "name": "ZaMultiComp-vst",
+      "file": "ZaMultiComp-vst.so",
+      "path": "/usr/lib64/vst/ZaMultiComp-vst.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
+      "name": "ZaMultiCompX2-vst",
+      "file": "ZaMultiCompX2-vst.so",
+      "path": "/usr/lib64/vst/ZaMultiCompX2-vst.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
+      "name": "ZamVerb-vst",
+      "file": "ZamVerb-vst.so",
+      "path": "/usr/lib64/vst/ZamVerb-vst.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
       "name": "ZynAddSubFX",
       "file": "ZynAddSubFX.so",
       "path": "/home/vensder/.vst/ZynAddSubFX.so",
@@ -15305,6 +15904,158 @@
       "vst_ids": {
         "1909151184": "Xenia"
       }
+    },
+    {
+      "format": "vst3",
+      "name": "ZamAutoSat",
+      "file": "ZamAutoSat.vst3",
+      "path": "/usr/lib64/vst3/ZamAutoSat.vst3",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "ZaMaximX2",
+      "file": "ZaMaximX2.vst3",
+      "path": "/usr/lib64/vst3/ZaMaximX2.vst3",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "ZamComp",
+      "file": "ZamComp.vst3",
+      "path": "/usr/lib64/vst3/ZamComp.vst3",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "ZamCompX2",
+      "file": "ZamCompX2.vst3",
+      "path": "/usr/lib64/vst3/ZamCompX2.vst3",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "ZamDelay",
+      "file": "ZamDelay.vst3",
+      "path": "/usr/lib64/vst3/ZamDelay.vst3",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "ZamDynamicEQ",
+      "file": "ZamDynamicEQ.vst3",
+      "path": "/usr/lib64/vst3/ZamDynamicEQ.vst3",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "ZamEcho",
+      "file": "ZamEcho.vst3",
+      "path": "/usr/lib64/vst3/ZamEcho.vst3",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "ZamEQ2",
+      "file": "ZamEQ2.vst3",
+      "path": "/usr/lib64/vst3/ZamEQ2.vst3",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "ZamGate",
+      "file": "ZamGate.vst3",
+      "path": "/usr/lib64/vst3/ZamGate.vst3",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "ZamGateX2",
+      "file": "ZamGateX2.vst3",
+      "path": "/usr/lib64/vst3/ZamGateX2.vst3",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "ZamGEQ31",
+      "file": "ZamGEQ31.vst3",
+      "path": "/usr/lib64/vst3/ZamGEQ31.vst3",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "ZamGrains",
+      "file": "ZamGrains.vst3",
+      "path": "/usr/lib64/vst3/ZamGrains.vst3",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "ZamHeadX2",
+      "file": "ZamHeadX2.vst3",
+      "path": "/usr/lib64/vst3/ZamHeadX2.vst3",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "ZamNoise",
+      "file": "ZamNoise.vst3",
+      "path": "/usr/lib64/vst3/ZamNoise.vst3",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "ZamPhono",
+      "file": "ZamPhono.vst3",
+      "path": "/usr/lib64/vst3/ZamPhono.vst3",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "ZamTube",
+      "file": "ZamTube.vst3",
+      "path": "/usr/lib64/vst3/ZamTube.vst3",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "ZaMultiComp",
+      "file": "ZaMultiComp.vst3",
+      "path": "/usr/lib64/vst3/ZaMultiComp.vst3",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "ZaMultiCompX2",
+      "file": "ZaMultiCompX2.vst3",
+      "path": "/usr/lib64/vst3/ZaMultiCompX2.vst3",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "ZamVerb",
+      "file": "ZamVerb.vst3",
+      "path": "/usr/lib64/vst3/ZamVerb.vst3",
+      "source": "system",
+      "reaper": true
     },
     {
       "format": "vst3",
