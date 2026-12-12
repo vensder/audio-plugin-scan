@@ -38,7 +38,8 @@ class TalTest(unittest.TestCase):
 
     def test_list_free(self):
         out = io.StringIO()
-        with contextlib.redirect_stdout(out):
+        with mock.patch.object(h, "gh_release", side_effect=OSError), \
+                contextlib.redirect_stdout(out):
             h.main(["list", "TAL", "--free"])
         text = out.getvalue()
         self.assertIn("TAL-Vocoder", text)
@@ -135,10 +136,13 @@ class SwtdTest(unittest.TestCase):
 
     def test_list(self):
         out = io.StringIO()
+        rel = {"tag_name": "v2.5.12"}
         with mock.patch.object(h, "installed_names", return_value={"DURST"}), \
+                mock.patch.object(h, "gh_release", return_value=rel), \
                 contextlib.redirect_stdout(out):
             h.main(["list", "swtd"])
         text = out.getvalue()
+        self.assertRegex(text, r"\nDURST\(i\) +vst3,lv2,clap \(synth\) +2\.5\.12 +free")
         self.assertIn("DURST(i)", text)
         self.assertIn("swtdr34mz-afk/HERZRASEN", text)
         self.assertNotIn("TAL", text)

@@ -25,7 +25,8 @@ plugin name that is installed already, only its program is copied.
   page     no automatic download; the download page is printed
 
 "list VENDOR [--free]" shows one vendor's plugins (e.g. TAL, u-he) with
-formats and price (free / paid / free, deprecated).
+formats, latest version (GitHub release or u-he build) and price
+(free / paid / free, deprecated).
 
 Without --install it only prints what it would do. After installing, the
 plugins are scanned again and the result is shown.
@@ -35,6 +36,7 @@ the GitHub API rate limit. Missing JSFX are left to reapack-helper.
 """
 
 import argparse
+import concurrent.futures
 import io
 import json
 import os
@@ -963,6 +965,28 @@ def installed_names():
     return names
 
 
+def latest_versions(entries, refresh=False):
+    """{title: latest GitHub release tag ('v' dropped)} for entries with a
+    GitHub method; '?' when it cannot be read. Cached like find."""
+    repos = {}
+    for e in entries:
+        for m in e["methods"]:
+            if m["type"] == "github":
+                repos[e["title"]] = m["repo"]
+                break
+
+    def one(repo):
+        try:
+            tag = gh_release(repo, refresh).get("tag_name") or "?"
+        except Exception:
+            return "?"
+        return tag[1:] if re.match(r"^v\d", tag) else tag
+
+    with concurrent.futures.ThreadPoolExecutor(8) as pool:
+        tags = dict(zip(repos, pool.map(one, repos.values())))
+    return tags
+
+
 def cmd_list(args):
     want = norm(args.vendor or "")
     have = installed_names()
@@ -975,34 +999,34 @@ def cmd_list(args):
             hit = norm(title) in have_n
         return title + "(i)" if hit else title
 
+    entries = [e for e in CATALOG if not e.get("hidden") and (
+        not want or norm(e["maker"]).startswith(want)
+        or norm(e["title"]).startswith(want))]
+    vers = latest_versions(entries, args.refresh)
     rows = []
-    for e in CATALOG:
-        if e.get("hidden"):
-            continue
-        if want and not (norm(e["maker"]).startswith(want)
-                         or norm(e["title"]).startswith(want)):
-            continue
+    for e in entries:
         rows.append((mark(e["title"], e["match"]), e["maker"],
-                     e.get("formats", ""), e["status"], entry_source(e)))
+                     e.get("formats", ""), vers.get(e["title"], "-"),
+                     e["status"], entry_source(e)))
     if not want or want in ("uhe", "u", "uh"):
         if want:
             for prod, (ver, url) in sorted(uhe_products(args.refresh)
                                            .items()):
-                rows.append((mark(prod), "u-he", "vst2,vst3,clap",
+                rows.append((mark(prod), "u-he", "vst2,vst3,clap", ver,
                              "free" if prod in UHE_FREE else "paid", url))
         else:
-            rows.insert(0, ("(any)", "u-he", "vst2,vst3,clap",
+            rows.insert(0, ("(any)", "u-he", "vst2,vst3,clap", "-",
                             "free / paid", "every product with a Linux "
                             "build on %s (list u-he)" % UHE_INDEX))
     if args.free:
-        rows = [r for r in rows if r[3].startswith("free")]
+        rows = [r for r in rows if r[4].startswith("free")]
     if not rows:
         print("No plugins for %r in the catalog." % args.vendor)
         return 1
-    head = ("plugin", "vendor", "formats", "price", "source")
+    head = ("plugin", "vendor", "formats", "version", "price", "source")
     if want:
-        rows = [(r[0], r[2], r[3], r[4]) for r in rows]
-        head = ("plugin", "formats", "price", "source")
+        rows = [r[:1] + r[2:] for r in rows]
+        head = head[:1] + head[2:]
     w = [max(len(h), *(len(r[i]) for r in rows))
          for i, h in enumerate(head[:-1])]
     line = "  ".join("%%-%ds" % n for n in w) + "  %s"

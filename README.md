@@ -191,7 +191,8 @@ ships on Linux where the catalog knows them, and the source ends with
 (free), (paid) or (free, deprecated).
 
 `list VENDOR` shows one vendor's plugins (the start of the vendor or
-plugin name is enough: TAL, surge, lsp) with formats, price (free, paid,
+plugin name is enough: TAL, surge, lsp) with formats, the latest version
+(GitHub release tag or u-he build; "-" for other sources), price (free, paid,
 free tier, free, deprecated) and source; --free / -f keeps the free ones.
 A name with (i) is installed on this machine (a live scan).
 `list u-he` reads u-he.com/products; Podolski, TyrellN6, Zebralette,
