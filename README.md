@@ -153,6 +153,7 @@ version where possible.
     bin/plugin-helper list TAL --free             # only the free ones
     bin/plugin-helper list u-he -f                # u-he, from u-he.com
     bin/plugin-helper list swtd                   # swtdr34mz synths and drums
+    bin/plugin-helper remove ZebraCM              # delete it from ~/.vst3, ~/.clap, ...
 
 Sources, in the order they are tried for a plugin:
 - u-he (any product, e.g. TyrellN6, Diva, Hive): the Linux build linked on
@@ -213,6 +214,13 @@ spaces in the name become dashes ("PROBLEM 6" -> ~/bin/PROBLEM-6). For a
 plugin given by name that is installed already, only its program is
 copied (`find SOLARIUM-23A -s`). Put -s after the plugin
 names, or give the DIR, so it does not take a name as DIR.
+
+`remove NAME [...]` deletes the plugin in every format from the plugin
+dirs in your home (~/.vst, ~/.vst3, ~/.clap, ~/.lv2, ...), after listing
+the paths and asking (-y skips the question). A symlink is removed, not
+what it points to. Copies in system dirs are only listed, since they belong
+to a package. u-he's ~/.u-he/<Product> (presets, license) and standalone
+programs in ~/bin are kept.
 
 After --install the machine is scanned again and each plugin is shown as ok
 or -. -y skips the sudo questions. Downloads and release info are cached in

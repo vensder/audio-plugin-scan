@@ -154,5 +154,49 @@ class SwtdTest(unittest.TestCase):
         self.assertNotIn("TAL", text)
 
 
+class RemoveTest(unittest.TestCase):
+    def test_remove(self):
+        tmp = os.path.realpath(tempfile.mkdtemp())
+        home, sysd = os.path.join(tmp, "home"), os.path.join(tmp, "usr")
+        data = os.path.join(home, ".u-he", "ZebraCM")
+        vst3 = os.path.join(home, ".vst3", "u-he")
+        clap = os.path.join(home, ".clap", "u-he")
+        for d in (data, vst3, clap, sysd):
+            os.makedirs(d)
+        with open(os.path.join(data, "ZebraCM.64.so"), "w") as fh:
+            fh.write("x")
+        os.makedirs(os.path.join(vst3, "ZebraCM.vst3", "Contents"))
+        os.symlink(os.path.join(data, "ZebraCM.64.so"),
+                   os.path.join(clap, "ZebraCM.clap"))
+        sys_clap = os.path.join(sysd, "Other.clap")
+        open(sys_clap, "w").close()
+        link = os.path.join(home, ".clap", "Other.clap")
+        os.symlink(sys_clap, link)
+        plugins = [
+            {"format": "vst3", "name": "ZebraCM",
+             "path": os.path.join(vst3, "ZebraCM.vst3")},
+            {"format": "clap", "name": "ZebraCM",
+             "path": os.path.join(clap, "ZebraCM.clap")},
+            {"format": "clap", "name": "Other", "path": link,
+             "links": [sys_clap]},
+            {"format": "clap", "name": "Keep", "path": "/x/Keep.clap"}]
+        host = mock.Mock(data={"plugins": plugins})
+        out = io.StringIO()
+        with mock.patch.dict(os.environ, {"HOME": home}), \
+                mock.patch.object(h, "live_host", return_value=host), \
+                contextlib.redirect_stdout(out):
+            self.assertEqual(h.main(["remove", "zebracm", "other",
+                                     "nope", "-y"]), 0)
+        text = out.getvalue()
+        self.assertFalse(os.path.exists(os.path.join(vst3, "ZebraCM.vst3")))
+        self.assertFalse(os.path.lexists(os.path.join(clap, "ZebraCM.clap")))
+        self.assertFalse(os.path.lexists(link))
+        self.assertTrue(os.path.exists(sys_clap))   # target kept
+        self.assertTrue(os.path.exists(data))
+        self.assertIn("nope: not installed here", text)
+        self.assertIn("system, not removed", text)
+        self.assertIn("kept %s" % data, text)
+
+
 if __name__ == "__main__":
     unittest.main()

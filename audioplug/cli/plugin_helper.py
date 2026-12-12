@@ -4,6 +4,7 @@ Usage:
     plugin-helper find ITEM [...] [--install] [--standalone [DIR]] [--yes]
                        [--refresh]
     plugin-helper list [VENDOR] [--free]
+    plugin-helper remove NAME [...] [--yes]
 
 ITEM is a .RPP / .mmp / .mmpz project, a directory with projects, or a
 plugin name such as "TyrellN6". Projects are checked against this machine
@@ -32,6 +33,11 @@ the whole list), so version changes show up in git diff.
 
 Without --install it only prints what it would do. After installing, the
 plugins are scanned again and the result is shown.
+
+"remove NAME" deletes that plugin in every format (VST2, VST3, CLAP, LV2,
+...) from the plugin dirs in your home, after asking. A symlink is removed,
+not what it points to. Plugins in system dirs are only listed (they belong
+to a package). Standalone programs in ~/bin are left alone.
 
 Downloads are cached in ~/.cache/plugin-helper. Set GITHUB_TOKEN to raise
 the GitHub API rate limit. Missing JSFX are left to reapack-helper.
@@ -947,6 +953,74 @@ def cmd_find(args):
     return 1 if still else 0
 
 
+# --------------------------------------------------------------- remove --
+
+def _rm_key(name):
+    """'ZebraCM.64' (u-he VST2) -> 'zebracm'."""
+    return norm_name(re.sub(r"\.64$", "", name))
+
+
+def remove_targets(names, plugins):
+    """Paths of the plugins called NAME: (home, system), sorted."""
+    want = {_rm_key(n) for n in names}
+    home = os.path.realpath(os.path.expanduser("~")) + os.sep
+    found, mine, other = set(), set(), set()
+    for rec in plugins:
+        ns = [rec.get("name", "")] + list((rec.get("vst_ids") or {}).values())
+        hit = want & {_rm_key(n) for n in ns if n}
+        if not hit:
+            continue
+        found |= hit
+        for path in [rec["path"]] + list(rec.get("links") or []):
+            # The entry itself, not where a symlink points.
+            where = os.path.join(os.path.realpath(os.path.dirname(path)),
+                                 os.path.basename(path))
+            (mine if where.startswith(home) else other).add(path)
+    return sorted(mine), sorted(other), want - found
+
+
+def remove_path(path):
+    if os.path.isdir(path) and not os.path.islink(path):
+        shutil.rmtree(path)
+    else:
+        os.remove(path)
+
+
+def cmd_remove(args):
+    host = live_host("live")
+    mine, other, unknown = remove_targets(args.names, host.data["plugins"])
+    for n in args.names:
+        if _rm_key(n) in unknown:
+            print("%s: not installed here" % n)
+    if not mine and not other:
+        return 1
+    for p in mine:
+        print("  %s%s" % (p, " -> " + os.readlink(p)
+                          if os.path.islink(p) else ""))
+    for p in other:
+        print("  %s  (system, not removed: use your package manager)" % p)
+    if not mine:
+        return 1
+    if not ask("Remove %d file(s) / bundle(s) from your home?" % len(mine),
+               args.yes):
+        return 1
+    for p in mine:
+        try:
+            remove_path(p)
+            print("  removed %s" % p)
+        except OSError as exc:
+            print("  failed: %s: %s" % (p, exc))
+    # Leftovers that are not plugins: u-he keeps the real files, presets
+    # and license in ~/.u-he/<Product>.
+    data = os.path.expanduser("~/.u-he")
+    if os.path.isdir(data):
+        for d in sorted(os.listdir(data)):
+            if _rm_key(d) in {_rm_key(n) for n in args.names}:
+                print("kept %s (u-he data, presets, license); remove it by "
+                      "hand if you want" % os.path.join(data, d))
+    return 0
+
+
 def entry_source(e):
     ms = e["methods"]
     if any(m["type"] == "zip" for m in ms):  # the page is only a fallback
@@ -1091,6 +1165,14 @@ def main(argv=None):
     sp.add_argument("--refresh", action="store_true",
                     help="reload the u-he products page (cache: 1 day)")
     sp.set_defaults(func=cmd_list)
+
+    sp = sub.add_parser("remove", help="remove an installed plugin (every "
+                                       "format) from your home plugin dirs")
+    sp.add_argument("names", nargs="+", metavar="NAME",
+                    help="plugin name, e.g. ZebraCM or DURST")
+    sp.add_argument("-y", "--yes", action="store_true",
+                    help="do not ask before removing")
+    sp.set_defaults(func=cmd_remove)
 
     args = ap.parse_args(argv)
     if platform.system() != "Linux":
