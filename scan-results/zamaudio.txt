@@ -1,3 +1,3 @@
-plugin       formats  version  price  source
-------------------------------------------------------------------------------
-ZAM Plugins  ?        -        free   dnf:zam-plugins apt:zam-plugins
+plugin       formats                    version  price  source
+------------------------------------------------------------------------------------------------
+ZAM Plugins  vst2,vst3,clap,lv2,ladspa  4.5      free   dnf:zam-plugins apt:zam-plugins

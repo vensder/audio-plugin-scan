@@ -178,6 +178,23 @@ MAKER = {
     "ZAM Plugins": "ZAMAudio", "Vital": "Vital Audio",
 }
 STATUS = {"Vital": "free tier"}  # everything else above is free
+# Linux formats of the entries above, shown by "list".
+FORMATS = {
+    "Surge XT": "vst3,clap,lv2", "Cardinal": "vst2,vst3,clap,lv2",
+    "Dragonfly Reverb": "vst3,clap,lv2",
+    "DPF-Plugins": "vst2,vst3,clap,lv2,ladspa,dssi",
+    "Wolf Shaper": "vst2,vst3,clap,lv2", "JS80P": "vst2,vst3",
+    "The Usual Suspects": "vst2,vst3,clap,lv2",
+    "LSP Plugins": "vst2,vst3,clap,lv2,ladspa", "x42 Plugins": "lv2",
+    "Calf": "lv2,ladspa", "ZynAddSubFX": "vst2,lv2,dssi",
+    "ZAM Plugins": "vst2,vst3,clap,lv2,ladspa",
+}
+# GitHub repo for the "version" column of entries installed from distro
+# packages (the latest release, or the newest tag without releases).
+UPSTREAM = {
+    "ZAM Plugins": "zamaudio/zam-plugins", "x42 Plugins": "x42/x42-plugins",
+    "Calf": "calf-studio-gear/calf", "ZynAddSubFX": "zynaddsubfx/zynaddsubfx",
+}
 
 # TAL (tal-software.com/products). Linux builds are one zip per plugin
 # (VST2 .so, .vst3, .clap), copied to the home
@@ -319,6 +336,10 @@ def _swtd_entries():
 for _e in CATALOG:
     _e.setdefault("maker", MAKER.get(_e["title"], _e["title"]))
     _e.setdefault("status", STATUS.get(_e["title"], "free"))
+    if _e["title"] in FORMATS:
+        _e.setdefault("formats", FORMATS[_e["title"]])
+    if _e["title"] in UPSTREAM:
+        _e.setdefault("upstream", UPSTREAM[_e["title"]])
 CATALOG += _tal_entries() + _swtd_entries()
 
 # Free u-he plugins (everything else from u-he is paid).
@@ -1061,12 +1082,24 @@ def latest_versions(entries, refresh=False):
             if m["type"] == "github":
                 repos[e["title"]] = m["repo"]
                 break
+        else:
+            if e.get("upstream"):
+                repos[e["title"]] = e["upstream"]
 
     def one(repo):
         try:
             tag = gh_release(repo, refresh).get("tag_name") or "?"
         except Exception:
-            return "?"
+            # No releases, only tags (e.g. zam-plugins).
+            try:
+                url = ("https://api.github.com/repos/%s/tags?per_page=1"
+                       % repo)
+                tags = json.loads(fetch_cached(
+                    url, "gh-" + repo.replace("/", "-") + "-tags.json",
+                    refresh))
+                tag = tags[0]["name"] if tags else "?"
+            except Exception:
+                return "?"
         return tag[1:] if re.match(r"^v\d", tag) else tag
 
     with concurrent.futures.ThreadPoolExecutor(8) as pool:
