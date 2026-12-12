@@ -3,7 +3,7 @@
   "host": "slackware.cool",
   "os": "Slackware 15.0 x86_64 (post 15.0 -current)",
   "user": "vensder",
-  "generated": "2026-12-12T21:18:02+13:00",
+  "generated": "2026-12-12T23:32:26+13:00",
   "search_dirs": [
     {
       "format": "vst2",
@@ -493,6 +493,14 @@
       "links": [
         "/usr/lib64/clap/Vavra.clap"
       ],
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "Vital",
+      "file": "Vital.clap",
+      "path": "/home/vensder/.clap/Vital.clap",
+      "source": "home",
       "reaper": true
     },
     {
@@ -7763,6 +7771,16 @@
     },
     {
       "format": "lv2",
+      "name": "DAMPF",
+      "id": "https://github.com/swtdr34mz-afk/DAMPF",
+      "file": "DAMPF.lv2",
+      "path": "/home/vensder/.lv2/DAMPF.lv2",
+      "version": "5.3",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
       "name": "DC Offset Remover",
       "id": "http://plugin.org.uk/swh-plugins/dcRemove",
       "file": "dc_remove-swh.lv2",
@@ -12951,6 +12969,16 @@
     },
     {
       "format": "lv2",
+      "name": "T000R!",
+      "id": "https://github.com/swtdr34mz-afk/T000R",
+      "file": "T000R.lv2",
+      "path": "/home/vensder/.lv2/T000R.lv2",
+      "version": "6.3",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
       "name": "Tape Delay Simulation",
       "id": "http://plugin.org.uk/swh-plugins/tapeDelay",
       "file": "tape_delay-swh.lv2",
@@ -14979,6 +15007,14 @@
     },
     {
       "format": "vst2",
+      "name": "Vital",
+      "file": "Vital.so",
+      "path": "/home/vensder/.vst/Vital.so",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
       "name": "Xenia",
       "file": "Xenia.so",
       "path": "/home/vensder/.vst/Xenia.so",
@@ -15451,6 +15487,15 @@
       "vst_ids": {
         "1835691872": "Cycle Shifter"
       }
+    },
+    {
+      "format": "vst3",
+      "name": "DAMPF",
+      "file": "DAMPF.vst3",
+      "path": "/home/vensder/.vst3/DAMPF.vst3",
+      "version": "0.5.3",
+      "source": "home",
+      "reaper": true
     },
     {
       "format": "vst3",
@@ -16081,6 +16126,15 @@
     },
     {
       "format": "vst3",
+      "name": "T000R!",
+      "file": "T000R.vst3",
+      "path": "/home/vensder/.vst3/T000R.vst3",
+      "version": "0.6.3",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
       "name": "TAL-Bitcrusher",
       "file": "TAL-Bitcrusher.vst3",
       "path": "/home/vensder/.vst3/TAL-Bitcrusher.vst3",
@@ -16186,6 +16240,14 @@
       "vst_ids": {
         "641004226": "Vavra"
       }
+    },
+    {
+      "format": "vst3",
+      "name": "Vital",
+      "file": "Vital.vst3",
+      "path": "/home/vensder/.vst3/Vital.vst3",
+      "source": "home",
+      "reaper": true
     },
     {
       "format": "vst3",
