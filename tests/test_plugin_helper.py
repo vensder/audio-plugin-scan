@@ -137,11 +137,17 @@ class SwtdTest(unittest.TestCase):
     def test_list(self):
         out = io.StringIO()
         rel = {"tag_name": "v2.5.12"}
+        tmp = tempfile.mkdtemp()
         with mock.patch.object(h, "installed_names", return_value={"DURST"}), \
                 mock.patch.object(h, "gh_release", return_value=rel), \
+                mock.patch.object(h.common, "RESULTS_DIR", tmp), \
                 contextlib.redirect_stdout(out):
             h.main(["list", "swtd"])
         text = out.getvalue()
+        with open(os.path.join(tmp, "swtdr34mz.txt")) as fh:
+            saved = fh.read()
+        self.assertRegex(saved, r"\nDURST +vst3,lv2,clap \(synth\) +2\.5\.12 +free")
+        self.assertNotIn("(i)", saved)
         self.assertRegex(text, r"\nDURST\(i\) +vst3,lv2,clap \(synth\) +2\.5\.12 +free")
         self.assertIn("DURST(i)", text)
         self.assertIn("swtdr34mz-afk/HERZRASEN", text)

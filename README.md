@@ -195,6 +195,9 @@ plugin name is enough: TAL, surge, lsp) with formats, the latest version
 (GitHub release tag or u-he build; "-" for other sources), price (free, paid,
 free tier, free, deprecated) and source; --free / -f keeps the free ones.
 A name with (i) is installed on this machine (a live scan).
+Without --free the table is also saved to scan-results/VENDOR.txt
+(swtdr34mz.txt, tal.txt, u-he.txt; catalog.txt for plain `list`), without
+the (i) marks, so `git diff scan-results` shows new versions and plugins.
 `list u-he` reads u-he.com/products; Podolski, TyrellN6, Zebralette,
 Protoverb and Triple Cheese are marked free.
 

@@ -26,7 +26,9 @@ plugin name that is installed already, only its program is copied.
 
 "list VENDOR [--free]" shows one vendor's plugins (e.g. TAL, u-he) with
 formats, latest version (GitHub release or u-he build) and price
-(free / paid / free, deprecated).
+(free / paid / free, deprecated). Without --free the table is also saved,
+without the installed marks, to scan-results/VENDOR.txt (catalog.txt for
+the whole list), so version changes show up in git diff.
 
 Without --install it only prints what it would do. After installing, the
 plugins are scanned again and the result is shown.
@@ -1023,19 +1025,38 @@ def cmd_list(args):
     if not rows:
         print("No plugins for %r in the catalog." % args.vendor)
         return 1
+    makers = {r[1] for r in rows}
     head = ("plugin", "vendor", "formats", "version", "price", "source")
     if want:
         rows = [r[:1] + r[2:] for r in rows]
         head = head[:1] + head[2:]
+    print(list_table(head, rows), end="")
+    print("(i) = installed on this machine")
+    if not args.free:
+        # Without the (i) marks, so a diff only shows catalog / version
+        # changes, not which machine it ran on.
+        if not want:
+            name = "catalog"
+        elif len(makers) == 1:
+            name = makers.pop()
+        else:
+            name = args.vendor
+        name = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+        path = os.path.join(common.RESULTS_DIR, name + ".txt")
+        plain = [(re.sub(r"\(i\)$", "", r[0]),) + r[1:] for r in rows]
+        os.makedirs(common.RESULTS_DIR, exist_ok=True)
+        write_atomic(path, list_table(head, plain).encode())
+        print("Saved %s" % os.path.relpath(path))
+    return 0
+
+
+def list_table(head, rows):
     w = [max(len(h), *(len(r[i]) for r in rows))
          for i, h in enumerate(head[:-1])]
     line = "  ".join("%%-%ds" % n for n in w) + "  %s"
-    print(line % head)
-    print("-" * (sum(w) + 2 * len(w) + 40))
-    for r in rows:
-        print(line % tuple(c or "?" for c in r))
-    print("(i) = installed on this machine")
-    return 0
+    out = [line % head, "-" * (sum(w) + 2 * len(w) + 40)]
+    out += [(line % tuple(c or "?" for c in r)).rstrip() for r in rows]
+    return "\n".join(out) + "\n"
 
 
 def main(argv=None):
