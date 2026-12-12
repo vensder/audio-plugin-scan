@@ -1,0 +1,25 @@
+plugin            formats         version  price             source
+-----------------------------------------------------------------------------------------------------
+TAL-Filter-2      vst2,vst3,clap  -        free              https://tal-software.com/downloads/plugins/TAL-Filter-2_64_linux.zip
+TAL-Reverb-4      vst2,vst3,clap  -        free              https://tal-software.com/downloads/plugins/TAL-Reverb-4_64_linux.zip
+TAL-Chorus-LX     vst2,vst3,clap  -        free              https://tal-software.com/downloads/plugins/TAL-Chorus-LX_64_linux.zip
+TAL-NoiseMaker    vst2,vst3,clap  -        free              https://tal-software.com/downloads/plugins/TAL-NoiseMaker_64_linux.zip
+TAL-Vocoder       vst2,vst3,clap  -        free              https://tal-software.com/downloads/plugins/TAL-Vocoder-2_64_linux.zip
+TAL-Bitcrusher    vst2,vst3,clap  -        free              https://tal-software.com/downloads/plugins/TAL-Bitcrusher_64_linux.zip
+TAL-J-8X          vst2,vst3,clap  -        paid              https://tal-software.com/downloads/plugins/TAL-J8X_64_linux.zip
+TAL-Pha           vst2,vst3,clap  -        paid              https://tal-software.com/downloads/plugins/TAL-Pha_64_linux.zip
+TAL-J-8           vst2,vst3,clap  -        paid              https://tal-software.com/downloads/plugins/TAL-J-8_64_linux.zip
+TAL-U-NO-LX       vst2,vst3,clap  -        paid              https://tal-software.com/downloads/plugins/TAL-U-NO-LX-V2_64_linux.zip
+TAL-BassLine-101  vst2,vst3,clap  -        paid              https://tal-software.com/downloads/plugins/TAL-BassLine-101_64_linux.zip
+TAL-Drum          vst2,vst3,clap  -        paid              https://tal-software.com/downloads/plugins/TAL-Drum_64_linux.zip
+TAL-Sampler       vst2,vst3,clap  -        paid              https://tal-software.com/downloads/plugins/TAL-Sampler_64_linux.zip
+TAL-Mod           vst2,vst3,clap  -        paid              https://tal-software.com/downloads/plugins/TAL-Mod_64_linux.zip
+TAL-EQ            vst2,vst3,clap  -        paid              https://tal-software.com/downloads/plugins/TAL-EQ_64_linux.zip
+TAL-G-Verb        vst2,vst3,clap  -        paid              https://tal-software.com/downloads/plugins/TAL-G-Verb_64_linux.zip
+TAL-Dub-X         vst2,vst3,clap  -        paid              https://tal-software.com/downloads/plugins/TAL-Dub-X_64_linux.zip
+TAL-DAC           vst2,vst3,clap  -        paid              https://tal-software.com/downloads/plugins/TAL-DAC_64_linux.zip
+TAL-Elek7ro       no Linux build  -        free, deprecated  https://tal-software.com/products/tal-elek7ro
+TAL-BassLine      no Linux build  -        free, deprecated  https://tal-software.com/products/tal-bassline
+TAL-Dub           no Linux build  -        free, deprecated  https://tal-software.com/products/tal-dub
+TAL-Effects       no Linux build  -        free, deprecated  https://tal-software.com/products/tal-effects
+TAL-U-NO-62       no Linux build  -        free, deprecated  https://tal-software.com/products/tal-u-no-62
