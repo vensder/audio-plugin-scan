@@ -3,7 +3,7 @@
   "host": "slackware.cool",
   "os": "Slackware 15.0 x86_64 (post 15.0 -current)",
   "user": "vensder",
-  "generated": "2026-12-12T23:39:23+13:00",
+  "generated": "2026-12-13T11:19:59+13:00",
   "search_dirs": [
     {
       "format": "vst2",
@@ -15024,7 +15024,10 @@
       "file": "Vital.so",
       "path": "/home/vensder/.vst/Vital.so",
       "source": "home",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "1449751649": "Vital"
+      }
     },
     {
       "format": "vst2",
@@ -15035,7 +15038,10 @@
       "links": [
         "/usr/lib64/vst/vitalium.so"
       ],
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "1449751649": "Vitalium"
+      }
     },
     {
       "format": "vst2",
@@ -15519,7 +15525,10 @@
       "path": "/home/vensder/.vst3/DAMPF.vst3",
       "version": "0.5.3",
       "source": "home",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "1775440454": "DAMPF"
+      }
     },
     {
       "format": "vst3",
@@ -16155,7 +16164,10 @@
       "path": "/home/vensder/.vst3/T000R.vst3",
       "version": "0.6.3",
       "source": "home",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "1318690393": "T000R!"
+      }
     },
     {
       "format": "vst3",
@@ -16271,7 +16283,10 @@
       "file": "Vital.vst3",
       "path": "/home/vensder/.vst3/Vital.vst3",
       "source": "home",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "1854596000": "Vital"
+      }
     },
     {
       "format": "vst3",
@@ -16282,7 +16297,10 @@
       "links": [
         "/usr/lib64/vst3/vitalium.vst3"
       ],
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "2049845136": "Vitalium"
+      }
     },
     {
       "format": "vst3",

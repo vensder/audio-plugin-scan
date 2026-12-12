@@ -1,0 +1,3 @@
+plugin              formats             version  price  source
+------------------------------------------------------------------------------------------------
+The Usual Suspects  vst2,vst3,clap,lv2  2.2.30   free   dsp56300/gearmulator
