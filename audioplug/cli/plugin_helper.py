@@ -23,7 +23,10 @@ looked up in a small built-in catalog of install sources:
 archive (e.g. the swtdr34mz synths) to ~/bin, or to the DIR given. For a
 plugin name that is installed already, only its program is copied.
   pkg      a distro package, installed with dnf or apt (sudo, asked first)
-  page     no automatic download; the download page is printed
+  page     no automatic download; the download page is printed. For
+           Vital (needs a free account) --install then asks for the
+           downloaded zip (newest ~/Downloads/Vital*.zip is offered) and
+           copies it like an archive; -s also copies its app to ~/bin
 
 "list VENDOR [--free]" shows one vendor's plugins (e.g. TAL, u-he) with
 formats, latest version (GitHub release or u-he build) and price
@@ -45,6 +48,7 @@ the GitHub API rate limit. Missing JSFX are left to reapack-helper.
 
 import argparse
 import concurrent.futures
+import glob
 import io
 import json
 import os
@@ -171,9 +175,15 @@ CATALOG = [
                   "url": "https://github.com/DISTRHO/DISTRHO-Ports",
                   "hint": VITALIUM_HINT}]},
     {"title": "Vital", "match": r"^Vital",
-     "methods": [{"type": "page", "url": "https://vital.audio/",
-                  "hint": "or the free open-source fork Vitalium "
-                          "(a different plugin name, so projects need it swapped in):\n"
+     # Needs a (free) account, so no direct download: --install asks for
+     # the zip you downloaded (VitalInstaller.zip: bin/Vital, lib/vst,
+     # lib/vst3, lib/clap) and copies it like any archive.
+     "methods": [{"type": "page", "url": "https://account.vital.audio/",
+                  "local": "Vital*.zip",
+                  "hint": "log in (the free tier needs an account) and "
+                          "download \"Linux (zip)\".\n"
+                          "  Or the free open-source fork Vitalium (a "
+                          "different plugin name):\n"
                           "  plugin-helper find Vitalium --install"}]},
     {"title": "Airwindows", "match": r"^Airwin",
      "methods": [{"type": "page",
@@ -597,7 +607,7 @@ def resolve_entry(entry, want, pm, refresh=False):
         if t == "page":
             return {"title": entry["title"], "how": "page",
                     "version": "", "url": m["url"],
-                    "hint": m.get("hint", "")}
+                    "hint": m.get("hint", ""), "local": m.get("local")}
         if t == "zip":
             # A plain download link; loose .so files are VST2.
             return {"title": entry["title"], "how": "copy",
@@ -795,6 +805,30 @@ def copy_apps(top, bin_dir):
     return n > 0
 
 
+def ask_local(pattern, yes=False):
+    """Ask for the path of an archive the user downloaded by hand.
+
+    The newest file matching pattern in ~/Downloads is offered (taken
+    as is with --yes). Returns the path, or None to skip.
+    """
+    found = glob.glob(os.path.join(os.path.expanduser("~/Downloads"),
+                                   pattern))
+    default = max(found, key=os.path.getmtime) if found else ""
+    if yes and default:
+        print("  using %s" % default)
+        return default
+    try:
+        ans = input("  path to the downloaded file%s (Enter to skip): "
+                    % (" [%s]" % default if default else "")).strip()
+    except EOFError:
+        return None
+    path = os.path.expanduser(ans.strip("'\"")) if ans else default
+    if path and not os.path.isfile(path):
+        print("  %s: no such file" % path)
+        return None
+    return path or None
+
+
 def run(cmd, cwd=None):
     print("  $ " + " ".join(cmd))
     return subprocess.run(cmd, cwd=cwd).returncode == 0
@@ -806,7 +840,17 @@ def install(plan, yes, bin_dir=None):
         print("  download it from %s" % plan["url"])
         if plan.get("hint"):
             print("  " + plan["hint"])
-        return False
+        f = plan.get("local") and ask_local(plan["local"], yes)
+        if not f:
+            return False
+        work = cache_path(os.path.basename(f) + ".d")
+        safe_extract(f, work)
+        if plan.get("apps_only"):
+            return copy_apps(work, bin_dir) if bin_dir else False
+        ok = copy_bundles(work)
+        if bin_dir:
+            copy_apps(work, bin_dir)
+        return ok
     if how in ("dnf", "apt"):
         cmd = ["sudo", how, "install", plan["package"]]
         if not ask("  run: %s ?" % " ".join(cmd), yes):
@@ -932,7 +976,7 @@ def cmd_find(args):
         if w.get("installed"):
             # Plugin is here already: only its standalone program, which
             # only archives have.
-            if not plan or plan["how"] != "copy":
+            if not plan or not (plan["how"] == "copy" or plan.get("local")):
                 continue
             plan["apps_only"] = True
         if plan and plan["how"] != "-" and not any(
@@ -962,6 +1006,8 @@ def cmd_find(args):
                 src += "  (has %s)" % p["path"]
         elif p["how"] == "page":
             src = "manual: %s" % p["url"]
+            if p.get("local"):
+                src += ", then --install asks for the zip"
         else:
             src = "%s %s [%s] %s" % (p["title"], p["version"], p["how"],
                                      p["url"])
@@ -981,7 +1027,7 @@ def cmd_find(args):
               % installed)
 
     if not args.install:
-        if any(p["how"] != "page" for p in plans):
+        if any(p["how"] != "page" or p.get("local") for p in plans):
             print("Use --install to install them.")
         return 1
 

@@ -188,6 +188,11 @@ Sources, in the order they are tried for a plugin:
   only if the package exists in your repositories, and after asking.
 - Plugins that need a login or a form (Vital, Speedrum Lite,
   MT-PowerDrumKit, ...): the download page is printed.
+- Vital: log in at https://account.vital.audio/ (free account) and
+  download "Linux (zip)". `find Vital --install` then asks for that zip
+  (offering the newest ~/Downloads/Vital*.zip) and copies Vital.so,
+  Vital.vst3 and Vital.clap to ~/.vst, ~/.vst3 and ~/.clap; add -s to
+  copy the Vital app to ~/bin too.
 - Vitalium (the open-source Vital fork from DISTRHO-Ports): the distro
   package "vitalium" with dnf or apt if your repositories have it (Fedora:
   enable the Audinux copr first, `sudo dnf copr enable ycollet/audinux`).

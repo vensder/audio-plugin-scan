@@ -232,5 +232,42 @@ class VitaliumTest(unittest.TestCase):
 
     def test_vital_points_to_vitalium(self):
         p = self.plan("Vital", "apt", True)
-        self.assertEqual(p["url"], "https://vital.audio/")
+        self.assertEqual(p["url"], "https://account.vital.audio/")
         self.assertIn("find Vitalium", p["hint"])
+
+
+class VitalZipTest(unittest.TestCase):
+    def test_install_from_downloaded_zip(self):
+        with tempfile.TemporaryDirectory() as home:
+            zpath = os.path.join(home, "Downloads", "VitalInstaller.zip")
+            os.makedirs(os.path.dirname(zpath))
+            import zipfile
+            with zipfile.ZipFile(zpath, "w") as z:
+                for name, data in (
+                        ("VitalInstaller/bin/Vital", b"\x7fELFapp"),
+                        ("VitalInstaller/lib/vst/Vital.so", b"\x7fELF2"),
+                        ("VitalInstaller/lib/vst3/Vital.vst3/Contents/"
+                         "x86_64-linux/Vital.so", b"\x7fELF3"),
+                        ("VitalInstaller/lib/clap/Vital.clap", b"\x7fELFc")):
+                    info = zipfile.ZipInfo(name)
+                    info.external_attr = 0o755 << 16
+                    z.writestr(info, data)
+            plan = h.resolve_entry(entry("Vital"), {"name": "Vital"}, None)
+            with mock.patch.dict(os.environ, {"HOME": home,
+                                              "XDG_CACHE_HOME": home}), \
+                    mock.patch.object(h, "cache_path", lambda n:
+                                      os.path.join(home, "cache", n)), \
+                    mock.patch("builtins.input", return_value=""), \
+                    contextlib.redirect_stdout(io.StringIO()):
+                self.assertTrue(h.install(plan, False, "~/bin"))
+            for rel in (".vst/Vital.so", ".clap/Vital.clap", "bin/Vital",
+                        ".vst3/Vital.vst3/Contents/x86_64-linux/Vital.so"):
+                self.assertTrue(os.path.isfile(os.path.join(home, rel)), rel)
+
+    def test_skip_without_zip(self):
+        with tempfile.TemporaryDirectory() as home:
+            plan = h.resolve_entry(entry("Vital"), {"name": "Vital"}, None)
+            with mock.patch.dict(os.environ, {"HOME": home}), \
+                    mock.patch("builtins.input", return_value=""), \
+                    contextlib.redirect_stdout(io.StringIO()):
+                self.assertFalse(h.install(plan, False))
