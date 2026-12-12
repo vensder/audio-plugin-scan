@@ -3,7 +3,7 @@
   "host": "slackware.cool",
   "os": "Slackware 15.0 x86_64 (post 15.0 -current)",
   "user": "vensder",
-  "generated": "2026-12-13T11:19:59+13:00",
+  "generated": "2026-12-13T12:44:50+13:00",
   "search_dirs": [
     {
       "format": "vst2",
@@ -164,6 +164,14 @@
     },
     {
       "format": "clap",
+      "name": "CandyVerb",
+      "file": "CandyVerb.clap",
+      "path": "/usr/lib64/clap/CandyVerb.clap",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "clap",
       "name": "CycleShifter",
       "file": "CycleShifter.clap",
       "path": "/home/vensder/.clap/CycleShifter.clap",
@@ -182,6 +190,14 @@
       "links": [
         "/usr/lib64/clap/Dexed.clap"
       ],
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "DigiSpace",
+      "file": "DigiSpace.clap",
+      "path": "/usr/lib64/clap/DigiSpace.clap",
+      "source": "system",
       "reaper": true
     },
     {
@@ -225,6 +241,14 @@
       "links": [
         "/usr/lib64/clap/glBars.clap"
       ],
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "Jade",
+      "file": "Jade.clap",
+      "path": "/usr/lib64/clap/Jade.clap",
+      "source": "system",
       "reaper": true
     },
     {
@@ -335,6 +359,14 @@
       "links": [
         "/usr/lib64/clap/NodalRed2x.clap"
       ],
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "OL-3S",
+      "file": "OL-3S.clap",
+      "path": "/usr/lib64/clap/OL-3S.clap",
+      "source": "system",
       "reaper": true
     },
     {
@@ -463,6 +495,30 @@
       "file": "TAL-Reverb-4.clap",
       "path": "/home/vensder/.clap/TAL-Reverb-4.clap",
       "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "Triplex-D-330",
+      "file": "Triplex-D-330.clap",
+      "path": "/usr/lib64/clap/Triplex-D-330.clap",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "Triplex-R-330",
+      "file": "Triplex-R-330.clap",
+      "path": "/usr/lib64/clap/Triplex-R-330.clap",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "Triplex-X-330",
+      "file": "Triplex-X-330.clap",
+      "path": "/usr/lib64/clap/Triplex-X-330.clap",
+      "source": "system",
       "reaper": true
     },
     {
@@ -7472,6 +7528,16 @@
     },
     {
       "format": "lv2",
+      "name": "CandyVerb",
+      "id": "http://theusualsuspects.lv2/CandyVerb",
+      "file": "CandyVerb.lv2",
+      "path": "/usr/lib64/lv2/CandyVerb.lv2",
+      "version": "2.30",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
       "name": "Carla-Patchbay",
       "id": "http://kxstudio.sf.net/carla/plugins/carlapatchbay",
       "file": "carla.lv2",
@@ -7838,6 +7904,16 @@
       "links": [
         "/home/vensder/.lv2/Dexed.lv2"
       ],
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "DigiSpace",
+      "id": "http://theusualsuspects.lv2/DigiSpace",
+      "file": "DigiSpace.lv2",
+      "path": "/usr/lib64/lv2/DigiSpace.lv2",
+      "version": "2.30",
+      "source": "env:LV2_PATH",
       "reaper": true
     },
     {
@@ -8507,11 +8583,21 @@
     },
     {
       "format": "lv2",
+      "name": "Jade",
+      "id": "http://theusualsuspects.lv2/Jade",
+      "file": "Jade.lv2",
+      "path": "/usr/lib64/lv2/Jade.lv2",
+      "version": "2.30",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
       "name": "JE8086",
       "id": "http://theusualsuspects.lv2/JE8086",
       "file": "JE8086.lv2",
       "path": "/usr/lib64/lv2/JE8086.lv2",
-      "version": "2.27",
+      "version": "2.30",
       "source": "env:LV2_PATH",
       "links": [
         "/home/vensder/.lv2/JE8086.lv2"
@@ -12112,7 +12198,7 @@
       "id": "http://theusualsuspects.lv2/NodalRed2x",
       "file": "NodalRed2x.lv2",
       "path": "/usr/lib64/lv2/NodalRed2x.lv2",
-      "version": "2.27",
+      "version": "2.30",
       "source": "env:LV2_PATH",
       "links": [
         "/home/vensder/.lv2/NodalRed2x.lv2"
@@ -12167,6 +12253,16 @@
       "links": [
         "/home/vensder/.lv2/offset-swh.lv2"
       ],
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "OL-3S",
+      "id": "http://theusualsuspects.lv2/OL-3S",
+      "file": "OL-3S.lv2",
+      "path": "/usr/lib64/lv2/OL-3S.lv2",
+      "version": "2.30",
+      "source": "env:LV2_PATH",
       "reaper": true
     },
     {
@@ -12226,7 +12322,7 @@
       "id": "http://theusualsuspects.lv2/Osirus",
       "file": "Osirus.lv2",
       "path": "/usr/lib64/lv2/Osirus.lv2",
-      "version": "2.27",
+      "version": "2.30",
       "source": "env:LV2_PATH",
       "links": [
         "/home/vensder/.lv2/Osirus.lv2"
@@ -12239,7 +12335,7 @@
       "id": "http://theusualsuspects.lv2/OsTIrus",
       "file": "OsTIrus.lv2",
       "path": "/usr/lib64/lv2/OsTIrus.lv2",
-      "version": "2.27",
+      "version": "2.30",
       "source": "env:LV2_PATH",
       "links": [
         "/home/vensder/.lv2/OsTIrus.lv2"
@@ -13028,6 +13124,36 @@
     },
     {
       "format": "lv2",
+      "name": "Triplex-D-330",
+      "id": "http://theusualsuspects.lv2/Triplex-D-330",
+      "file": "Triplex-D-330.lv2",
+      "path": "/usr/lib64/lv2/Triplex-D-330.lv2",
+      "version": "2.30",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "Triplex-R-330",
+      "id": "http://theusualsuspects.lv2/Triplex-R-330",
+      "file": "Triplex-R-330.lv2",
+      "path": "/usr/lib64/lv2/Triplex-R-330.lv2",
+      "version": "2.30",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "Triplex-X-330",
+      "id": "http://theusualsuspects.lv2/Triplex-X-330",
+      "file": "Triplex-X-330.lv2",
+      "path": "/usr/lib64/lv2/Triplex-X-330.lv2",
+      "version": "2.30",
+      "source": "env:LV2_PATH",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
       "name": "True-Peak and RMS Meter (Mono)",
       "id": "http://gareus.org/oss/lv2/meters#TPnRMSmono",
       "file": "meters.lv2",
@@ -13121,7 +13247,7 @@
       "id": "http://theusualsuspects.lv2/Vavra",
       "file": "Vavra.lv2",
       "path": "/usr/lib64/lv2/Vavra.lv2",
-      "version": "2.27",
+      "version": "2.30",
       "source": "env:LV2_PATH",
       "links": [
         "/home/vensder/.lv2/Vavra.lv2"
@@ -13430,7 +13556,7 @@
       "id": "http://theusualsuspects.lv2/Xenia",
       "file": "Xenia.lv2",
       "path": "/usr/lib64/lv2/Xenia.lv2",
-      "version": "2.27",
+      "version": "2.30",
       "source": "env:LV2_PATH",
       "links": [
         "/home/vensder/.lv2/Xenia.lv2"
@@ -13910,6 +14036,14 @@
     },
     {
       "format": "vst2",
+      "name": "CandyVerb",
+      "file": "CandyVerb.so",
+      "path": "/usr/lib64/vst/CandyVerb.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
       "name": "carla-bridge-lv2",
       "file": "carla-bridge-lv2.so",
       "path": "/home/vensder/.vst/carla.vst/carla-bridge-lv2.so",
@@ -14044,6 +14178,14 @@
     },
     {
       "format": "vst2",
+      "name": "DigiSpace",
+      "file": "DigiSpace.so",
+      "path": "/usr/lib64/vst/DigiSpace.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
       "name": "elastique3",
       "file": "elastique3.so",
       "path": "/home/vensder/opt/REAPER/Plugins/elastique3.so",
@@ -14063,6 +14205,14 @@
       "vst_ids": {
         "1147628610": "glBars"
       }
+    },
+    {
+      "format": "vst2",
+      "name": "Jade",
+      "file": "Jade.so",
+      "path": "/usr/lib64/vst/Jade.so",
+      "source": "system",
+      "reaper": true
     },
     {
       "format": "vst2",
@@ -14529,6 +14679,14 @@
       "vst_ids": {
         "1416508024": "NodalRed2x"
       }
+    },
+    {
+      "format": "vst2",
+      "name": "OL-3S",
+      "file": "OL-3S.so",
+      "path": "/usr/lib64/vst/OL-3S.so",
+      "source": "system",
+      "reaper": true
     },
     {
       "format": "vst2",
@@ -15003,6 +15161,30 @@
       "vst_ids": {
         "1397831756": "SQ8L"
       }
+    },
+    {
+      "format": "vst2",
+      "name": "Triplex-D-330",
+      "file": "Triplex-D-330.so",
+      "path": "/usr/lib64/vst/Triplex-D-330.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
+      "name": "Triplex-R-330",
+      "file": "Triplex-R-330.so",
+      "path": "/usr/lib64/vst/Triplex-R-330.so",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst2",
+      "name": "Triplex-X-330",
+      "file": "Triplex-X-330.so",
+      "path": "/usr/lib64/vst/Triplex-X-330.so",
+      "source": "system",
+      "reaper": true
     },
     {
       "format": "vst2",
@@ -15494,6 +15676,15 @@
     },
     {
       "format": "vst3",
+      "name": "CandyVerb",
+      "file": "CandyVerb.vst3",
+      "path": "/usr/lib64/vst3/CandyVerb.vst3",
+      "version": "2.2.30",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
       "name": "CRUISE",
       "file": "CRUISE.vst3",
       "path": "/home/vensder/.vst3/CRUISE.vst3",
@@ -15544,6 +15735,15 @@
       "vst_ids": {
         "475117838": "Dexed"
       }
+    },
+    {
+      "format": "vst3",
+      "name": "DigiSpace",
+      "file": "DigiSpace.vst3",
+      "path": "/usr/lib64/vst3/DigiSpace.vst3",
+      "version": "2.2.30",
+      "source": "system",
+      "reaper": true
     },
     {
       "format": "vst3",
@@ -15633,10 +15833,19 @@
     },
     {
       "format": "vst3",
+      "name": "Jade",
+      "file": "Jade.vst3",
+      "path": "/usr/lib64/vst3/Jade.vst3",
+      "version": "2.2.30",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
       "name": "JE8086",
       "file": "JE8086.vst3",
       "path": "/home/vensder/.vst3/JE8086.vst3",
-      "version": "2.2.27",
+      "version": "2.2.30",
       "source": "home",
       "links": [
         "/usr/lib64/vst3/JE8086.vst3"
@@ -15983,7 +16192,7 @@
       "name": "NodalRed2x",
       "file": "NodalRed2x.vst3",
       "path": "/home/vensder/.vst3/NodalRed2x.vst3",
-      "version": "2.2.27",
+      "version": "2.2.30",
       "source": "home",
       "links": [
         "/usr/lib64/vst3/NodalRed2x.vst3"
@@ -15992,6 +16201,15 @@
       "vst_ids": {
         "1026867873": "NodalRed2x"
       }
+    },
+    {
+      "format": "vst3",
+      "name": "OL-3S",
+      "file": "OL-3S.vst3",
+      "path": "/usr/lib64/vst3/OL-3S.vst3",
+      "version": "2.2.30",
+      "source": "system",
+      "reaper": true
     },
     {
       "format": "vst3",
@@ -16013,7 +16231,7 @@
       "name": "Osirus",
       "file": "Osirus.vst3",
       "path": "/home/vensder/.vst3/Osirus.vst3",
-      "version": "2.2.27",
+      "version": "2.2.30",
       "source": "home",
       "links": [
         "/usr/lib64/vst3/Osirus.vst3"
@@ -16028,7 +16246,7 @@
       "name": "OsTIrus",
       "file": "OsTIrus.vst3",
       "path": "/home/vensder/.vst3/OsTIrus.vst3",
-      "version": "2.2.27",
+      "version": "2.2.30",
       "source": "home",
       "links": [
         "/usr/lib64/vst3/OsTIrus.vst3"
@@ -16238,6 +16456,33 @@
     },
     {
       "format": "vst3",
+      "name": "Triplex-D-330",
+      "file": "Triplex-D-330.vst3",
+      "path": "/usr/lib64/vst3/Triplex-D-330.vst3",
+      "version": "2.2.30",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "Triplex-R-330",
+      "file": "Triplex-R-330.vst3",
+      "path": "/usr/lib64/vst3/Triplex-R-330.vst3",
+      "version": "2.2.30",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "Triplex-X-330",
+      "file": "Triplex-X-330.vst3",
+      "path": "/usr/lib64/vst3/Triplex-X-330.vst3",
+      "version": "2.2.30",
+      "source": "system",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
       "name": "TyrellN6",
       "file": "TyrellN6.vst3",
       "path": "/home/vensder/.vst3/u-he/TyrellN6.vst3",
@@ -16267,7 +16512,7 @@
       "name": "Vavra",
       "file": "Vavra.vst3",
       "path": "/home/vensder/.vst3/Vavra.vst3",
-      "version": "2.2.27",
+      "version": "2.2.30",
       "source": "home",
       "links": [
         "/usr/lib64/vst3/Vavra.vst3"
@@ -16307,7 +16552,7 @@
       "name": "Xenia",
       "file": "Xenia.vst3",
       "path": "/home/vensder/.vst3/Xenia.vst3",
-      "version": "2.2.27",
+      "version": "2.2.30",
       "source": "home",
       "links": [
         "/usr/lib64/vst3/Xenia.vst3"
