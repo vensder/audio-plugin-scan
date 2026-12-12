@@ -3,7 +3,7 @@
   "host": "slackware.cool",
   "os": "Slackware 15.0 x86_64 (post 15.0 -current)",
   "user": "vensder",
-  "generated": "2026-12-12T20:28:56+13:00",
+  "generated": "2026-12-12T20:32:34+13:00",
   "search_dirs": [
     {
       "format": "vst2",
@@ -510,152 +510,209 @@
       "format": "clap",
       "name": "ZamAutoSat",
       "file": "ZamAutoSat.clap",
-      "path": "/usr/lib64/clap/ZamAutoSat.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/ZamAutoSat.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/ZamAutoSat.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "ZaMaximX2",
       "file": "ZaMaximX2.clap",
-      "path": "/usr/lib64/clap/ZaMaximX2.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/ZaMaximX2.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/ZaMaximX2.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "ZamComp",
       "file": "ZamComp.clap",
-      "path": "/usr/lib64/clap/ZamComp.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/ZamComp.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/ZamComp.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "ZamCompX2",
       "file": "ZamCompX2.clap",
-      "path": "/usr/lib64/clap/ZamCompX2.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/ZamCompX2.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/ZamCompX2.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "ZamDelay",
       "file": "ZamDelay.clap",
-      "path": "/usr/lib64/clap/ZamDelay.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/ZamDelay.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/ZamDelay.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "ZamDynamicEQ",
       "file": "ZamDynamicEQ.clap",
-      "path": "/usr/lib64/clap/ZamDynamicEQ.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/ZamDynamicEQ.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/ZamDynamicEQ.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "ZamEcho",
       "file": "ZamEcho.clap",
-      "path": "/usr/lib64/clap/ZamEcho.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/ZamEcho.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/ZamEcho.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "ZamEQ2",
       "file": "ZamEQ2.clap",
-      "path": "/usr/lib64/clap/ZamEQ2.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/ZamEQ2.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/ZamEQ2.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "ZamGate",
       "file": "ZamGate.clap",
-      "path": "/usr/lib64/clap/ZamGate.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/ZamGate.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/ZamGate.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "ZamGateX2",
       "file": "ZamGateX2.clap",
-      "path": "/usr/lib64/clap/ZamGateX2.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/ZamGateX2.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/ZamGateX2.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "ZamGEQ31",
       "file": "ZamGEQ31.clap",
-      "path": "/usr/lib64/clap/ZamGEQ31.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/ZamGEQ31.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/ZamGEQ31.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "ZamGrains",
       "file": "ZamGrains.clap",
-      "path": "/usr/lib64/clap/ZamGrains.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/ZamGrains.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/ZamGrains.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "ZamHeadX2",
       "file": "ZamHeadX2.clap",
-      "path": "/usr/lib64/clap/ZamHeadX2.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/ZamHeadX2.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/ZamHeadX2.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "ZamNoise",
       "file": "ZamNoise.clap",
-      "path": "/usr/lib64/clap/ZamNoise.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/ZamNoise.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/ZamNoise.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "ZamPhono",
       "file": "ZamPhono.clap",
-      "path": "/usr/lib64/clap/ZamPhono.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/ZamPhono.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/ZamPhono.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "ZamTube",
       "file": "ZamTube.clap",
-      "path": "/usr/lib64/clap/ZamTube.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/ZamTube.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/ZamTube.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "ZaMultiComp",
       "file": "ZaMultiComp.clap",
-      "path": "/usr/lib64/clap/ZaMultiComp.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/ZaMultiComp.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/ZaMultiComp.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "ZaMultiCompX2",
       "file": "ZaMultiCompX2.clap",
-      "path": "/usr/lib64/clap/ZaMultiCompX2.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/ZaMultiCompX2.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/ZaMultiCompX2.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "ZamVerb",
       "file": "ZamVerb.clap",
-      "path": "/usr/lib64/clap/ZamVerb.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/ZamVerb.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/ZamVerb.clap"
+      ],
       "reaper": true
     },
     {
@@ -4461,7 +4518,10 @@
       "name": "calf",
       "file": "calf.so",
       "path": "/usr/lib64/ladspa/calf.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/calf.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -6207,105 +6267,150 @@
       "name": "ZamAutoSat-ladspa",
       "file": "ZamAutoSat-ladspa.so",
       "path": "/usr/lib64/ladspa/ZamAutoSat-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/ZamAutoSat-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "ZaMaximX2-ladspa",
       "file": "ZaMaximX2-ladspa.so",
       "path": "/usr/lib64/ladspa/ZaMaximX2-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/ZaMaximX2-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "ZamComp-ladspa",
       "file": "ZamComp-ladspa.so",
       "path": "/usr/lib64/ladspa/ZamComp-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/ZamComp-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "ZamCompX2-ladspa",
       "file": "ZamCompX2-ladspa.so",
       "path": "/usr/lib64/ladspa/ZamCompX2-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/ZamCompX2-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "ZamDelay-ladspa",
       "file": "ZamDelay-ladspa.so",
       "path": "/usr/lib64/ladspa/ZamDelay-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/ZamDelay-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "ZamDynamicEQ-ladspa",
       "file": "ZamDynamicEQ-ladspa.so",
       "path": "/usr/lib64/ladspa/ZamDynamicEQ-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/ZamDynamicEQ-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "ZamEcho-ladspa",
       "file": "ZamEcho-ladspa.so",
       "path": "/usr/lib64/ladspa/ZamEcho-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/ZamEcho-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "ZamEQ2-ladspa",
       "file": "ZamEQ2-ladspa.so",
       "path": "/usr/lib64/ladspa/ZamEQ2-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/ZamEQ2-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "ZamGate-ladspa",
       "file": "ZamGate-ladspa.so",
       "path": "/usr/lib64/ladspa/ZamGate-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/ZamGate-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "ZamGateX2-ladspa",
       "file": "ZamGateX2-ladspa.so",
       "path": "/usr/lib64/ladspa/ZamGateX2-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/ZamGateX2-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "ZamGEQ31-ladspa",
       "file": "ZamGEQ31-ladspa.so",
       "path": "/usr/lib64/ladspa/ZamGEQ31-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/ZamGEQ31-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "ZamGrains-ladspa",
       "file": "ZamGrains-ladspa.so",
       "path": "/usr/lib64/ladspa/ZamGrains-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/ZamGrains-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "ZamNoise-ladspa",
       "file": "ZamNoise-ladspa.so",
       "path": "/usr/lib64/ladspa/ZamNoise-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/ZamNoise-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "ZamTube-ladspa",
       "file": "ZamTube-ladspa.so",
       "path": "/usr/lib64/ladspa/ZamTube-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/ZamTube-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
       "name": "ZaMultiCompX2-ladspa",
       "file": "ZaMultiCompX2-ladspa.so",
       "path": "/usr/lib64/ladspa/ZaMultiCompX2-ladspa.so",
-      "source": "env:LADSPA_PATH"
+      "source": "env:LADSPA_PATH",
+      "links": [
+        "/home/vensder/.ladspa/ZaMultiCompX2-ladspa.so"
+      ]
     },
     {
       "format": "ladspa",
@@ -7865,6 +7970,9 @@
       "path": "/usr/lib64/lv2/drumkv1.lv2",
       "version": "0.2",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/drumkv1.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13334,6 +13442,9 @@
       "path": "/usr/lib64/lv2/ZamAutoSat.lv2",
       "version": "7.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ZamAutoSat.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13344,6 +13455,9 @@
       "path": "/usr/lib64/lv2/ZaMaximX2.lv2",
       "version": "7.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ZaMaximX2.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13354,6 +13468,9 @@
       "path": "/usr/lib64/lv2/ZamComp.lv2",
       "version": "7.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ZamComp.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13364,6 +13481,9 @@
       "path": "/usr/lib64/lv2/ZamCompX2.lv2",
       "version": "7.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ZamCompX2.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13374,6 +13494,9 @@
       "path": "/usr/lib64/lv2/ZamDelay.lv2",
       "version": "7.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ZamDelay.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13384,6 +13507,9 @@
       "path": "/usr/lib64/lv2/ZamDynamicEQ.lv2",
       "version": "7.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ZamDynamicEQ.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13394,6 +13520,9 @@
       "path": "/usr/lib64/lv2/ZamEcho.lv2",
       "version": "7.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ZamEcho.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13404,6 +13533,9 @@
       "path": "/usr/lib64/lv2/ZamEQ2.lv2",
       "version": "7.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ZamEQ2.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13414,6 +13546,9 @@
       "path": "/usr/lib64/lv2/ZamGate.lv2",
       "version": "7.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ZamGate.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13424,6 +13559,9 @@
       "path": "/usr/lib64/lv2/ZamGateX2.lv2",
       "version": "7.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ZamGateX2.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13434,6 +13572,9 @@
       "path": "/usr/lib64/lv2/ZamGEQ31.lv2",
       "version": "7.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ZamGEQ31.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13444,6 +13585,9 @@
       "path": "/usr/lib64/lv2/ZamGrains.lv2",
       "version": "7.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ZamGrains.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13454,6 +13598,9 @@
       "path": "/usr/lib64/lv2/ZamHeadX2.lv2",
       "version": "7.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ZamHeadX2.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13464,6 +13611,9 @@
       "path": "/usr/lib64/lv2/ZamNoise.lv2",
       "version": "7.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ZamNoise.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13474,6 +13624,9 @@
       "path": "/usr/lib64/lv2/ZamPhono.lv2",
       "version": "7.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ZamPhono.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13484,6 +13637,9 @@
       "path": "/usr/lib64/lv2/ZamTube.lv2",
       "version": "7.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ZamTube.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13494,6 +13650,9 @@
       "path": "/usr/lib64/lv2/ZaMultiComp.lv2",
       "version": "7.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ZaMultiComp.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13504,6 +13663,9 @@
       "path": "/usr/lib64/lv2/ZaMultiCompX2.lv2",
       "version": "7.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ZaMultiCompX2.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13514,6 +13676,9 @@
       "path": "/usr/lib64/lv2/ZamVerb.lv2",
       "version": "7.0",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/ZamVerb.lv2"
+      ],
       "reaper": true
     },
     {
@@ -14830,152 +14995,209 @@
       "format": "vst2",
       "name": "ZamAutoSat-vst",
       "file": "ZamAutoSat-vst.so",
-      "path": "/usr/lib64/vst/ZamAutoSat-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/ZamAutoSat-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/ZamAutoSat-vst.so"
+      ],
       "reaper": true
     },
     {
       "format": "vst2",
       "name": "ZaMaximX2-vst",
       "file": "ZaMaximX2-vst.so",
-      "path": "/usr/lib64/vst/ZaMaximX2-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/ZaMaximX2-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/ZaMaximX2-vst.so"
+      ],
       "reaper": true
     },
     {
       "format": "vst2",
       "name": "ZamComp-vst",
       "file": "ZamComp-vst.so",
-      "path": "/usr/lib64/vst/ZamComp-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/ZamComp-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/ZamComp-vst.so"
+      ],
       "reaper": true
     },
     {
       "format": "vst2",
       "name": "ZamCompX2-vst",
       "file": "ZamCompX2-vst.so",
-      "path": "/usr/lib64/vst/ZamCompX2-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/ZamCompX2-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/ZamCompX2-vst.so"
+      ],
       "reaper": true
     },
     {
       "format": "vst2",
       "name": "ZamDelay-vst",
       "file": "ZamDelay-vst.so",
-      "path": "/usr/lib64/vst/ZamDelay-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/ZamDelay-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/ZamDelay-vst.so"
+      ],
       "reaper": true
     },
     {
       "format": "vst2",
       "name": "ZamDynamicEQ-vst",
       "file": "ZamDynamicEQ-vst.so",
-      "path": "/usr/lib64/vst/ZamDynamicEQ-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/ZamDynamicEQ-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/ZamDynamicEQ-vst.so"
+      ],
       "reaper": true
     },
     {
       "format": "vst2",
       "name": "ZamEcho-vst",
       "file": "ZamEcho-vst.so",
-      "path": "/usr/lib64/vst/ZamEcho-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/ZamEcho-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/ZamEcho-vst.so"
+      ],
       "reaper": true
     },
     {
       "format": "vst2",
       "name": "ZamEQ2-vst",
       "file": "ZamEQ2-vst.so",
-      "path": "/usr/lib64/vst/ZamEQ2-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/ZamEQ2-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/ZamEQ2-vst.so"
+      ],
       "reaper": true
     },
     {
       "format": "vst2",
       "name": "ZamGate-vst",
       "file": "ZamGate-vst.so",
-      "path": "/usr/lib64/vst/ZamGate-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/ZamGate-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/ZamGate-vst.so"
+      ],
       "reaper": true
     },
     {
       "format": "vst2",
       "name": "ZamGateX2-vst",
       "file": "ZamGateX2-vst.so",
-      "path": "/usr/lib64/vst/ZamGateX2-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/ZamGateX2-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/ZamGateX2-vst.so"
+      ],
       "reaper": true
     },
     {
       "format": "vst2",
       "name": "ZamGEQ31-vst",
       "file": "ZamGEQ31-vst.so",
-      "path": "/usr/lib64/vst/ZamGEQ31-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/ZamGEQ31-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/ZamGEQ31-vst.so"
+      ],
       "reaper": true
     },
     {
       "format": "vst2",
       "name": "ZamGrains-vst",
       "file": "ZamGrains-vst.so",
-      "path": "/usr/lib64/vst/ZamGrains-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/ZamGrains-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/ZamGrains-vst.so"
+      ],
       "reaper": true
     },
     {
       "format": "vst2",
       "name": "ZamHeadX2-vst",
       "file": "ZamHeadX2-vst.so",
-      "path": "/usr/lib64/vst/ZamHeadX2-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/ZamHeadX2-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/ZamHeadX2-vst.so"
+      ],
       "reaper": true
     },
     {
       "format": "vst2",
       "name": "ZamNoise-vst",
       "file": "ZamNoise-vst.so",
-      "path": "/usr/lib64/vst/ZamNoise-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/ZamNoise-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/ZamNoise-vst.so"
+      ],
       "reaper": true
     },
     {
       "format": "vst2",
       "name": "ZamPhono-vst",
       "file": "ZamPhono-vst.so",
-      "path": "/usr/lib64/vst/ZamPhono-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/ZamPhono-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/ZamPhono-vst.so"
+      ],
       "reaper": true
     },
     {
       "format": "vst2",
       "name": "ZamTube-vst",
       "file": "ZamTube-vst.so",
-      "path": "/usr/lib64/vst/ZamTube-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/ZamTube-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/ZamTube-vst.so"
+      ],
       "reaper": true
     },
     {
       "format": "vst2",
       "name": "ZaMultiComp-vst",
       "file": "ZaMultiComp-vst.so",
-      "path": "/usr/lib64/vst/ZaMultiComp-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/ZaMultiComp-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/ZaMultiComp-vst.so"
+      ],
       "reaper": true
     },
     {
       "format": "vst2",
       "name": "ZaMultiCompX2-vst",
       "file": "ZaMultiCompX2-vst.so",
-      "path": "/usr/lib64/vst/ZaMultiCompX2-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/ZaMultiCompX2-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/ZaMultiCompX2-vst.so"
+      ],
       "reaper": true
     },
     {
       "format": "vst2",
       "name": "ZamVerb-vst",
       "file": "ZamVerb-vst.so",
-      "path": "/usr/lib64/vst/ZamVerb-vst.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/ZamVerb-vst.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/ZamVerb-vst.so"
+      ],
       "reaper": true
     },
     {
@@ -15909,152 +16131,209 @@
       "format": "vst3",
       "name": "ZamAutoSat",
       "file": "ZamAutoSat.vst3",
-      "path": "/usr/lib64/vst3/ZamAutoSat.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/ZamAutoSat.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/ZamAutoSat.vst3"
+      ],
       "reaper": true
     },
     {
       "format": "vst3",
       "name": "ZaMaximX2",
       "file": "ZaMaximX2.vst3",
-      "path": "/usr/lib64/vst3/ZaMaximX2.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/ZaMaximX2.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/ZaMaximX2.vst3"
+      ],
       "reaper": true
     },
     {
       "format": "vst3",
       "name": "ZamComp",
       "file": "ZamComp.vst3",
-      "path": "/usr/lib64/vst3/ZamComp.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/ZamComp.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/ZamComp.vst3"
+      ],
       "reaper": true
     },
     {
       "format": "vst3",
       "name": "ZamCompX2",
       "file": "ZamCompX2.vst3",
-      "path": "/usr/lib64/vst3/ZamCompX2.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/ZamCompX2.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/ZamCompX2.vst3"
+      ],
       "reaper": true
     },
     {
       "format": "vst3",
       "name": "ZamDelay",
       "file": "ZamDelay.vst3",
-      "path": "/usr/lib64/vst3/ZamDelay.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/ZamDelay.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/ZamDelay.vst3"
+      ],
       "reaper": true
     },
     {
       "format": "vst3",
       "name": "ZamDynamicEQ",
       "file": "ZamDynamicEQ.vst3",
-      "path": "/usr/lib64/vst3/ZamDynamicEQ.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/ZamDynamicEQ.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/ZamDynamicEQ.vst3"
+      ],
       "reaper": true
     },
     {
       "format": "vst3",
       "name": "ZamEcho",
       "file": "ZamEcho.vst3",
-      "path": "/usr/lib64/vst3/ZamEcho.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/ZamEcho.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/ZamEcho.vst3"
+      ],
       "reaper": true
     },
     {
       "format": "vst3",
       "name": "ZamEQ2",
       "file": "ZamEQ2.vst3",
-      "path": "/usr/lib64/vst3/ZamEQ2.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/ZamEQ2.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/ZamEQ2.vst3"
+      ],
       "reaper": true
     },
     {
       "format": "vst3",
       "name": "ZamGate",
       "file": "ZamGate.vst3",
-      "path": "/usr/lib64/vst3/ZamGate.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/ZamGate.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/ZamGate.vst3"
+      ],
       "reaper": true
     },
     {
       "format": "vst3",
       "name": "ZamGateX2",
       "file": "ZamGateX2.vst3",
-      "path": "/usr/lib64/vst3/ZamGateX2.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/ZamGateX2.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/ZamGateX2.vst3"
+      ],
       "reaper": true
     },
     {
       "format": "vst3",
       "name": "ZamGEQ31",
       "file": "ZamGEQ31.vst3",
-      "path": "/usr/lib64/vst3/ZamGEQ31.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/ZamGEQ31.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/ZamGEQ31.vst3"
+      ],
       "reaper": true
     },
     {
       "format": "vst3",
       "name": "ZamGrains",
       "file": "ZamGrains.vst3",
-      "path": "/usr/lib64/vst3/ZamGrains.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/ZamGrains.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/ZamGrains.vst3"
+      ],
       "reaper": true
     },
     {
       "format": "vst3",
       "name": "ZamHeadX2",
       "file": "ZamHeadX2.vst3",
-      "path": "/usr/lib64/vst3/ZamHeadX2.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/ZamHeadX2.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/ZamHeadX2.vst3"
+      ],
       "reaper": true
     },
     {
       "format": "vst3",
       "name": "ZamNoise",
       "file": "ZamNoise.vst3",
-      "path": "/usr/lib64/vst3/ZamNoise.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/ZamNoise.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/ZamNoise.vst3"
+      ],
       "reaper": true
     },
     {
       "format": "vst3",
       "name": "ZamPhono",
       "file": "ZamPhono.vst3",
-      "path": "/usr/lib64/vst3/ZamPhono.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/ZamPhono.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/ZamPhono.vst3"
+      ],
       "reaper": true
     },
     {
       "format": "vst3",
       "name": "ZamTube",
       "file": "ZamTube.vst3",
-      "path": "/usr/lib64/vst3/ZamTube.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/ZamTube.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/ZamTube.vst3"
+      ],
       "reaper": true
     },
     {
       "format": "vst3",
       "name": "ZaMultiComp",
       "file": "ZaMultiComp.vst3",
-      "path": "/usr/lib64/vst3/ZaMultiComp.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/ZaMultiComp.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/ZaMultiComp.vst3"
+      ],
       "reaper": true
     },
     {
       "format": "vst3",
       "name": "ZaMultiCompX2",
       "file": "ZaMultiCompX2.vst3",
-      "path": "/usr/lib64/vst3/ZaMultiCompX2.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/ZaMultiCompX2.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/ZaMultiCompX2.vst3"
+      ],
       "reaper": true
     },
     {
       "format": "vst3",
       "name": "ZamVerb",
       "file": "ZamVerb.vst3",
-      "path": "/usr/lib64/vst3/ZamVerb.vst3",
-      "source": "system",
+      "path": "/home/vensder/.vst3/ZamVerb.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/ZamVerb.vst3"
+      ],
       "reaper": true
     },
     {
