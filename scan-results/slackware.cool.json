@@ -3,7 +3,7 @@
   "host": "slackware.cool",
   "os": "Slackware 15.0 x86_64 (post 15.0 -current)",
   "user": "vensder",
-  "generated": "2026-12-12T23:32:26+13:00",
+  "generated": "2026-12-12T23:39:23+13:00",
   "search_dirs": [
     {
       "format": "vst2",
@@ -13130,6 +13130,19 @@
     },
     {
       "format": "lv2",
+      "name": "Vitalium",
+      "id": "urn:distrho:vitalium",
+      "file": "vitalium.lv2",
+      "path": "/usr/lib64/lv2/vitalium.lv2",
+      "version": "2.6",
+      "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/vitalium.lv2"
+      ],
+      "reaper": true
+    },
+    {
+      "format": "lv2",
       "name": "VU Meter (Mono)",
       "id": "http://gareus.org/oss/lv2/meters#VUmono",
       "file": "meters.lv2",
@@ -15015,6 +15028,17 @@
     },
     {
       "format": "vst2",
+      "name": "vitalium",
+      "file": "vitalium.so",
+      "path": "/home/vensder/.vst/vitalium.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/vitalium.so"
+      ],
+      "reaper": true
+    },
+    {
+      "format": "vst2",
       "name": "Xenia",
       "file": "Xenia.so",
       "path": "/home/vensder/.vst/Xenia.so",
@@ -16247,6 +16271,17 @@
       "file": "Vital.vst3",
       "path": "/home/vensder/.vst3/Vital.vst3",
       "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "vitalium",
+      "file": "vitalium.vst3",
+      "path": "/home/vensder/.vst3/vitalium.vst3",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/vitalium.vst3"
+      ],
       "reaper": true
     },
     {
