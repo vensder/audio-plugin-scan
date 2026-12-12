@@ -1,0 +1,3 @@
+plugin            formats  version  price  source
+-----------------------------------------------------------------------------------
+Dragonfly Reverb  ?        3.2.10   free   dnf:dragonfly-reverb apt:dragonfly-reverb, michaelwillis/dragonfly-reverb

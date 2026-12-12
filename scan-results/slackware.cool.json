@@ -3,7 +3,7 @@
   "host": "slackware.cool",
   "os": "Slackware 15.0 x86_64 (post 15.0 -current)",
   "user": "vensder",
-  "generated": "2026-12-12T18:58:33+13:00",
+  "generated": "2026-12-12T19:23:16+13:00",
   "search_dirs": [
     {
       "format": "vst2",
@@ -182,6 +182,38 @@
       "links": [
         "/usr/lib64/clap/Dexed.clap"
       ],
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "DragonflyEarlyReflections",
+      "file": "DragonflyEarlyReflections.clap",
+      "path": "/home/vensder/.clap/DragonflyEarlyReflections.clap",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "DragonflyHallReverb",
+      "file": "DragonflyHallReverb.clap",
+      "path": "/home/vensder/.clap/DragonflyHallReverb.clap",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "DragonflyPlateReverb",
+      "file": "DragonflyPlateReverb.clap",
+      "path": "/home/vensder/.clap/DragonflyPlateReverb.clap",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "clap",
+      "name": "DragonflyRoomReverb",
+      "file": "DragonflyRoomReverb.clap",
+      "path": "/home/vensder/.clap/DragonflyRoomReverb.clap",
+      "source": "home",
       "reaper": true
     },
     {
@@ -7530,6 +7562,46 @@
     },
     {
       "format": "lv2",
+      "name": "Dragonfly Early Reflections",
+      "id": "urn:dragonfly:early",
+      "file": "DragonflyEarlyReflections.lv2",
+      "path": "/home/vensder/.lv2/DragonflyEarlyReflections.lv2",
+      "version": "4.10",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "Dragonfly Hall Reverb",
+      "id": "https://github.com/michaelwillis/dragonfly-reverb",
+      "file": "DragonflyHallReverb.lv2",
+      "path": "/home/vensder/.lv2/DragonflyHallReverb.lv2",
+      "version": "4.10",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "Dragonfly Plate Reverb",
+      "id": "urn:dragonfly:plate",
+      "file": "DragonflyPlateReverb.lv2",
+      "path": "/home/vensder/.lv2/DragonflyPlateReverb.lv2",
+      "version": "4.10",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "Dragonfly Room Reverb",
+      "id": "urn:dragonfly:room",
+      "file": "DragonflyRoomReverb.lv2",
+      "path": "/home/vensder/.lv2/DragonflyRoomReverb.lv2",
+      "version": "4.10",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
       "name": "drumkv1",
       "id": "http://drumkv1.sourceforge.net/lv2",
       "file": "drumkv1.lv2",
@@ -14516,6 +14588,38 @@
     },
     {
       "format": "vst3",
+      "name": "DragonflyEarlyReflections",
+      "file": "DragonflyEarlyReflections.vst3",
+      "path": "/home/vensder/.vst3/DragonflyEarlyReflections.vst3",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "DragonflyHallReverb",
+      "file": "DragonflyHallReverb.vst3",
+      "path": "/home/vensder/.vst3/DragonflyHallReverb.vst3",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "DragonflyPlateReverb",
+      "file": "DragonflyPlateReverb.vst3",
+      "path": "/home/vensder/.vst3/DragonflyPlateReverb.vst3",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
+      "name": "DragonflyRoomReverb",
+      "file": "DragonflyRoomReverb.vst3",
+      "path": "/home/vensder/.vst3/DragonflyRoomReverb.vst3",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "vst3",
       "name": "Geonkick",
       "file": "Geonkick.vst3",
       "path": "/home/vensder/.vst3/Geonkick.vst3",
@@ -15200,17 +15304,6 @@
       "reaper": true,
       "vst_ids": {
         "1909151184": "Xenia"
-      }
-    },
-    {
-      "format": "vst3",
-      "name": "ZebraCM",
-      "file": "ZebraCM.vst3",
-      "path": "/home/vensder/.vst3/u-he/ZebraCM.vst3",
-      "source": "home",
-      "reaper": true,
-      "vst_ids": {
-        "626363145": "ZebraCM"
       }
     },
     {
