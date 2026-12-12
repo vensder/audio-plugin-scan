@@ -112,6 +112,27 @@ class SwtdTest(unittest.TestCase):
             self.assertTrue(os.access(os.path.join(home, "bin", "PROBLEM-6"),
                                       os.X_OK))
 
+    def test_standalone_for_installed_plugin(self):
+        host = mock.Mock(any_names={"solarium23a": {"vst3"}})
+        plan = {"title": "SOLARIUM-23A", "how": "copy", "version": "v1",
+                "url": "u", "status": "free"}
+        calls = []
+        out = io.StringIO()
+        with mock.patch.object(h, "live_host", return_value=host), \
+                mock.patch.object(h, "resolve", return_value=dict(plan)), \
+                mock.patch.object(h, "install", lambda p, y, b:
+                                  calls.append((p.get("apps_only"), b))), \
+                contextlib.redirect_stdout(out):
+            h.main(["find", "SOLARIUM-23A", "-s"])
+        self.assertEqual(calls, [(True, "~/bin")])
+        self.assertIn("installed; standalone app from", out.getvalue())
+        # Without -s an installed plugin is left alone.
+        out = io.StringIO()
+        with mock.patch.object(h, "live_host", return_value=host), \
+                contextlib.redirect_stdout(out):
+            h.main(["find", "SOLARIUM-23A"])
+        self.assertIn("No missing plugins", out.getvalue())
+
     def test_list(self):
         out = io.StringIO()
         with mock.patch.object(h, "installed_names", return_value={"DURST"}), \

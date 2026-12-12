@@ -146,8 +146,8 @@ version where possible.
     bin/plugin-helper find Song.RPP --install     # download and install it
     bin/plugin-helper find ~/Projects/Reaper --install
     bin/plugin-helper find TyrellN6 Diva --install   # by plugin name
-    bin/plugin-helper find DURST HERZRASEN --install -s   # + standalone apps to ~/bin
-    bin/plugin-helper find "PROBLEM 6" --install -s ~/apps  # ... or to another dir
+    bin/plugin-helper find DURST HERZRASEN -s     # + standalone apps to ~/bin
+    bin/plugin-helper find "PROBLEM 6" -s ~/apps  # ... or to another dir
     bin/plugin-helper list                        # the built-in catalog
     bin/plugin-helper list TAL                    # one vendor's plugins
     bin/plugin-helper list TAL --free             # only the free ones
@@ -202,10 +202,12 @@ LSP plugins are found by name ("LSP ...") or by the vendor in the project
 every format) is used; unpacking it needs `7z` (p7zip) or `bsdtar`
 (libarchive).
 
---standalone / -s (with --install) also copies the standalone programs
-found in an archive (executables next to the plugin bundles, e.g. the
-swtdr34mz apps) to ~/bin, or to the DIR given after -s; spaces in the name
-become dashes ("PROBLEM 6" -> ~/bin/PROBLEM-6). Put -s after the plugin
+--standalone / -s installs (no --install needed) and also copies the
+standalone programs found in an archive (executables next to the plugin
+bundles, e.g. the swtdr34mz apps) to ~/bin, or to the DIR given after -s;
+spaces in the name become dashes ("PROBLEM 6" -> ~/bin/PROBLEM-6). For a
+plugin given by name that is installed already, only its program is
+copied (`find SOLARIUM-23A -s`). Put -s after the plugin
 names, or give the DIR, so it does not take a name as DIR.
 
 After --install the machine is scanned again and each plugin is shown as ok

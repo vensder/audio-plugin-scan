@@ -18,8 +18,9 @@ looked up in a small built-in catalog of install sources:
            ~/.lv2 and ~/.vst
   zip      a vendor's Linux zip (TAL), its bundles copied like an archive
 
-With --standalone (-s) the standalone programs in an archive (e.g. the
-swtdr34mz synths) are copied to ~/bin, or to the DIR given.
+--standalone (-s) installs and also copies the standalone programs in an
+archive (e.g. the swtdr34mz synths) to ~/bin, or to the DIR given. For a
+plugin name that is installed already, only its program is copied.
   pkg      a distro package, installed with dnf or apt (sudo, asked first)
   page     no automatic download; the download page is printed
 
@@ -777,6 +778,8 @@ def install(plan, yes, bin_dir=None):
         return False
     work = cache_path(os.path.basename(f) + ".d")
     safe_extract(f, work)
+    if how == "copy" and plan.get("apps_only"):
+        return copy_apps(work, bin_dir) if bin_dir else False
     if how == "copy":
         ok = copy_bundles(work, plan.get("loose_so", False))
         if bin_dir:
@@ -809,7 +812,10 @@ def vendor_of(display):
     return ""
 
 
-def wanted(items, host):
+def wanted(items, host, apps=False):
+    """Missing plugins of the items. With apps, plugin names given on the
+    command line are kept even when installed (marked "installed"), to
+    get their standalone program."""
     out, seen, installed = [], set(), 0
     for item in items:
         if os.path.exists(item):
@@ -835,17 +841,22 @@ def wanted(items, host):
                     out.append(w)
         else:
             n = norm_name(item)
+            w = {"format": "?", "key": item, "name": item,
+                 "display": item, "vendor": ""}
             if n in host.any_names:
-                installed += 1
-                continue
-            out.append({"format": "?", "key": item, "name": item,
-                        "display": item, "vendor": ""})
+                if not apps:
+                    installed += 1
+                    continue
+                w["installed"] = True
+            out.append(w)
     return out, installed
 
 
 def cmd_find(args):
     host = live_host("live")
-    missing, installed = wanted(args.items, host)
+    if args.standalone:
+        args.install = True
+    missing, installed = wanted(args.items, host, bool(args.standalone))
     if not missing:
         print("No missing plugins (%d installed)." % installed)
         return 0
@@ -854,6 +865,12 @@ def cmd_find(args):
     for w in missing:
         plan = resolve(w, args.refresh)
         rows.append((w, plan))
+        if w.get("installed"):
+            # Plugin is here already: only its standalone program, which
+            # only archives have.
+            if not plan or plan["how"] != "copy":
+                continue
+            plan["apps_only"] = True
         if plan and plan["how"] != "-" and not any(
                 (p.get("url"), p.get("package"))
                 == (plan.get("url"), plan.get("package")) for p in plans):
@@ -887,6 +904,10 @@ def cmd_find(args):
             src = re.sub(r"  +", " ", src)
         if p and p.get("status"):
             src += "  (%s)" % p["status"]
+        if w.get("installed"):
+            src = "installed; " + (
+                "standalone app from " + src if p and p["how"] == "copy"
+                else "no standalone app here")
         print("%-*s  %-*s  %s" % (wf, fmt_of(w, p), wd, w["display"], src))
         if w.get("have"):
             print("%-*s  %-*s  (installed here only as %s)"
@@ -1009,8 +1030,9 @@ def main(argv=None):
                     help="do not ask before sudo package installs")
     sp.add_argument("-s", "--standalone", nargs="?", const="~/bin",
                     metavar="DIR",
-                    help="with --install, also copy standalone programs "
-                         "from the archive to DIR (default ~/bin)")
+                    help="install, and also copy standalone programs from "
+                         "the archive to DIR (default ~/bin); works for "
+                         "installed plugins given by name too")
     sp.add_argument("--refresh", action="store_true",
                     help="reload u-he / GitHub release info (cache: 1 day)")
     sp.set_defaults(func=cmd_find)
