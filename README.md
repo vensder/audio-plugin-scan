@@ -174,7 +174,8 @@ Sources, in the order they are tried for a plugin:
 - swtdr34mz (github.com/swtdr34mz-afk, 38 synths and drum machines such as
   DURST, PROBLEM 6, UNFASSBAR-M, HERZRASEN, DRUMFRUIT, T000R!): the
   NAME-VERSION-Linux.tar.gz of the latest release of the plugin's own repo,
-  copied like other archives (.vst3, .clap, .lv2). Plugins whose release
+  copied like other archives (.vst3, .lv2, mostly .clap; the standalone
+  app is not in every tarball). Plugins whose release
   has no Linux build yet get the swtdr34mz site printed instead.
 - TAL (tal-software.com): the Linux zip of each plugin (VST2 .so, .vst3
   and .clap), copied to ~/.vst, ~/.vst3 and ~/.clap. Paid

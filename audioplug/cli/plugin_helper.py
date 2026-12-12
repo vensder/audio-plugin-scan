@@ -229,50 +229,49 @@ def _tal_entries():
 
 # swtdr34mz (github.com/swtdr34mz-afk, swtdr34mz-afk.github.io): one repo
 # per plugin, each release has NAME-VERSION-Linux.tar.gz with the
-# standalone app, .vst3, .lv2 and (mostly) .clap. Synths and drums only.
-# Plugins marked "?" had no Linux build listed on the site (2026-12);
-# the release is still checked, newer ones may have one.
+# .vst3 and .lv2, mostly .clap and often a standalone app. Synths and
+# drums only. A release without a Linux file falls back to the site.
 SWTD_SITE = "https://swtdr34mz-afk.github.io/"
 SWTD = [
-    # title, repo, kind, Linux build
-    ("DOPPELKOPF", "DOPPELKOPF", "synth", True),
-    ("FR4NKY", "FR4NKY", "synth", True),
-    ("MATRATZE", "Matratze", "synth", True),
-    ("PROBLEM 6", "PROBLEM-6-VST", "synth", True),
-    ("CRUISE", "CRUISE", "synth", False),
-    ("SOLARIUM-23A", "SOLARIUM-23A", "synth", False),
-    ("DROHNE", "DROHNE", "synth", False),
-    ("SUEDPOL 1A", "SUEDPOL-1A", "synth", False),
-    ("REEVES", "REEVES", "synth", False),
-    ("F1VE", "F1VE", "synth", False),
-    ("PIPAPO", "PIPAPO", "synth", False),
-    ("SCH1T", "GALA_SH-1T", "synth", False),
-    ("HOLYMOLY", "HOLYMOLY", "synth", True),
-    ("TREEGONE", "TREEGONE", "synth", False),
-    ("DURST", "HYDRATE", "synth", True),
-    ("HARTERMIST", "HARTERMIST", "synth", False),
-    ("KONSEQUENT 73", "Konsequent-37", "synth", True),
-    ("HERRIN", "ULIS-DMNA", "synth", True),
-    ("FIKH-ST", "FIKH-ST", "synth", True),
-    ("JEIN", "JD-NEIN", "synth", True),
-    ("DR34MLESS", "DR34MLESS", "synth", True),
-    ("SCHULTZ", "SCHULTZ", "synth", True),
-    ("PROBLEM 12", "PROBLEM-12", "synth", True),
-    ("UNFASSBAR-M", "UNFASSBAR-M", "synth", True),
-    ("SUPER GEMEIN", "SUPER-GEMEIN", "synth", True),
-    ("SUPERLOVA", "SUPERLOVA", "synth", True),
-    ("KIRRE", "KIRRE", "synth", True),
-    ("YR-1998", "YR-1998", "synth", True),
-    ("OASE", "OASE", "synth", True),
-    ("MF FRANZBAER", "MF-FRANZB-R", "drums", True),
-    ("COLLAPSE", "COLLAPSE-VST", "drums", False),
-    ("DRUMFRUIT INSECT", "DRUMFRUIT", "drums", True),
-    ("HEXENKESSEL", "HEXENKESSEL", "drums", True),
-    ("HD-0815", "HD-0815", "drums", True),
-    ("DAMPF", "DAMPF", "drums", True),
-    ("PILSNER-23", "PILSNER-23", "drums", True),
-    ("T000R", "T000R", "drums", True),
-    ("HERZRASEN", "HERZRASEN", "drums", True),
+    # title, repo, kind
+    ("DOPPELKOPF", "DOPPELKOPF", "synth"),
+    ("FR4NKY", "FR4NKY", "synth"),
+    ("MATRATZE", "Matratze", "synth"),
+    ("PROBLEM 6", "PROBLEM-6-VST", "synth"),
+    ("CRUISE", "CRUISE", "synth"),
+    ("SOLARIUM-23A", "SOLARIUM-23A", "synth"),
+    ("DROHNE", "DROHNE", "synth"),
+    ("SUEDPOL 1A", "SUEDPOL-1A", "synth"),
+    ("REEVES", "REEVES", "synth"),
+    ("F1VE", "F1VE", "synth"),
+    ("PIPAPO", "PIPAPO", "synth"),
+    ("SCH1T", "GALA_SH-1T", "synth"),
+    ("HOLYMOLY", "HOLYMOLY", "synth"),
+    ("TREEGONE", "TREEGONE", "synth"),
+    ("DURST", "HYDRATE", "synth"),
+    ("HARTERMIST", "HARTERMIST", "synth"),
+    ("KONSEQUENT 73", "Konsequent-37", "synth"),
+    ("HERRIN", "ULIS-DMNA", "synth"),
+    ("FIKH-ST", "FIKH-ST", "synth"),
+    ("JEIN", "JD-NEIN", "synth"),
+    ("DR34MLESS", "DR34MLESS", "synth"),
+    ("SCHULTZ", "SCHULTZ", "synth"),
+    ("PROBLEM 12", "PROBLEM-12", "synth"),
+    ("UNFASSBAR-M", "UNFASSBAR-M", "synth"),
+    ("SUPER GEMEIN", "SUPER-GEMEIN", "synth"),
+    ("SUPERLOVA", "SUPERLOVA", "synth"),
+    ("KIRRE", "KIRRE", "synth"),
+    ("YR-1998", "YR-1998", "synth"),
+    ("OASE", "OASE", "synth"),
+    ("MF FRANZBAER", "MF-FRANZB-R", "drums"),
+    ("COLLAPSE", "COLLAPSE-VST", "drums"),
+    ("DRUMFRUIT INSECT", "DRUMFRUIT", "drums"),
+    ("HEXENKESSEL", "HEXENKESSEL", "drums"),
+    ("HD-0815", "HD-0815", "drums"),
+    ("DAMPF", "DAMPF", "drums"),
+    ("PILSNER-23", "PILSNER-23", "drums"),
+    ("T000R", "T000R", "drums"),
+    ("HERZRASEN", "HERZRASEN", "drums"),
 ]
 
 
@@ -289,16 +288,15 @@ def _swtd_rx(title):
 
 def _swtd_entries():
     out = []
-    for title, repo, kind, linux in SWTD:
+    for title, repo, kind in SWTD:
         out.append({"title": title, "match": _swtd_rx(title),
                     "maker": "swtdr34mz", "status": "free",
-                    "formats": "app,vst3,clap,lv2 (%s)" % kind if linux
-                    else "? (%s, no Linux build listed)" % kind,
+                    "formats": "vst3,lv2,clap (%s)" % kind,
                     "methods": [{"type": "github",
                                  "repo": "swtdr34mz-afk/" + repo,
                                  "archive": r"-Linux\.(tar\.gz|tar\.xz|zip)$"},
                                 {"type": "page", "url": SWTD_SITE}]})
-    out[[t for t, _, _, _ in SWTD].index("DRUMFRUIT INSECT")]["match"] = (
+    out[[t for t, _, _ in SWTD].index("DRUMFRUIT INSECT")]["match"] = (
         r"^DRUMFRUIT([^A-Za-z0-9]*INSECT)?[^A-Za-z0-9]*$")
     # Any other swtdr34mz plugin, found by the vendor in the project.
     out.append({"title": "swtdr34mz", "match": r"^$", "vendor": r"^swtd",
