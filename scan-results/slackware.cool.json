@@ -3,7 +3,7 @@
   "host": "slackware.cool",
   "os": "Slackware 15.0 x86_64 (post 15.0 -current)",
   "user": "vensder",
-  "generated": "2026-12-12T18:21:28+13:00",
+  "generated": "2026-12-12T18:58:33+13:00",
   "search_dirs": [
     {
       "format": "vst2",
@@ -7346,6 +7346,16 @@
     },
     {
       "format": "lv2",
+      "name": "CRUISE",
+      "id": "https://github.com/swtdr34mz-afk/ARIA",
+      "file": "CRUISE.lv2",
+      "path": "/home/vensder/.lv2/CRUISE.lv2",
+      "version": "1.5",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
       "name": "Cycle Shifter",
       "id": "http://www.niallmoody.com/ndcplugs/cycleshifter.htm",
       "file": "CycleShifter.lv2",
@@ -14465,6 +14475,15 @@
       "vst_ids": {
         "371056912": "Amplitude Imposer"
       }
+    },
+    {
+      "format": "vst3",
+      "name": "CRUISE",
+      "file": "CRUISE.vst3",
+      "path": "/home/vensder/.vst3/CRUISE.vst3",
+      "version": "2.1.5",
+      "source": "home",
+      "reaper": true
     },
     {
       "format": "vst3",

@@ -1,0 +1,23 @@
+plugin        formats         version  price  source
+--------------------------------------------------------------------------------------
+ace           vst2,vst3,clap  1.4.3    paid   https://dl.u-he.com/releases/Ace_143_16518_Linux.tar.xz
+bazille       vst2,vst3,clap  1.1.3    paid   https://dl.u-he.com/releases/Bazille_113_16518_Linux.tar.xz
+bazillecm     vst2,vst3,clap  1.0.1    paid   https://dl.u-he.com/releases/Bazillecm_101_12185_Linux.tar.xz
+colourcopy    vst2,vst3,clap  1.0.2    paid   https://dl.u-he.com/releases/Colourcopy_102_16742_Linux.tar.xz
+diva          vst2,vst3,clap  1.4.8    paid   https://dl.u-he.com/releases/Diva_148_16519_Linux.tar.xz
+filterscape   vst2,vst3,clap  1.5.1    paid   https://dl.u-he.com/releases/Filterscape_151_15664_Linux.tar.xz
+hive2         vst2,vst3,clap  2.1.2    paid   https://dl.u-he.com/releases/Hive2_212_16520_Linux.tar.xz
+mfm2          vst2,vst3,clap  2.5.1    paid   https://dl.u-he.com/releases/Mfm2_251_16742_Linux.tar.xz
+podolski      vst2,vst3,clap  1.2.3    free   https://dl.u-he.com/releases/Podolski_123_12092_Linux.tar.xz
+presswerk     vst2,vst3,clap  1.1.6    paid   https://dl.u-he.com/releases/Presswerk_116_16960_Linux.tar.xz
+protoverb     vst2,vst3,clap  1.0.1    free   https://dl.u-he.com/releases/Protoverb_101_12092_Linux.tar.xz
+repro         vst2,vst3,clap  1.1.3    paid   https://dl.u-he.com/releases/Repro_113_16797_Linux.tar.xz
+satin         vst2,vst3,clap  1.3.3    paid   https://dl.u-he.com/releases/Satin_133_15721_Linux.tar.xz
+triplecheese  vst2,vst3,clap  1.3.0    free   https://dl.u-he.com/releases/Triplecheese_130_12092_Linux.tar.xz
+twangstrom    vst2,vst3,clap  1.0.2    paid   https://dl.u-he.com/releases/Twangstrom_102_16742_Linux.tar.xz
+tyrelln6      vst2,vst3,clap  3.0.0    free   https://dl.u-he.com/releases/Tyrelln6_300_16976_Linux.tar.xz
+uhbik         vst2,vst3,clap  2.0.0    paid   https://dl.u-he.com/releases/Uhbik_200_19684_Linux.tar.xz
+zebra         vst2,vst3,clap  ?        paid   https://dl.u-he.com/releases/Zebra_Legacy_294_16765_Linux.zip
+zebra3        vst2,vst3,clap  3.0.2    paid   https://dl.u-he.com/releases/Zebra3_302_22175_Linux.tar.xz
+zebracm       vst2,vst3,clap  1.1.1    paid   https://dl.u-he.com/releases/Zebracm_111_12185_Linux.tar.xz
+zebralette3   vst2,vst3,clap  3.0.0    free   https://dl.u-he.com/releases/Zebralette3_300_20399_Linux.tar.xz
