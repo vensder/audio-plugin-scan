@@ -70,7 +70,7 @@ class SwtdTest(unittest.TestCase):
              "browser_download_url": "l"}]}
         with mock.patch.object(h, "gh_release", return_value=rel) as g:
             p = h.resolve_entry(entry("DURST"), {"name": "DURST"}, None)
-        g.assert_called_with("swtdr34mz-afk/HYDRATE", False)
+        g.assert_called_with("swtdr34mz-afk/HYDRATE", False, None)
         self.assertEqual((p["how"], p["url"]), ("copy", "l"))
 
     def test_no_linux_build_gives_page(self):
@@ -298,3 +298,56 @@ class UsualSuspectsTest(unittest.TestCase):
                 p = h.resolve_entry(entry(name),
                                     {"name": name, "format": fmt}, None)
                 self.assertIn(want, p["url"])
+
+
+class LemusTest(unittest.TestCase):
+    PAGES = [
+        [{"tag_name": "ro-mono-303-v0.3.1", "assets": []},
+         {"tag_name": "al-fx-quadgt-v0.1.4", "assets": []},
+         {"tag_name": "mo-mono-mmd-v0.1.0", "assets": [
+             {"name": "mo-mono-mmd-0.1.0-windows.zip",
+              "browser_download_url": "w"},
+             {"name": "mo-mono-mmd-0.1.0-linux.tar.gz",
+              "browser_download_url": "l"}]}] + [
+            {"tag_name": "ro-mono-303-v0.0.%d" % i, "assets": []}
+            for i in range(97)],
+        [{"tag_name": "al-fx-quad-v0.1.1", "assets": []},
+         {"tag_name": "al-fx-quad2-v0.1.0", "assets": []}],
+    ]
+
+    def setUp(self):
+        h._GH_PAGES.clear()
+        self.urls = []
+
+        def fetch(url, name, refresh=False):
+            self.urls.append(url)
+            page = int(url.rsplit("=", 1)[1])
+            return __import__("json").dumps(self.PAGES[page - 1]).encode()
+        p = mock.patch.object(h, "fetch_cached", fetch)
+        p.start()
+        self.addCleanup(p.stop)
+        self.addCleanup(h._GH_PAGES.clear)
+
+    def test_names(self):
+        self.assertEqual(entry("mo-mono-mmd")["title"], "mo-mono-mmd")
+        self.assertEqual(entry("mo mono mmd")["title"], "mo-mono-mmd")
+        self.assertEqual(entry("al-fx-quad")["title"], "al-fx-quad")
+        self.assertEqual(entry("al-fx-quad2")["title"], "al-fx-quad2")
+        self.assertEqual(entry("al-drums-16b")["title"], "al-drums-16b")
+
+    def test_release_by_tag_series(self):
+        p = h.resolve_entry(entry("mo-mono-mmd"), {"name": "mo-mono-mmd"},
+                            None)
+        self.assertEqual((p["how"], p["url"], p["version"]),
+                         ("copy", "l", "mo-mono-mmd-v0.1.0"))
+        # al-fx-quad is on page 2 and must not take al-fx-quadgt
+        rel = h.gh_release(h.LEMUS_REPO, tag=r"^al-fx-quad-v\d")
+        self.assertEqual(rel["tag_name"], "al-fx-quad-v0.1.1")
+        self.assertEqual(len(self.urls), 2)  # pages fetched once
+
+    def test_list_versions(self):
+        es = [entry(n) for n in ("mo-mono-mmd", "ro-mono-303", "al-fx-quad2",
+                                 "ko-digital-1")]
+        self.assertEqual(h.latest_versions(es), {
+            "mo-mono-mmd": "0.1.0", "ro-mono-303": "0.3.1",
+            "al-fx-quad2": "0.1.0", "ko-digital-1": "?"})

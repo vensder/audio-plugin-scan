@@ -1,0 +1,27 @@
+plugin          formats                                           version  price  source
+--------------------------------------------------------------------------------------------------------------------------
+ro-mono-303     vst3,lv2,app (synth: Roland TB-303)               0.3.1    free   lemus-dev/lemus ro-mono-303-v*, https://lemusdev.org/download
+ro-mono-101     vst3,lv2,app (synth: Roland SH-101)               0.1.7    free   lemus-dev/lemus ro-mono-101-v*, https://lemusdev.org/download
+mo-mono-mmd     vst3,lv2,app (synth: Moog Minimoog Model D)       0.1.0    free   lemus-dev/lemus mo-mono-mmd-v*, https://lemusdev.org/download
+se-mono-p1      vst3,lv2,app (synth: Sequential Pro-One)          0.1.0    free   lemus-dev/lemus se-mono-p1-v*, https://lemusdev.org/download
+ko-mono-20      vst3,lv2,app (synth: Korg MS-20)                  0.1.3    free   lemus-dev/lemus ko-mono-20-v*, https://lemusdev.org/download
+no-mono-bsr     vst3,lv2,app (synth: Novation Bass Station Rack)  0.1.2    free   lemus-dev/lemus no-mono-bsr-v*, https://lemusdev.org/download
+ob-poly-xp      vst3,lv2,app (synth: Oberheim Xpander)            0.1.2    free   lemus-dev/lemus ob-poly-xp-v*, https://lemusdev.org/download
+ob-poly-1000    vst3,lv2,app (synth: Oberheim Matrix-1000)        0.1.0    free   lemus-dev/lemus ob-poly-1000-v*, https://lemusdev.org/download
+ac-digital-vc   vst3,lv2,app (synth: Access Virus C)              0.1.4    free   lemus-dev/lemus ac-digital-vc-v*, https://lemusdev.org/download
+ko-digital-1    vst3,lv2,app (synth: Korg M1)                     0.1.0    free   lemus-dev/lemus ko-digital-1-v*, https://lemusdev.org/download
+em-digital-p1   vst3,lv2,app (synth: E-mu Proteus/1 XR)           0.1.1    free   lemus-dev/lemus em-digital-p1-v*, https://lemusdev.org/download
+ro-drums-909    vst3,lv2,app (drums: Roland TR-909)               0.2.13   free   lemus-dev/lemus ro-drums-909-v*, https://lemusdev.org/download
+ro-drums-808    vst3,lv2,app (drums: Roland TR-808)               0.1.11   free   lemus-dev/lemus ro-drums-808-v*, https://lemusdev.org/download
+ro-drums-606    vst3,lv2,app (drums: Roland TR-606)               0.1.1    free   lemus-dev/lemus ro-drums-606-v*, https://lemusdev.org/download
+em-drums-d      vst3,lv2,app (drums: E-mu Drumulator)             0.1.2    free   lemus-dev/lemus em-drums-d-v*, https://lemusdev.org/download
+em-drums-12     vst3,lv2,app (drums: E-mu SP-12 Turbo)            0.1.0    free   lemus-dev/lemus em-drums-12-v*, https://lemusdev.org/download
+al-drums-16     vst3,lv2,app (drums: Alesis HR-16)                0.1.1    free   lemus-dev/lemus al-drums-16-v*, https://lemusdev.org/download
+al-drums-16b    vst3,lv2,app (drums: Alesis HR-16:B)              0.1.1    free   lemus-dev/lemus al-drums-16b-v*, https://lemusdev.org/download
+al-fx-quad      vst3,lv2,app (fx: Alesis QuadraVerb)              0.1.1    free   lemus-dev/lemus al-fx-quad-v*, https://lemusdev.org/download
+al-fx-quad2     vst3,lv2,app (fx: Alesis QuadraVerb 2)            0.1.0    free   lemus-dev/lemus al-fx-quad2-v*, https://lemusdev.org/download
+al-fx-quadgt    vst3,lv2,app (fx: Alesis QuadraVerb GT)           0.1.4    free   lemus-dev/lemus al-fx-quadgt-v*, https://lemusdev.org/download
+lx-fx-v         vst3,lv2,app (fx: Lexicon Vortex)                 0.1.0    free   lemus-dev/lemus lx-fx-v-v*, https://lemusdev.org/download
+bb-exciter-362  vst3,lv2,app (fx: BBE 362 Sonic Maximizer)        0.1.0    free   lemus-dev/lemus bb-exciter-362-v*, https://lemusdev.org/download
+al-comp-3630    vst3,lv2,app (fx: Alesis 3630 compressor)         0.1.0    free   lemus-dev/lemus al-comp-3630-v*, https://lemusdev.org/download
+pr-dist-r       vst3,lv2,app (fx: ProCo RAT distortion)           0.1.2    free   lemus-dev/lemus pr-dist-r-v*, https://lemusdev.org/download

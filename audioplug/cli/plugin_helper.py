@@ -20,8 +20,8 @@ looked up in a small built-in catalog of install sources:
   zip      a vendor's Linux zip (TAL), its bundles copied like an archive
 
 --standalone (-s) installs and also copies the standalone programs in an
-archive (e.g. the swtdr34mz synths) to ~/bin, or to the DIR given. For a
-plugin name that is installed already, only its program is copied.
+archive (e.g. the swtdr34mz or Lemus synths) to ~/bin, or to the DIR
+given. For a plugin name that is installed already, only its program is copied.
   pkg      a distro package, installed with dnf or apt (sudo, asked first)
   page     no automatic download; the download page is printed. For
            Vital (needs a free account) --install then asks for the
@@ -58,6 +58,7 @@ import shutil
 import subprocess
 import sys
 import tarfile
+import threading
 import unicodedata
 import urllib.error
 import zipfile
@@ -412,7 +413,65 @@ for _e in CATALOG:
         _e.setdefault("formats", FORMATS[_e["title"]])
     if _e["title"] in UPSTREAM:
         _e.setdefault("upstream", UPSTREAM[_e["title"]])
-CATALOG += _tus_entries() + _tal_entries() + _swtd_entries()
+# Lemus (lemusdev.org/download, github.com/lemus-dev/lemus): emulations of
+# vintage synths, drum machines and effects. One repo with a tag series
+# per plugin (<name>-v<ver>); each Linux release is
+# <name>-<ver>-linux.tar.gz with <name>.vst3, <name>.lv2 and the
+# standalone app <name>. Plugins are named by the slug, vendor "Lemus".
+# ROMs are not included (~/.config/Lemus/ROMs).
+LEMUS_REPO = "lemus-dev/lemus"
+LEMUS_SITE = "https://lemusdev.org/download"
+LEMUS = [
+    # name, kind, emulated device
+    ("ro-mono-303", "synth", "Roland TB-303"),
+    ("ro-mono-101", "synth", "Roland SH-101"),
+    ("mo-mono-mmd", "synth", "Moog Minimoog Model D"),
+    ("se-mono-p1", "synth", "Sequential Pro-One"),
+    ("ko-mono-20", "synth", "Korg MS-20"),
+    ("no-mono-bsr", "synth", "Novation Bass Station Rack"),
+    ("ob-poly-xp", "synth", "Oberheim Xpander"),
+    ("ob-poly-1000", "synth", "Oberheim Matrix-1000"),
+    ("ac-digital-vc", "synth", "Access Virus C"),
+    ("ko-digital-1", "synth", "Korg M1"),
+    ("em-digital-p1", "synth", "E-mu Proteus/1 XR"),
+    ("ro-drums-909", "drums", "Roland TR-909"),
+    ("ro-drums-808", "drums", "Roland TR-808"),
+    ("ro-drums-606", "drums", "Roland TR-606"),
+    ("em-drums-d", "drums", "E-mu Drumulator"),
+    ("em-drums-12", "drums", "E-mu SP-12 Turbo"),
+    ("al-drums-16", "drums", "Alesis HR-16"),
+    ("al-drums-16b", "drums", "Alesis HR-16:B"),
+    ("al-fx-quad", "fx", "Alesis QuadraVerb"),
+    ("al-fx-quad2", "fx", "Alesis QuadraVerb 2"),
+    ("al-fx-quadgt", "fx", "Alesis QuadraVerb GT"),
+    ("lx-fx-v", "fx", "Lexicon Vortex"),
+    ("bb-exciter-362", "fx", "BBE 362 Sonic Maximizer"),
+    ("al-comp-3630", "fx", "Alesis 3630 compressor"),
+    ("pr-dist-r", "fx", "ProCo RAT distortion"),
+]
+
+
+def _lemus_entries():
+    out = []
+    for name, kind, device in LEMUS:
+        out.append({"title": name,
+                    "match": "^%s$" % re.escape(name).replace(r"\-", "[- ]?"),
+                    "maker": "Lemus", "status": "free",
+                    "formats": "vst3,lv2,app (%s: %s)" % (kind, device),
+                    "methods": [{"type": "github", "repo": LEMUS_REPO,
+                                 "tag": r"^%s-v\d" % re.escape(name),
+                                 "tags": name + "-v*",
+                                 "archive": r"-linux\.tar\.gz$"},
+                                {"type": "page", "url": LEMUS_SITE}]})
+    # Any other Lemus plugin, found by the vendor in the project.
+    out.append({"title": "Lemus", "match": r"^$", "vendor": r"^Lemus$",
+                "maker": "Lemus", "status": "free", "hidden": True,
+                "methods": [{"type": "page", "url": LEMUS_SITE}]})
+    return out
+
+
+CATALOG += (_tus_entries() + _tal_entries() + _swtd_entries()
+            + _lemus_entries())
 
 # Free u-he plugins (everything else from u-he is paid).
 UHE_FREE = {"podolski", "tyrelln6", "zebralette", "zebralette3",
@@ -587,10 +646,34 @@ def pkg_provides(pm, want):
     return None
 
 
-def gh_release(repo, refresh=False):
-    url = "https://api.github.com/repos/%s/releases/latest" % repo
-    return json.loads(fetch_cached(url, "gh-" + repo.replace("/", "-")
-                                   + ".json", refresh))
+_GH_PAGES = {}
+_GH_LOCK = threading.Lock()
+
+
+def gh_release(repo, refresh=False, tag=None):
+    """The latest release of repo. With tag (a regex), the newest release
+    whose tag matches it, for repos with one tag series per plugin
+    (Lemus: mo-mono-mmd-v0.1.0)."""
+    if not tag:
+        url = "https://api.github.com/repos/%s/releases/latest" % repo
+        return json.loads(fetch_cached(url, "gh-" + repo.replace("/", "-")
+                                       + ".json", refresh))
+    for page in range(1, 6):
+        key = (repo, page)
+        with _GH_LOCK:  # list threads share the pages, fetched once
+            if key not in _GH_PAGES:
+                url = ("https://api.github.com/repos/%s/releases"
+                       "?per_page=100&page=%d" % (repo, page))
+                _GH_PAGES[key] = json.loads(fetch_cached(
+                    url, "gh-%s-releases-%d.json"
+                    % (repo.replace("/", "-"), page), refresh))
+            rels = _GH_PAGES[key]
+        for rel in rels:
+            if not rel.get("draft") and re.search(tag, rel["tag_name"]):
+                return rel
+        if len(rels) < 100:
+            break
+    raise LookupError("no release tagged %s" % tag)
 
 
 GH_FMT = {"vst2": "VST2", "vst3": "VST3", "clap": "CLAP", "lv2": "LV2"}
@@ -667,7 +750,7 @@ def resolve_entry(entry, want, pm, refresh=False):
                 notes.append("%s has no package %s" % (pm, pkg))
         if t == "github":
             try:
-                rel = gh_release(m["repo"], refresh)
+                rel = gh_release(m["repo"], refresh, m.get("tag"))
             except Exception as exc:
                 notes.append("%s: %s" % (m["repo"], exc))
                 continue
@@ -1171,7 +1254,9 @@ def entry_source(e):
     ms = e["methods"]
     if any(m["type"] == "zip" for m in ms):  # the page is only a fallback
         ms = [m for m in ms if m["type"] != "page"]
-    return ", ".join(m.get("repo") or m.get("url") or
+    return ", ".join((m["repo"] + (" " + m["tags"]
+                                   if m.get("tags") else ""))
+                     if m.get("repo") else m.get("url") or
                      "dnf:%s apt:%s" % (m.get("dnf"), m.get("apt"))
                      for m in ms)
 
@@ -1194,16 +1279,19 @@ def latest_versions(entries, refresh=False):
     for e in entries:
         for m in e["methods"]:
             if m["type"] == "github":
-                repos[e["title"]] = m["repo"]
+                repos[e["title"]] = (m["repo"], m.get("tag"))
                 break
         else:
             if e.get("upstream"):
-                repos[e["title"]] = e["upstream"]
+                repos[e["title"]] = (e["upstream"], None)
 
-    def one(repo):
+    def one(key):
+        repo, want = key
         try:
-            tag = gh_release(repo, refresh).get("tag_name") or "?"
+            tag = gh_release(repo, refresh, want).get("tag_name") or "?"
         except Exception:
+            if want:  # a tag series: the repo's newest tag is another's
+                return "?"
             # No releases, only tags (e.g. zam-plugins).
             try:
                 url = ("https://api.github.com/repos/%s/tags?per_page=1"
@@ -1214,7 +1302,8 @@ def latest_versions(entries, refresh=False):
                 tag = tags[0]["name"] if tags else "?"
             except Exception:
                 return "?"
-        return tag[1:] if re.match(r"^v\d", tag) else tag
+        # "v1.2" and "mo-mono-mmd-v0.1.0" -> version only
+        return re.sub(r"^(.*-)?v(?=\d)", "", tag)
 
     uniq = sorted(set(repos.values()))  # The Usual Suspects share one
     with concurrent.futures.ThreadPoolExecutor(8) as pool:

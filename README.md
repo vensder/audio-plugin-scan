@@ -155,6 +155,8 @@ version where possible.
     bin/plugin-helper list TAL --free             # only the free ones
     bin/plugin-helper list u-he -f                # u-he, from u-he.com
     bin/plugin-helper list swtd                   # swtdr34mz synths and drums
+    bin/plugin-helper list lemus                  # Lemus synths, drums, effects
+    bin/plugin-helper find mo-mono-mmd -s         # Lemus Minimoog + its app
     bin/plugin-helper remove ZebraCM              # delete it from ~/.vst3, ~/.clap, ...
 
 Sources, in the order they are tried for a plugin:
@@ -184,6 +186,13 @@ Sources, in the order they are tried for a plugin:
   copied like other archives (.vst3, .lv2, mostly .clap; the standalone
   app is not in every tarball). Plugins whose release
   has no Linux build yet get the swtdr34mz site printed instead.
+- Lemus (lemusdev.org, 25 emulations of synths, drum machines and effects
+  such as mo-mono-mmd, ro-drums-909, al-fx-quadgt): all in one GitHub repo
+  (lemus-dev/lemus) with one tag series per plugin (mo-mono-mmd-v0.1.0);
+  the newest release of the plugin's series is used, its
+  NAME-VERSION-linux.tar.gz copied like other archives (.vst3, .lv2; -s
+  also copies the standalone app). The device is in the formats column.
+  ROMs are not included (put them in ~/.config/Lemus/ROMs).
 - TAL (tal-software.com): the Linux zip of each plugin (VST2 .so, .vst3
   and .clap), copied to ~/.vst, ~/.vst3 and ~/.clap. Paid
   ones still need your license. Deprecated TAL plugins (Elek7ro, BassLine,
