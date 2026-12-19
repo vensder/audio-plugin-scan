@@ -26,3 +26,4 @@ lx-fx-v         vst3,lv2,app (fx: Lexicon Vortex)                 0.1.2    free 
 bb-exciter-362  vst3,lv2,app (fx: BBE 362 Sonic Maximizer)        0.1.2    free   lemus-dev/lemus bb-exciter-362-v*, https://lemusdev.org/download
 al-comp-3630    vst3,lv2,app (fx: Alesis 3630 compressor)         0.1.2    free   lemus-dev/lemus al-comp-3630-v*, https://lemusdev.org/download
 pr-dist-r       vst3,lv2,app (fx: ProCo RAT distortion)           0.1.4    free   lemus-dev/lemus pr-dist-r-v*, https://lemusdev.org/download
+te-comp-2a      vst3,lv2,app (fx: Teletronix LA-2A)               0.1.1    free   lemus-dev/lemus te-comp-2a-v*, https://lemusdev.org/download
