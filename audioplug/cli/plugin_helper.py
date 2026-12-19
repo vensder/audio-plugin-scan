@@ -449,6 +449,7 @@ LEMUS = [
     ("bb-exciter-362", "fx", "BBE 362 Sonic Maximizer"),
     ("al-comp-3630", "fx", "Alesis 3630 compressor"),
     ("pr-dist-r", "fx", "ProCo RAT distortion"),
+    ("te-comp-2a", "fx", "Teletronix LA-2A"),
 ]
 
 
