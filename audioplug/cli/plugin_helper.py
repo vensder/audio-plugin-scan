@@ -436,6 +436,7 @@ LEMUS = [
     ("em-digital-p1", "synth", "E-mu Proteus/1 XR"),
     ("ro-drums-909", "drums", "Roland TR-909"),
     ("ro-drums-808", "drums", "Roland TR-808"),
+    ("ro-drums-707", "drums", "Roland TR-707"),
     ("ro-drums-606", "drums", "Roland TR-606"),
     ("em-drums-d", "drums", "E-mu Drumulator"),
     ("em-drums-12", "drums", "E-mu SP-12 Turbo"),
