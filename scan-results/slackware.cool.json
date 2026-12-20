@@ -3,7 +3,7 @@
   "host": "slackware.cool",
   "os": "Slackware 15.0 x86_64 (post 15.0 -current)",
   "user": "vensder",
-  "generated": "2026-12-13T12:44:50+13:00",
+  "generated": "2026-12-20T19:04:30+13:00",
   "search_dirs": [
     {
       "format": "vst2",
@@ -6571,6 +6571,16 @@
     },
     {
       "format": "lv2",
+      "name": "ac-digital-vc",
+      "id": "https://lemusdev.org/ac-digital-vc",
+      "file": "ac-digital-vc.lv2",
+      "path": "/home/vensder/.lv2/ac-digital-vc.lv2",
+      "version": "1.6",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
       "name": "ADLplug",
       "id": "https://github.com/jpcima/ADLplug",
       "file": "ADLplug.lv2",
@@ -6592,6 +6602,16 @@
       "links": [
         "/home/vensder/.lv2/ADLplug-Next.lv2"
       ],
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "al-drums-16",
+      "id": "https://lemusdev.org/al-drums-16",
+      "file": "al-drums-16.lv2",
+      "path": "/home/vensder/.lv2/al-drums-16.lv2",
+      "version": "1.4",
+      "source": "home",
       "reaper": true
     },
     {
@@ -8122,6 +8142,16 @@
     },
     {
       "format": "lv2",
+      "name": "em-drums-12",
+      "id": "https://lemusdev.org/em-drums-12",
+      "file": "em-drums-12.lv2",
+      "path": "/home/vensder/.lv2/em-drums-12.lv2",
+      "version": "1.2",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
       "name": "Example Fifths",
       "id": "http://lv2plug.in/plugins/eg-fifths",
       "file": "eg-fifths.lv2",
@@ -8705,6 +8735,26 @@
       "links": [
         "/home/vensder/.lv2/Kars.lv2"
       ],
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ko-digital-1",
+      "id": "https://lemusdev.org/ko-digital-1",
+      "file": "ko-digital-1.lv2",
+      "path": "/home/vensder/.lv2/ko-digital-1.lv2",
+      "version": "1.3",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ko-mono-20",
+      "id": "https://lemusdev.org/ko-mono-20",
+      "file": "ko-mono-20.lv2",
+      "path": "/home/vensder/.lv2/ko-mono-20.lv2",
+      "version": "1.3",
+      "source": "home",
       "reaper": true
     },
     {
@@ -12245,6 +12295,26 @@
     },
     {
       "format": "lv2",
+      "name": "ob-poly-1000",
+      "id": "https://lemusdev.org/ob-poly-1000",
+      "file": "ob-poly-1000.lv2",
+      "path": "/home/vensder/.lv2/ob-poly-1000.lv2",
+      "version": "1.3",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ob-poly-xp",
+      "id": "https://lemusdev.org/ob-poly-xp",
+      "file": "ob-poly-xp.lv2",
+      "path": "/home/vensder/.lv2/ob-poly-xp.lv2",
+      "version": "1.2",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
       "name": "Offset, sample-based",
       "id": "http://plugin.org.uk/swh-plugins/offset",
       "file": "offset-swh.lv2",
@@ -12509,6 +12579,56 @@
       "links": [
         "/home/vensder/.lv2/ringmod-swh.lv2"
       ],
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ro-drums-606",
+      "id": "https://lemusdev.org/ro-drums-606",
+      "file": "ro-drums-606.lv2",
+      "path": "/home/vensder/.lv2/ro-drums-606.lv2",
+      "version": "1.3",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ro-drums-707",
+      "id": "https://lemusdev.org/ro-drums-707",
+      "file": "ro-drums-707.lv2",
+      "path": "/home/vensder/.lv2/ro-drums-707.lv2",
+      "version": "1.2",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ro-drums-808",
+      "id": "https://lemusdev.org/ro-drums-808",
+      "file": "ro-drums-808.lv2",
+      "path": "/home/vensder/.lv2/ro-drums-808.lv2",
+      "version": "1.13",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ro-drums-909",
+      "id": "https://lemusdev.org/ro-drums-909",
+      "file": "ro-drums-909.lv2",
+      "path": "/home/vensder/.lv2/ro-drums-909.lv2",
+      "version": "2.13",
+      "source": "home",
+      "reaper": true
+    },
+    {
+      "format": "lv2",
+      "name": "ro-mono-101",
+      "id": "https://lemusdev.org/ro-mono-101",
+      "file": "ro-mono-101.lv2",
+      "path": "/home/vensder/.lv2/ro-mono-101.lv2",
+      "version": "1.9",
+      "source": "home",
       "reaper": true
     },
     {
@@ -14040,7 +14160,10 @@
       "file": "CandyVerb.so",
       "path": "/usr/lib64/vst/CandyVerb.so",
       "source": "system",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "1415804514": "CandyVerb"
+      }
     },
     {
       "format": "vst2",
@@ -14182,7 +14305,10 @@
       "file": "DigiSpace.so",
       "path": "/usr/lib64/vst/DigiSpace.so",
       "source": "system",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "1415866227": "DigiSpace"
+      }
     },
     {
       "format": "vst2",
@@ -14212,7 +14338,10 @@
       "file": "Jade.so",
       "path": "/usr/lib64/vst/Jade.so",
       "source": "system",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "1416257892": "Jade"
+      }
     },
     {
       "format": "vst2",
@@ -14686,7 +14815,10 @@
       "file": "OL-3S.so",
       "path": "/usr/lib64/vst/OL-3S.so",
       "source": "system",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "1416588339": "OL-3S"
+      }
     },
     {
       "format": "vst2",
@@ -15168,7 +15300,10 @@
       "file": "Triplex-D-330.so",
       "path": "/usr/lib64/vst/Triplex-D-330.so",
       "source": "system",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "1416848485": "Triplex-D-330"
+      }
     },
     {
       "format": "vst2",
@@ -15176,7 +15311,10 @@
       "file": "Triplex-R-330.so",
       "path": "/usr/lib64/vst/Triplex-R-330.so",
       "source": "system",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "1416852086": "Triplex-R-330"
+      }
     },
     {
       "format": "vst2",
@@ -15184,7 +15322,10 @@
       "file": "Triplex-X-330.so",
       "path": "/usr/lib64/vst/Triplex-X-330.so",
       "source": "system",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "1416848504": "Triplex-X-330"
+      }
     },
     {
       "format": "vst2",
@@ -15647,6 +15788,18 @@
     },
     {
       "format": "vst3",
+      "name": "ac-digital-vc",
+      "file": "ac-digital-vc.vst3",
+      "path": "/home/vensder/.vst3/ac-digital-vc.vst3",
+      "version": "0.1.6",
+      "source": "home",
+      "reaper": true,
+      "vst_ids": {
+        "1689438562": "ac-digital-vc"
+      }
+    },
+    {
+      "format": "vst3",
       "name": "ADLplug-Next",
       "file": "ADLplug-Next.vst3",
       "path": "/home/vensder/.vst3/ADLplug-Next.vst3",
@@ -15658,6 +15811,18 @@
       "reaper": true,
       "vst_ids": {
         "1683632253": "ADLplug-Next"
+      }
+    },
+    {
+      "format": "vst3",
+      "name": "al-drums-16",
+      "file": "al-drums-16.vst3",
+      "path": "/home/vensder/.vst3/al-drums-16.vst3",
+      "version": "0.1.4",
+      "source": "home",
+      "reaper": true,
+      "vst_ids": {
+        "28917170": "al-drums-16"
       }
     },
     {
@@ -15681,7 +15846,10 @@
       "path": "/usr/lib64/vst3/CandyVerb.vst3",
       "version": "2.2.30",
       "source": "system",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "1466723532": "CandyVerb"
+      }
     },
     {
       "format": "vst3",
@@ -15743,7 +15911,10 @@
       "path": "/usr/lib64/vst3/DigiSpace.vst3",
       "version": "2.2.30",
       "source": "system",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "1941924563": "DigiSpace"
+      }
     },
     {
       "format": "vst3",
@@ -15787,6 +15958,18 @@
       "reaper": true,
       "vst_ids": {
         "1799451474": "Dragonfly Room Reverb"
+      }
+    },
+    {
+      "format": "vst3",
+      "name": "em-drums-12",
+      "file": "em-drums-12.vst3",
+      "path": "/home/vensder/.vst3/em-drums-12.vst3",
+      "version": "0.1.2",
+      "source": "home",
+      "reaper": true,
+      "vst_ids": {
+        "1795065298": "em-drums-12"
       }
     },
     {
@@ -15838,7 +16021,10 @@
       "path": "/usr/lib64/vst3/Jade.vst3",
       "version": "2.2.30",
       "source": "system",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "1799886058": "Jade"
+      }
     },
     {
       "format": "vst3",
@@ -15878,6 +16064,30 @@
       "reaper": true,
       "vst_ids": {
         "1761078314": "Kars"
+      }
+    },
+    {
+      "format": "vst3",
+      "name": "ko-digital-1",
+      "file": "ko-digital-1.vst3",
+      "path": "/home/vensder/.vst3/ko-digital-1.vst3",
+      "version": "0.1.3",
+      "source": "home",
+      "reaper": true,
+      "vst_ids": {
+        "1241198589": "ko-digital-1"
+      }
+    },
+    {
+      "format": "vst3",
+      "name": "ko-mono-20",
+      "file": "ko-mono-20.vst3",
+      "path": "/home/vensder/.vst3/ko-mono-20.vst3",
+      "version": "0.1.3",
+      "source": "home",
+      "reaper": true,
+      "vst_ids": {
+        "1941508220": "ko-mono-20"
       }
     },
     {
@@ -16150,6 +16360,18 @@
     },
     {
       "format": "vst3",
+      "name": "MS2000R",
+      "file": "MS2000R.vst3",
+      "path": "/usr/lib64/vst3/MS2000R.vst3",
+      "version": "0.9.10",
+      "source": "system",
+      "reaper": true,
+      "vst_ids": {
+        "1934322003": "MS2000R"
+      }
+    },
+    {
+      "format": "vst3",
       "name": "MT-PowerDrumKit",
       "file": "MT-PowerDrumKit.vst3",
       "path": "/home/vensder/.vst3/MT-PowerDrumKit.vst3",
@@ -16204,12 +16426,39 @@
     },
     {
       "format": "vst3",
+      "name": "ob-poly-1000",
+      "file": "ob-poly-1000.vst3",
+      "path": "/home/vensder/.vst3/ob-poly-1000.vst3",
+      "version": "0.1.3",
+      "source": "home",
+      "reaper": true,
+      "vst_ids": {
+        "144741114": "ob-poly-1000"
+      }
+    },
+    {
+      "format": "vst3",
+      "name": "ob-poly-xp",
+      "file": "ob-poly-xp.vst3",
+      "path": "/home/vensder/.vst3/ob-poly-xp.vst3",
+      "version": "0.1.2",
+      "source": "home",
+      "reaper": true,
+      "vst_ids": {
+        "369559661": "ob-poly-xp"
+      }
+    },
+    {
+      "format": "vst3",
       "name": "OL-3S",
       "file": "OL-3S.vst3",
       "path": "/usr/lib64/vst3/OL-3S.vst3",
       "version": "2.2.30",
       "source": "system",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "222828229": "OL-3S"
+      }
     },
     {
       "format": "vst3",
@@ -16293,6 +16542,66 @@
       "reaper": true,
       "vst_ids": {
         "605605727": "ProM"
+      }
+    },
+    {
+      "format": "vst3",
+      "name": "ro-drums-606",
+      "file": "ro-drums-606.vst3",
+      "path": "/home/vensder/.vst3/ro-drums-606.vst3",
+      "version": "0.1.3",
+      "source": "home",
+      "reaper": true,
+      "vst_ids": {
+        "1801324472": "ro-drums-606"
+      }
+    },
+    {
+      "format": "vst3",
+      "name": "ro-drums-707",
+      "file": "ro-drums-707.vst3",
+      "path": "/home/vensder/.vst3/ro-drums-707.vst3",
+      "version": "0.1.2",
+      "source": "home",
+      "reaper": true,
+      "vst_ids": {
+        "1224030704": "ro-drums-707"
+      }
+    },
+    {
+      "format": "vst3",
+      "name": "ro-drums-808",
+      "file": "ro-drums-808.vst3",
+      "path": "/home/vensder/.vst3/ro-drums-808.vst3",
+      "version": "0.1.13",
+      "source": "home",
+      "reaper": true,
+      "vst_ids": {
+        "1757420872": "ro-drums-808"
+      }
+    },
+    {
+      "format": "vst3",
+      "name": "ro-drums-909",
+      "file": "ro-drums-909.vst3",
+      "path": "/home/vensder/.vst3/ro-drums-909.vst3",
+      "version": "0.2.13",
+      "source": "home",
+      "reaper": true,
+      "vst_ids": {
+        "1448569008": "ro-drums-909"
+      }
+    },
+    {
+      "format": "vst3",
+      "name": "ro-mono-101",
+      "file": "ro-mono-101.vst3",
+      "path": "/home/vensder/.vst3/ro-mono-101.vst3",
+      "version": "0.1.9",
+      "source": "home",
+      "reaper": true,
+      "vst_ids": {
+        "893252832": "ro-mono-101"
       }
     },
     {
@@ -16461,7 +16770,10 @@
       "path": "/usr/lib64/vst3/Triplex-D-330.vst3",
       "version": "2.2.30",
       "source": "system",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "79911071": "Triplex-D-330"
+      }
     },
     {
       "format": "vst3",
@@ -16470,7 +16782,10 @@
       "path": "/usr/lib64/vst3/Triplex-R-330.vst3",
       "version": "2.2.30",
       "source": "system",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "368676188": "Triplex-R-330"
+      }
     },
     {
       "format": "vst3",
@@ -16479,7 +16794,10 @@
       "path": "/usr/lib64/vst3/Triplex-X-330.vst3",
       "version": "2.2.30",
       "source": "system",
-      "reaper": true
+      "reaper": true,
+      "vst_ids": {
+        "398685832": "Triplex-X-330"
+      }
     },
     {
       "format": "vst3",
