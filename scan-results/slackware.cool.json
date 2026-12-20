@@ -3,7 +3,7 @@
   "host": "slackware.cool",
   "os": "Slackware 15.0 x86_64 (post 15.0 -current)",
   "user": "vensder",
-  "generated": "2026-12-20T19:04:30+13:00",
+  "generated": "2026-12-20T19:07:21+13:00",
   "search_dirs": [
     {
       "format": "vst2",
@@ -166,8 +166,11 @@
       "format": "clap",
       "name": "CandyVerb",
       "file": "CandyVerb.clap",
-      "path": "/usr/lib64/clap/CandyVerb.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/CandyVerb.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/CandyVerb.clap"
+      ],
       "reaper": true
     },
     {
@@ -196,8 +199,11 @@
       "format": "clap",
       "name": "DigiSpace",
       "file": "DigiSpace.clap",
-      "path": "/usr/lib64/clap/DigiSpace.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/DigiSpace.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/DigiSpace.clap"
+      ],
       "reaper": true
     },
     {
@@ -247,8 +253,11 @@
       "format": "clap",
       "name": "Jade",
       "file": "Jade.clap",
-      "path": "/usr/lib64/clap/Jade.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/Jade.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/Jade.clap"
+      ],
       "reaper": true
     },
     {
@@ -365,8 +374,11 @@
       "format": "clap",
       "name": "OL-3S",
       "file": "OL-3S.clap",
-      "path": "/usr/lib64/clap/OL-3S.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/OL-3S.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/OL-3S.clap"
+      ],
       "reaper": true
     },
     {
@@ -501,24 +513,33 @@
       "format": "clap",
       "name": "Triplex-D-330",
       "file": "Triplex-D-330.clap",
-      "path": "/usr/lib64/clap/Triplex-D-330.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/Triplex-D-330.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/Triplex-D-330.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "Triplex-R-330",
       "file": "Triplex-R-330.clap",
-      "path": "/usr/lib64/clap/Triplex-R-330.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/Triplex-R-330.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/Triplex-R-330.clap"
+      ],
       "reaper": true
     },
     {
       "format": "clap",
       "name": "Triplex-X-330",
       "file": "Triplex-X-330.clap",
-      "path": "/usr/lib64/clap/Triplex-X-330.clap",
-      "source": "system",
+      "path": "/home/vensder/.clap/Triplex-X-330.clap",
+      "source": "home",
+      "links": [
+        "/usr/lib64/clap/Triplex-X-330.clap"
+      ],
       "reaper": true
     },
     {
@@ -7554,6 +7575,9 @@
       "path": "/usr/lib64/lv2/CandyVerb.lv2",
       "version": "2.30",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/CandyVerb.lv2"
+      ],
       "reaper": true
     },
     {
@@ -7934,6 +7958,9 @@
       "path": "/usr/lib64/lv2/DigiSpace.lv2",
       "version": "2.30",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/DigiSpace.lv2"
+      ],
       "reaper": true
     },
     {
@@ -8619,6 +8646,9 @@
       "path": "/usr/lib64/lv2/Jade.lv2",
       "version": "2.30",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/Jade.lv2"
+      ],
       "reaper": true
     },
     {
@@ -12333,6 +12363,9 @@
       "path": "/usr/lib64/lv2/OL-3S.lv2",
       "version": "2.30",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/OL-3S.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13250,6 +13283,9 @@
       "path": "/usr/lib64/lv2/Triplex-D-330.lv2",
       "version": "2.30",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/Triplex-D-330.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13260,6 +13296,9 @@
       "path": "/usr/lib64/lv2/Triplex-R-330.lv2",
       "version": "2.30",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/Triplex-R-330.lv2"
+      ],
       "reaper": true
     },
     {
@@ -13270,6 +13309,9 @@
       "path": "/usr/lib64/lv2/Triplex-X-330.lv2",
       "version": "2.30",
       "source": "env:LV2_PATH",
+      "links": [
+        "/home/vensder/.lv2/Triplex-X-330.lv2"
+      ],
       "reaper": true
     },
     {
@@ -14158,8 +14200,11 @@
       "format": "vst2",
       "name": "CandyVerb",
       "file": "CandyVerb.so",
-      "path": "/usr/lib64/vst/CandyVerb.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/CandyVerb.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/CandyVerb.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1415804514": "CandyVerb"
@@ -14303,8 +14348,11 @@
       "format": "vst2",
       "name": "DigiSpace",
       "file": "DigiSpace.so",
-      "path": "/usr/lib64/vst/DigiSpace.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/DigiSpace.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/DigiSpace.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1415866227": "DigiSpace"
@@ -14336,8 +14384,11 @@
       "format": "vst2",
       "name": "Jade",
       "file": "Jade.so",
-      "path": "/usr/lib64/vst/Jade.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/Jade.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/Jade.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1416257892": "Jade"
@@ -14813,8 +14864,11 @@
       "format": "vst2",
       "name": "OL-3S",
       "file": "OL-3S.so",
-      "path": "/usr/lib64/vst/OL-3S.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/OL-3S.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/OL-3S.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1416588339": "OL-3S"
@@ -15298,8 +15352,11 @@
       "format": "vst2",
       "name": "Triplex-D-330",
       "file": "Triplex-D-330.so",
-      "path": "/usr/lib64/vst/Triplex-D-330.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/Triplex-D-330.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/Triplex-D-330.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1416848485": "Triplex-D-330"
@@ -15309,8 +15366,11 @@
       "format": "vst2",
       "name": "Triplex-R-330",
       "file": "Triplex-R-330.so",
-      "path": "/usr/lib64/vst/Triplex-R-330.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/Triplex-R-330.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/Triplex-R-330.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1416852086": "Triplex-R-330"
@@ -15320,8 +15380,11 @@
       "format": "vst2",
       "name": "Triplex-X-330",
       "file": "Triplex-X-330.so",
-      "path": "/usr/lib64/vst/Triplex-X-330.so",
-      "source": "system",
+      "path": "/home/vensder/.vst/Triplex-X-330.so",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst/Triplex-X-330.so"
+      ],
       "reaper": true,
       "vst_ids": {
         "1416848504": "Triplex-X-330"
@@ -15843,9 +15906,12 @@
       "format": "vst3",
       "name": "CandyVerb",
       "file": "CandyVerb.vst3",
-      "path": "/usr/lib64/vst3/CandyVerb.vst3",
+      "path": "/home/vensder/.vst3/CandyVerb.vst3",
       "version": "2.2.30",
-      "source": "system",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/CandyVerb.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "1466723532": "CandyVerb"
@@ -15908,9 +15974,12 @@
       "format": "vst3",
       "name": "DigiSpace",
       "file": "DigiSpace.vst3",
-      "path": "/usr/lib64/vst3/DigiSpace.vst3",
+      "path": "/home/vensder/.vst3/DigiSpace.vst3",
       "version": "2.2.30",
-      "source": "system",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/DigiSpace.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "1941924563": "DigiSpace"
@@ -16018,9 +16087,12 @@
       "format": "vst3",
       "name": "Jade",
       "file": "Jade.vst3",
-      "path": "/usr/lib64/vst3/Jade.vst3",
+      "path": "/home/vensder/.vst3/Jade.vst3",
       "version": "2.2.30",
-      "source": "system",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/Jade.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "1799886058": "Jade"
@@ -16362,9 +16434,12 @@
       "format": "vst3",
       "name": "MS2000R",
       "file": "MS2000R.vst3",
-      "path": "/usr/lib64/vst3/MS2000R.vst3",
+      "path": "/home/vensder/.vst3/MS2000R.vst3",
       "version": "0.9.10",
-      "source": "system",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/MS2000R.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "1934322003": "MS2000R"
@@ -16452,9 +16527,12 @@
       "format": "vst3",
       "name": "OL-3S",
       "file": "OL-3S.vst3",
-      "path": "/usr/lib64/vst3/OL-3S.vst3",
+      "path": "/home/vensder/.vst3/OL-3S.vst3",
       "version": "2.2.30",
-      "source": "system",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/OL-3S.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "222828229": "OL-3S"
@@ -16767,9 +16845,12 @@
       "format": "vst3",
       "name": "Triplex-D-330",
       "file": "Triplex-D-330.vst3",
-      "path": "/usr/lib64/vst3/Triplex-D-330.vst3",
+      "path": "/home/vensder/.vst3/Triplex-D-330.vst3",
       "version": "2.2.30",
-      "source": "system",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/Triplex-D-330.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "79911071": "Triplex-D-330"
@@ -16779,9 +16860,12 @@
       "format": "vst3",
       "name": "Triplex-R-330",
       "file": "Triplex-R-330.vst3",
-      "path": "/usr/lib64/vst3/Triplex-R-330.vst3",
+      "path": "/home/vensder/.vst3/Triplex-R-330.vst3",
       "version": "2.2.30",
-      "source": "system",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/Triplex-R-330.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "368676188": "Triplex-R-330"
@@ -16791,9 +16875,12 @@
       "format": "vst3",
       "name": "Triplex-X-330",
       "file": "Triplex-X-330.vst3",
-      "path": "/usr/lib64/vst3/Triplex-X-330.vst3",
+      "path": "/home/vensder/.vst3/Triplex-X-330.vst3",
       "version": "2.2.30",
-      "source": "system",
+      "source": "home",
+      "links": [
+        "/usr/lib64/vst3/Triplex-X-330.vst3"
+      ],
       "reaper": true,
       "vst_ids": {
         "398685832": "Triplex-X-330"
